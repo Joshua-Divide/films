@@ -1,0 +1,570 @@
+[
+ [
+  "two",
+  "Here are two circuits. The left one has ten switches. The right one has four."
+ ],
+ [
+  "claim",
+  "Somebody tells you they do the same job. Turn the wires on and off any way you like, and both lamps agree."
+ ],
+ [
+  "trust",
+  "Would you believe it? You can try a few cases. This one agrees. This one agrees too. But the case that breaks it could be the next one."
+ ],
+ [
+  "steps",
+  "And nobody found the small one by luck. They took the big one, and changed it, one step at a time, until four switches were left."
+ ],
+ [
+  "plan",
+  "So this film is about those steps. Which ones are allowed, why you can trust them, and what each one saves."
+ ],
+ [
+  "back",
+  "At the end, we'll walk from ten to four ourselves."
+ ],
+ [
+  "read",
+  "First, how to read a drawing. X is a wire, zero or one. A switch marked X is closed when X is one."
+ ],
+ [
+  "readb",
+  "With a bar on top, it's the other way round. Closed when X is zero. Not X."
+ ],
+ [
+  "readc",
+  "In a row, the current needs both. That's times. Side by side, either one is enough. That's plus."
+ ],
+ [
+  "school",
+  "Now, in school you learn that two times, A plus B, is two A, plus two B. How can they be sure? There's no end to the numbers. However many you try, there's always one you haven't."
+ ],
+ [
+  "finite",
+  "So school needs a clever argument, every time. But a wire has only two values. One letter, two cases. Two letters, four. Three letters, eight."
+ ],
+ [
+  "proof",
+  "Try them all, and there's nothing left to be wrong about. That is a proof. And a statement that passes every case is called a law."
+ ],
+ [
+  "fake",
+  "One failure kills it. Is X plus Y the same as X times Y? Both low, they agree. Both high, they agree. Only one high. One lamp is on, and the other is off. So that's no law."
+ ],
+ [
+  "swap",
+  "And what does a law give you? If two drawings agree in every case, you can lift one out, and drop the other in. Once the wires have settled, nothing outside can tell."
+ ],
+ [
+  "const",
+  "So let's find them. Begin with the smallest change you can make to X. Give it a neighbour that never changes."
+ ],
+ [
+  "consts",
+  "There are only two of those. A gap that never closes. Call it zero. And a plain piece of wire. Call it one."
+ ],
+ [
+  "addzero",
+  "Put the gap beside X. It's a road that goes nowhere. So the lamp still does whatever X does. X plus zero is X."
+ ],
+ [
+  "mulone",
+  "Put the wire in a row with X. It never stops anything. So again, only X decides. X times one is X."
+ ],
+ [
+  "stuck",
+  "Who would build that? Nobody, on purpose. But take a circuit with four inputs, when you only need three. You tie the last one low. Now its switch is a gap, and it can go."
+ ],
+ [
+  "addone",
+  "Now trade places. The plain wire, beside X. There's always a road, around the outside. X plus one is one."
+ ],
+ [
+  "yes",
+  "In school, X plus one is bigger than X. But this plus only asks, is there a road? Yes. And you can't be more yes than yes."
+ ],
+ [
+  "mulzero",
+  "And the gap, in a row with X. It's cut for good. X times zero is zero."
+ ],
+ [
+  "hundred",
+  "Those two don't tidy X up. They throw it away. Put a hundred switches in this box. One wire around the outside, and none of them matters."
+ ],
+ [
+  "letter",
+  "Can we do that? Put a hundred switches where the law said X? Yes. However big the box is, in every case it does one of two things. It conducts, or it doesn't. So one letter can stand for all of it."
+ ],
+ [
+  "twin",
+  "Now X meets itself. Two switches, side by side, on the same wire. What does the second one add?"
+ ],
+ [
+  "twinb",
+  "They close together. They open together. One road or two, the lamp can't tell. X plus X is X."
+ ],
+ [
+  "square",
+  "In a row, it's the same question, asked twice. You get the same answer. X times X is X."
+ ],
+ [
+  "noxx",
+  "So there's no two X here, and no X squared. One copy is as good as fifty."
+ ],
+ [
+  "who",
+  "But who would draw the same switch twice? Join two circuits, made by two people, and it's easily done. This law finds it."
+ ],
+ [
+  "copy",
+  "It also runs backwards. You may add a copy whenever you like, and nothing changes. That sounds useless. Later on, we'll need it."
+ ],
+ [
+  "opp",
+  "Now X meets its opposite. Side by side. One opens as the other closes. There's always a road. X plus not X is one."
+ ],
+ [
+  "oppb",
+  "In a row, one of them is always open. X times not X is zero."
+ ],
+ [
+  "strong",
+  "Look what happened there. A letter went in, and no letter came out. When we want a switch to disappear, this is mostly how we'll do it."
+ ],
+ [
+  "double",
+  "And two bars? Not X is the other value. Do it again, and you're home, because there is no third value. Not, not X, is X."
+ ],
+ [
+  "buffer",
+  "So two inverters in a row give back what you put in. A chip may still want them, to give a tired signal a fresh push. The law only speaks about the answer."
+ ],
+ [
+  "nine",
+  "That's nine laws, all about a single wire. And look how they lie on our map. Plus on this side. Times on that side. Row by row, they look like twins. Hold on to that."
+ ],
+ [
+  "order",
+  "Now two letters. X then Y, or Y then X. The current has to cross both, whichever comes first. X Y is Y X."
+ ],
+ [
+  "orderb",
+  "Side by side, it makes no difference which one is on top. X plus Y is Y plus X."
+ ],
+ [
+  "minus",
+  "Is that worth writing down? Try it with taking away. Seven minus three is four. Three minus seven isn't. So it isn't true of everything."
+ ],
+ [
+  "meet",
+  "And it's useful. X, then Y, then not X. Nothing to do here. But slide them past each other, and two old enemies meet. X times not X is zero. The whole row was dead all along."
+ ],
+ [
+  "group",
+  "Three in a row. Do you join X and Y first, and then Z? Or Y and Z first? The current never sees your brackets. It meets three switches. So you can leave the brackets out."
+ ],
+ [
+  "tree",
+  "It does matter to someone who builds with gates of two inputs. Four wires, one after the other, and the answer has to pass three gates. Join them in pairs, and it passes two. Same law, same answer, sooner."
+ ],
+ [
+  "mix",
+  "But that's only while all the signs are the same. Mix them, and brackets decide everything. X plus Y, in a bracket, times Z. Or X, plus, Y times Z."
+ ],
+ [
+  "mixb",
+  "Let X be one, and Z be zero. The first one is cut, at Z. The second one has a road, through X. Two different circuits. So if nobody writes a bracket, we need a rule. Times goes first, just like in school."
+ ],
+ [
+  "twins",
+  "Back to those twins. Swap plus and times. Swap zero and one. And every law on the left turns into the one on the right. Is that luck?"
+ ],
+ [
+  "ask",
+  "Take one drawing. X beside a gap. We've been asking, does it conduct? Now ask the opposite. Is it cut?"
+ ],
+ [
+  "cutside",
+  "To cut this one, you have to cut the top road, and the bottom road. Both of them. So when you ask about cuts, side by side means times."
+ ],
+ [
+  "cutrow",
+  "And a row? It's cut if this one is cut, or that one. Either is enough. So when you ask about cuts, a row means plus."
+ ],
+ [
+  "cutone",
+  "The gap is always cut. In this language, yes. So it's a one. And a plain wire is never cut. That's a zero."
+ ],
+ [
+  "both",
+  "So read the same drawing twice. Does it conduct? X plus zero is X. Is it cut? X times one is X. Two laws. And nobody touched the drawing."
+ ],
+ [
+  "rename",
+  "Wait. Did X just change its meaning? Yes. First it was one for closed. Then it was one for cut. But a law holds for both values of X. So it doesn't care which one we call yes."
+ ],
+ [
+  "free",
+  "And that works for every drawing. So from now on, each law you prove gives you a second one, free. Swap the signs. Swap zero and one. Leave the letters and the bars alone. This is called duality."
+ ],
+ [
+  "warn",
+  "One warning. It turns a law into another law. It doesn't say that X plus Y equals X times Y. We've seen that one fail."
+ ],
+ [
+  "share",
+  "Let's use it. X then Y, beside X then Z. Both roads begin with the same question. So ask it once, and split afterwards."
+ ],
+ [
+  "shareb",
+  "X Y plus X Z, is X times, Y plus Z. Four switches became three. And school agrees with this one."
+ ],
+ [
+  "flip",
+  "Now take the free one. Swap every sign. X plus, Y times Z, is, X plus Y, times, X plus Z."
+ ],
+ [
+  "wrong",
+  "That looks wrong. Try it in school, with two, three, four. On the left, fourteen. On the right, thirty."
+ ],
+ [
+  "trace",
+  "But we didn't ask school. Trace it. Say X is closed. On the left, there's a road along the top. On the right, both brackets have a road. They agree."
+ ],
+ [
+  "traceb",
+  "Now X is open. On the left, all that remains is Y and then Z. On the right, Y and then Z. They agree again. And there is no other case."
+ ],
+ [
+  "why",
+  "So why does it break in school? Multiply out the right side. You get X X, and X Z, and X Y, and Y Z. School has to count all of those. Here, somehow, the ones with an X add nothing beside X. Let's see why."
+ ],
+ [
+  "dead",
+  "Here is X, beside X then Y. One of these switches is broken. Sometimes it sticks open, and sometimes it sticks shut. And in ten years, nobody noticed. Which one?"
+ ],
+ [
+  "absorb",
+  "If X is closed, the top road is enough. If X is open, both roads are cut. So Y never gets a say. X plus X Y is X."
+ ],
+ [
+  "swallow",
+  "It's called absorption. A road that needs X, plus anything else, is swallowed by X alone. However long it is."
+ ],
+ [
+  "absorbm",
+  "And the free one. X, in a row with X plus Y. Past the first switch, X is closed, so the bracket always has a road. X times, X plus Y, is X."
+ ],
+ [
+  "bar",
+  "Now change one small thing. Put a bar on that X. X, beside not X then Y. Is Y useless here as well?"
+ ],
+ [
+  "barb",
+  "No. When X is open, Y decides. But look at the switch in front of it. When does anybody need it? Only when X is open. And then, not X is closed already."
+ ],
+ [
+  "barc",
+  "It asks a question that has just been answered. So take it out. X plus, not X Y, is X plus Y. And a bar needs an inverter of its own. That goes too."
+ ],
+ [
+  "bard",
+  "The free one. X times, not X plus Y, is X times Y. Once you're past X, not X is no road at all."
+ ],
+ [
+  "melt",
+  "Next. X then Y, beside X then not Y. The two roads are the same, except for a single bar. Share out the X. What's left is Y plus not Y. And that's one."
+ ],
+ [
+  "meltb",
+  "So Y is gone. This is the one to hunt for. Two roads that differ in one bar melt into one."
+ ],
+ [
+  "hide",
+  "The last one hides better. X then Y. Not X then Z. And Y then Z. One of these three roads is useless, and it isn't easy to see which."
+ ],
+ [
+  "hideb",
+  "Not the first. If only X and Y are high, it's the only road we have. Not the second. If only Z is high, that one is alone. So could the third ever be alone?"
+ ],
+ [
+  "hidec",
+  "It needs Y and Z high. But X has to be something. If it's high, the first road conducts too. If it's low, the second one does. So the third is never alone. Take it out."
+ ],
+ [
+  "longer",
+  "Can the letters find that? Only by going uphill. Y Z, times one. Write that one as X plus not X. And now it's two roads."
+ ],
+ [
+  "longerb",
+  "X Y Z needs X Y, so the first road swallows it. Not X, Y Z, needs not X, Z, so the second road swallows that. Both gone. This is called the consensus law."
+ ],
+ [
+  "glitch",
+  "But is that third road really good for nothing? Remember that not X is made from X, so it comes a moment late. Y and Z are high. X drops. The first road opens, and the second hasn't closed yet. For an instant, the lamp dips."
+ ],
+ [
+  "hazard",
+  "With the third road in place, it holds. So sometimes an engineer keeps it on purpose. The laws talk about wires that have settled."
+ ],
+ [
+  "long",
+  "What if there's one long bar, over a whole circuit? It means the opposite of all of it. But we have no switch for that. We need every bar on a single letter."
+ ],
+ [
+  "breakrow",
+  "So ask, how do you break a row? One open switch is enough. X open, or Y open. So the bar splits, and the times turns into a plus."
+ ],
+ [
+  "breakside",
+  "And side by side? You have to open both. So the bar splits, and the plus turns into a times. These are De Morgan's laws."
+ ],
+ [
+  "three",
+  "What about three letters? Put a box around two of them, and it's only two again. Break here. Now break inside the box. Not X, or not Y, or not Z."
+ ],
+ [
+  "many",
+  "And a fourth? The same step, once more. And a fifth. So it's true for any number, and we never had to make a bigger table."
+ ],
+ [
+  "nest",
+  "Now a nasty one. A bar over, X plus, not Y times Z. Work from the outside in. Which sign holds the whole thing together? The plus. So it breaks first. Not X, times, the opposite of the rest."
+ ],
+ [
+  "nestb",
+  "Now the rest. Not Y becomes Y, because two bars cancel. The times turns into a plus. And Z gets a bar."
+ ],
+ [
+  "bracket",
+  "But keep the bracket. Lose it, and times goes first. Let X be one, and Z be zero. The true answer is zero. Without the bracket, you get one."
+ ],
+ [
+  "halves",
+  "And this is what builds a real gate. The lower half pulls down. The upper half must conduct exactly when the lower one doesn't. That's one long bar. Break it, and it tells you how to wire the top."
+ ],
+ [
+  "cannot",
+  "So far, everything we've lost was useless. Now for some things that school allows, and switches don't."
+ ],
+ [
+  "nominus",
+  "Taking away. X is closed, and the lamp is on. Put something beside it that turns the lamp off."
+ ],
+ [
+  "nominusb",
+  "You can't. A new road never closes an old one. So plus can't be undone, and there is no minus."
+ ],
+ [
+  "oneminus",
+  "But didn't we once say that not X is one minus X? For the number on one wire, yes. But put not X beside X, and you get one, not zero. It hasn't undone anything."
+ ],
+ [
+  "nocancel",
+  "Cancelling. X plus Y equals X plus Z. In school, you cross out the X, and Y is Z. Here, let X be one. Both lamps are on. But Y is zero, and Z is one. X hides the difference."
+ ],
+ [
+  "nodivide",
+  "Dividing. X Y equals X Z. Let X be zero. Both are dark, and again Y and Z can be different."
+ ],
+ [
+  "rescue",
+  "But if both are true, you can be sure. The first one shows Y and Z when X is zero. The second one shows them when X is one. Between them, there's nowhere left to hide."
+ ],
+ [
+  "same",
+  "What you may always do is the same thing to both sides. Put X beside both. Put X in a row with both. Put a bar over both. Equal things stay equal."
+ ],
+ [
+  "xor",
+  "One gate does have a way back. Exclusive or. It asks a single question. Are these two different?"
+ ],
+ [
+  "xorb",
+  "Compare X with zero, and you get X. Compare it with one, and you get not X."
+ ],
+ [
+  "xorc",
+  "Compare X with itself. Never different. Zero. Compare it with not X. Always different. One."
+ ],
+ [
+  "undo",
+  "So read Y as an order. When it's one, turn X over. Now give the same order twice. Whatever Y was, you're back at X. That's what plus could never do."
+ ],
+ [
+  "disks",
+  "Say you have two disks full of files. On a third one, write the exclusive or of the two. Now one disk dies. Take the other two, compare them bit by bit, and the lost one comes back. Real storage systems do exactly this."
+ ],
+ [
+  "xord",
+  "The order doesn't matter here, or the grouping. And times shares out over it. But plus doesn't. And a bar over the pair can slide onto either letter."
+ ],
+ [
+  "howmany",
+  "That's a lot of laws. Are they all separate facts? In nineteen oh four, Edward Huntington showed that four pairs are enough."
+ ],
+ [
+  "four",
+  "Zero and one do nothing. The order doesn't matter. Sharing out, both ways. And X with its opposite. Everything else on this map can be built from those."
+ ],
+ [
+  "whyprove",
+  "But we can check any law by trying the cases. So why build them? Because a table can tell you that two circuits agree. It can't tell you how to walk from one to the other. This is practice in walking."
+ ],
+ [
+  "pa",
+  "Show that X plus X is X. Times one changes nothing. And one is X plus not X."
+ ],
+ [
+  "pb",
+  "Now both brackets begin with X plus. So share that out, backwards. X plus, X times not X. That's zero. And X plus zero is X."
+ ],
+ [
+  "pc",
+  "Next, X plus one. The same start. Times, X plus not X. Pull out the X. What's left is one times not X. X plus not X. One."
+ ],
+ [
+  "pd",
+  "And with that in hand, absorption. X is X times one. Pull out the X. One plus Y is one. And X times one is X."
+ ],
+ [
+  "pe",
+  "See how one holds up the next? And each of them has its free partner. So that was six laws, not three."
+ ],
+ [
+  "bill",
+  "Now let's use them, and keep score. Each switch we draw costs two transistors. One here, that pulls the output low. And one in the upper half, that pulls it high."
+ ],
+ [
+  "billb",
+  "The answer comes out upside down, so an inverter turns it over. Two more. And each letter that needs a bar gets an inverter too."
+ ],
+ [
+  "ja",
+  "First job. X Y, plus X, not Y, plus not X, Y. Six switches. Eighteen transistors. What do we hunt for?"
+ ],
+ [
+  "jab",
+  "Two roads that differ in one bar. The first and the second. Y melts away, and leaves X."
+ ],
+ [
+  "jac",
+  "But the third would fit with the first as well. And we've just used the first. So copy it, before we start. A copy changes nothing."
+ ],
+ [
+  "jad",
+  "Now there are two pairs. The first one leaves X. The second one leaves Y. X plus Y. Two switches. Six transistors."
+ ],
+ [
+  "jae",
+  "And say the long one in words. Both, or only X, or only Y. Of course that's X or Y."
+ ],
+ [
+  "jb",
+  "Second job. X plus Y, times not X plus Y, times X plus Z. Six switches. Sixteen transistors. I'll try multiplying it out."
+ ],
+ [
+  "jbb",
+  "Eight roads, with three switches each. Twenty-four. Is that wrong? No, every step was a law. But it's the wrong way."
+ ],
+ [
+  "jbc",
+  "So go back, and look before moving. The first two brackets differ in one bar. That's melting, in the mirror. X goes, and Y is left."
+ ],
+ [
+  "jbd",
+  "Y times, X plus Z. No letter comes twice. Three switches. Eight transistors."
+ ],
+ [
+  "jbe",
+  "Should you trust me? Don't. Three letters, eight cases. Run them through both. They agree, eight times out of eight."
+ ],
+ [
+  "jc",
+  "And now, the ten switches we started with. X Y Z. X Y, not Z. Not X, Z. And Y Z. Twenty-six transistors. Your turn first. Where would you begin?"
+ ],
+ [
+  "jcb",
+  "One bar. The first two roads. Z melts away."
+ ],
+ [
+  "jcc",
+  "Now no two roads differ in one bar, and none swallows another. Are we done? Look at X. It's here without a bar, and there with one. Take what stands next to each. Y, and Z. And there is a road that says Y Z."
+ ],
+ [
+  "jcd",
+  "It's never alone. Consensus. Take it out. Four switches, twelve transistors. And that's the small circuit from the beginning."
+ ],
+ [
+  "jce",
+  "Now you can also see what it's for. When X is high, the lamp follows Y. When X is low, it follows Z. X chooses. Who could see that in the ten?"
+ ],
+ [
+  "jcf",
+  "One more step. Suppose we only want to use NANDs. Put two bars over everything. That changes nothing."
+ ],
+ [
+  "jcg",
+  "Now break the lower one. The plus turns into a times. So here is a NAND. Here is a NAND. And here is a NAND of those two."
+ ],
+ [
+  "jch",
+  "With an inverter for not X, that's fourteen transistors. Two more than before. You pay a little, to use only one kind of brick."
+ ],
+ [
+  "stop",
+  "How did I know when to stop? I didn't. The laws take you down. They never tell you that you've reached the bottom."
+ ],
+ [
+  "floor",
+  "Look at this one. Eight switches. Try pulling out any one of them. The table breaks, every time. So surely this is the bottom?"
+ ],
+ [
+  "hill",
+  "Add a road that changes nothing. Consensus, backwards. Ten switches. And another. Twelve. But now, one of the old roads is never alone. Out. Then another. Out. And another. Six."
+ ],
+ [
+  "valley",
+  "So you can stand in a valley, and there's a deeper one behind the hill."
+ ],
+ [
+  "sure",
+  "How can you be sure, then? For a small circuit, try everything that's smaller. Or draw the table so that neighbours differ in one wire, and the groups jump out. That's a film of its own."
+ ],
+ [
+  "big",
+  "For a big circuit, nobody knows a quick way that always works. The programs that design chips use clever moves like these, and stop when it's good enough."
+ ],
+ [
+  "boole",
+  "None of this began with switches. In eighteen fifty-four, George Boole wrote a book about the laws of thought. His letters stood for kinds of things. If X is white things, and Y is sheep, then X Y is white sheep."
+ ],
+ [
+  "booleb",
+  "And X X? Things that are white, and white. That's just X. He built his system on that law. But X plus X equals X, he would not accept. William Jevons wrote to him about it, and Boole said no, it isn't true."
+ ],
+ [
+  "shannon",
+  "Shannon met Boole's algebra in a philosophy class. Later, he was working with relays, and he saw that they obeyed it. A gap is one value. A closed switch is the other."
+ ],
+ [
+  "map",
+  "So here's the whole map. Plus on the left, times on the right. Fold it down the middle, and each law lands on its partner. Only the double bar has none. It's its own twin."
+ ],
+ [
+  "useit",
+  "You don't need to learn it as a list. Look at your circuit, and ask. Is something in it constant? Does a letter come twice? Is there a letter, and its bar?"
+ ],
+ [
+  "useitb",
+  "Can one road swallow another? Do two of them share a question? Is a bar too long? The answer tells you where to look."
+ ],
+ [
+  "last",
+  "Every line here was tried in every case. That's why ten switches can become four, and nobody needs to be nervous."
+ ],
+ [
+  "next",
+  "But each time, somebody handed us a circuit to begin with. What if there isn't one? Seven, plus three. Which switches would you start with?"
+ ]
+]
