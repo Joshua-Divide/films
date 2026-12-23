@@ -1,0 +1,426 @@
+[
+ [
+  "ask",
+  "Seven plus three is ten. You know that. But a wire doesn't know anything. So what would it even mean, for wires to add?"
+ ],
+ [
+  "want",
+  "It means this. Four wires bring in a seven. Four more bring in a three. And on the other side, some wires must go high by themselves, in the pattern for ten."
+ ],
+ [
+  "blind",
+  "Nothing in there has to understand a number. The right pattern goes in, and the right pattern has to come out."
+ ],
+ [
+  "pattern",
+  "So how is seven a pattern? Low, high, high, high. We write that zero, one, one, one."
+ ],
+ [
+  "worth",
+  "Each wire has a worth. Eight, four, two, one. A high wire counts. A low one doesn't. Four and two and one make seven."
+ ],
+ [
+  "double",
+  "Why does the worth double? One wire can say zero, or one. The next number is two, so the next wire is worth two. Together they reach three. So the one after that is worth four."
+ ],
+ [
+  "fifteen",
+  "It keeps doubling. Four wires reach every number from zero to fifteen, and each number has exactly one pattern."
+ ],
+ [
+  "list",
+  "So here's a first idea. Write down every possible input, with its answer beside it. Then build that list out of switches."
+ ],
+ [
+  "huge",
+  "For eight wires, the list has two hundred and fifty-six rows. That's possible. But inside a computer, a number is often sixty-four wires wide. Add two of those, and the list has more rows than there are atoms in all the people alive."
+ ],
+ [
+  "paper",
+  "You can add long numbers on paper, and you never made a list like that. You look at one column. Then the next."
+ ],
+ [
+  "tens",
+  "Twenty-seven plus fifteen. Seven and five are twelve. But a column can only keep one digit. So the two stays, and the ten moves left, as a single one. Two and one, and the one that arrived. Four. Forty-two."
+ ],
+ [
+  "twos",
+  "Wires do the same, only sooner. A column can keep a zero or a one. One and one make two, and that's already too much. So zero stays, and a one moves left."
+ ],
+ [
+  "fair",
+  "Is anything lost? The next wire is worth double. So two of these are exactly one of those."
+ ],
+ [
+  "column",
+  "So forget seven plus three. Build one column, that can add whatever arrives. Then make copies."
+ ],
+ [
+  "enter",
+  "What arrives in a column? A wire from the first number. X. A wire from the second. Y. And the carry from the column before. Z."
+ ],
+ [
+  "leave",
+  "And what leaves? The digit that stays. And the carry that moves on."
+ ],
+ [
+  "cases",
+  "Three wires, each one low or high. That gives eight cases, and there are no others. For each case, just count the ones."
+ ],
+ [
+  "count",
+  "None. Nothing stays, nothing moves on. One. One stays. Two. Zero stays, and one moves on. Three. One stays, and one moves on."
+ ],
+ [
+  "truth",
+  "This is called a truth table. It says exactly what we want. It doesn't say how to get it."
+ ],
+ [
+  "pick",
+  "So how does a table become a circuit? Take only the carry, and only one of its rows. One, one, zero."
+ ],
+ [
+  "only",
+  "We want a path that closes for this row, and for no other. X must be high. So, a switch X. Y must be high too. So put Y in a row with it."
+ ],
+ [
+  "leak",
+  "Is that enough? Try one, one, one. It closes as well. Nobody told it about Z."
+ ],
+ [
+  "luck",
+  "Here that does no harm, because all three ones should carry too. Keep that in mind. But a recipe can't count on luck. This path must close for its own row, and nothing else."
+ ],
+ [
+  "notz",
+  "So it must also insist that Z is low. That's the switch that closes on a low wire. Not Z."
+ ],
+ [
+  "prod",
+  "X, and Y, and not Z. In a row, so we write them as a product. Try all eight. It closes for one row, and only that one."
+ ],
+ [
+  "recipe",
+  "And that's a recipe. Where the row has a one, use the letter. Where it has a zero, use the letter with a bar."
+ ],
+ [
+  "four",
+  "The carry is on in four rows. So make four paths, and put them side by side. Any one of them is enough. That's a plus. And times goes before plus, just like in school."
+ ],
+ [
+  "anyt",
+  "None of this was special to adding. Change the table, any way you like. Each row you want gets its own path. So if you can write it as a finished list, switches can do it."
+ ],
+ [
+  "done",
+  "So are we done? Twelve switches, and the carry is right in all eight cases. Why touch it?"
+ ],
+ [
+  "bill",
+  "Because a chip pays for more than this drawing. When these paths close, they pull the output low. So it needs the mirrored half, to pull it high the rest of the time. Twelve more."
+ ],
+ [
+  "bill_b",
+  "The output is upside down, so add an inverter. Two. And down here we use n-MOS, because p-MOS can't pull all the way to zero. But n-MOS closes only on a high wire. So each of the three bars needs an inverter of its own. Six. That's thirty-two transistors, for one carry."
+ ],
+ [
+  "slow",
+  "And every switch has a gate that must be filled with charge, each time its wire changes. More switches on a wire means more charge to move. That takes more time, and more energy."
+ ],
+ [
+  "safe",
+  "So we want the same table from fewer switches. But if we start pulling switches out, how do we know we haven't broken it?"
+ ],
+ [
+  "moves",
+  "We need safe moves. Changes to the drawing that never change when it conducts. That's all this algebra is. A collection of safe moves."
+ ],
+ [
+  "proof",
+  "And a move is easy to check. In school, X could be any number, so you can't try them all. Here, X is low, or high. Try both, and you've proved it."
+ ],
+ [
+  "unit",
+  "Start with X, then a piece of plain wire. The wire is always closed, so it's a one. Only X decides. X times one is X."
+ ],
+ [
+  "twin",
+  "Now X, side by side with another X. The same wire works both. So they close together, and they open together. The second one adds nothing. X plus X is X."
+ ],
+ [
+  "school",
+  "In school, that would be two X. But this plus doesn't count the paths. It asks if there is one. In a row it's the same story. X times X is X."
+ ],
+ [
+  "always",
+  "X, side by side with not X. When one opens, the other closes. So it always conducts, like a plain wire. X plus not X is one."
+ ],
+ [
+  "share",
+  "Now X then Y, side by side with X then Z. Both paths begin with the same question. So ask it once, and split afterwards. X times, Y plus Z. Four switches became three. And that move does work in school."
+ ],
+ [
+  "puzzle",
+  "Your turn. X, side by side with X then Y. Which switches can you take out?"
+ ],
+ [
+  "absorb",
+  "If X is closed, the top path is enough. If X is open, both paths are cut. So Y never gets a say. X plus X Y is X."
+ ],
+ [
+  "letters",
+  "The letters can find that too. X is X times one. Pull out the X. One plus Y is a plain wire, with something beside it. Still a plain wire. So, X."
+ ],
+ [
+  "odd",
+  "The next one looks wrong. X, side by side with Y then Z. The claim is, that's the same as X plus Y, times X plus Z."
+ ],
+ [
+  "fails",
+  "Put in school numbers. One, two, three. One side gives seven. The other gives twelve."
+ ],
+ [
+  "trace",
+  "But now trace the switches. If X is closed, both drawings conduct. If X is open, both of them need Y and Z. That's every case. So here, plus can be shared out, the same way times can."
+ ],
+ [
+  "useful",
+  "What is it good for? Take X, side by side with not X then Y. Share out the X. X plus not X is one. So all that's left is X plus Y. The bar was a waste."
+ ],
+ [
+  "cancel",
+  "One school move is not allowed. You can't take the same thing away from both sides. If Z is closed, both of these conduct, and X and Y can still be different."
+ ],
+ [
+  "back",
+  "Now, the carry. Not X, Y, Z. X, not Y, Z. X, Y, not Z. And all three."
+ ],
+ [
+  "hunt",
+  "Which move makes a letter vanish? A letter, plus its opposite. So look for two paths that are the same, except for one bar."
+ ],
+ [
+  "first",
+  "The first and the last. Y and Z are in both. Only X is different. So those two could shrink into one."
+ ],
+ [
+  "stuck",
+  "But the second path fits the last one too. And so does the third. All three need it, and there's only one."
+ ],
+ [
+  "copy",
+  "So make copies. X plus X is X, and that works for a whole path as well. The same path again, beside itself, changes nothing. So take three."
+ ],
+ [
+  "climb",
+  "That's eighteen switches. It got worse. But now everyone has a partner."
+ ],
+ [
+  "pair",
+  "Pull out Y and Z. Not X plus X is a plain wire. It's gone."
+ ],
+ [
+  "pairb",
+  "Pull out X and Z. Not Y plus Y. Gone."
+ ],
+ [
+  "pairc",
+  "Pull out X and Y. Not Z plus Z. Gone."
+ ],
+ [
+  "sense",
+  "And that makes sense. If X and Y are both high, there's a carry, whatever Z is doing. So asking about Z was a waste. Any two of the three are enough."
+ ],
+ [
+  "five",
+  "Six switches. And Z is in two of the paths. Pull it out. Z, then X or Y. And beside it, X then Y. Five."
+ ],
+ [
+  "check",
+  "Is it still the same table? There are only eight cases. Run them through both."
+ ],
+ [
+  "saved",
+  "There are no bars left, so those inverters are gone too. Five switches, five in the mirrored half, two to turn it over. Thirty-two transistors became twelve."
+ ],
+ [
+  "small",
+  "Is five the smallest? The algebra can't say. It found a way down. It never told us we'd reached the bottom."
+ ],
+ [
+  "tried",
+  "But small circuits can be tried, one by one. So for this film, a computer did it. Every way to wire up one, two, three, or four switches, bars and crossings allowed. Not one gives this table. So for one output, drawn the way we draw it, five is the smallest."
+ ],
+ [
+  "ten",
+  "Other tricks go lower. There are complete adders with only ten transistors. But some of their wires stop short of a full high, or a full low. You pay somewhere else."
+ ],
+ [
+  "stays",
+  "That's the carry. Now the digit that stays. It's on for one, or for three. Four rows. Twelve switches again."
+ ],
+ [
+  "nopair",
+  "Look for two paths that differ in a single bar. There are none. Any two of these rows differ in two places. So that move can't even start."
+ ],
+ [
+  "flipall",
+  "There's a reason. Change any one wire, in any case, and this digit flips. So there's never a wire you can ignore."
+ ],
+ [
+  "xor",
+  "To see it clearly, drop to two wires. One and zero, on. Zero and one, on. Two the same, off. It asks one question. Are they different?"
+ ],
+ [
+  "name",
+  "X and not Y, or not X and Y. It's called exclusive or. One or the other, but not both. Its sign is a plus in a circle. It's adding, with the carry thrown away."
+ ],
+ [
+  "flip",
+  "Now read it as a flip. When Y is low, X comes straight through. When Y is high, X comes out upside down."
+ ],
+ [
+  "chainx",
+  "So take that result, and let Z flip it again. Start at zero. Each high wire flips it once. One flip, on. Two flips, off. Three, on."
+ ],
+ [
+  "oddn",
+  "On means an odd number of ones. That's our digit. X, exclusive or Y, exclusive or Z."
+ ],
+ [
+  "reuse",
+  "But we can build it for less, because we already have the carry. When is the digit on? When something is high, and it didn't carry. Or, when all three are high."
+ ],
+ [
+  "seven",
+  "X or Y or Z, then not carry. And beside that, X, Y, Z. Seven switches. All eight cases agree."
+ ],
+ [
+  "free",
+  "And not carry is free. The paths pull their wire low, so not carry comes out first. The inverter only turns it over afterwards."
+ ],
+ [
+  "mirror",
+  "One thing is still missing. The mirrored half of the carry. It must conduct exactly when our five don't. So put one long bar over everything."
+ ],
+ [
+  "break",
+  "How do you break a long bar? Side by side is cut only when every path is cut. So plus becomes times. A row is cut when any one switch is open. So times becomes plus."
+ ],
+ [
+  "break_b",
+  "Do it again, all the way in, until every bar sits on a single letter."
+ ],
+ [
+  "open",
+  "Now share out the last bracket. Look at the second part. If X and Y are both low, the bracket beside them is closed anyway. So it can go."
+ ],
+ [
+  "same",
+  "Look at the shape. Z, then X or Y. And beside it, X then Y. It's the same drawing. Only now, every letter has a bar."
+ ],
+ [
+  "vote",
+  "It had to be. If there aren't two high wires, there are at least two low ones. And p-MOS closes on a low wire. So the bars cost nothing."
+ ],
+ [
+  "total",
+  "The digit needs a mirrored half too. Seven more, in the same shape. So, ten transistors for the carry. Fourteen for the digit. Two inverters, four more. One column, twenty-eight transistors. It's a real design, called the mirror adder."
+ ],
+ [
+  "shannon",
+  "Claude Shannon's paper on this grew out of his master's thesis, from nineteen thirty-seven. One of its last examples is a circuit that adds, in zeros and ones."
+ ],
+ [
+  "brick",
+  "There's another way to build it, from one small brick, used again and again. The NAND. Four transistors, and it's low only when both inputs are high."
+ ],
+ [
+  "half",
+  "First, add only X and Y. An exclusive or for the digit, and X times Y for the carry. That's a half adder. It has no place for a third wire."
+ ],
+ [
+  "second",
+  "So use a second one, to add Z to that digit. Now there are two carries. Can both be high? If the first pair carried, its digit is zero. And zero plus Z can't carry. So one carry, at most."
+ ],
+ [
+  "nandx",
+  "How do you get an exclusive or from NANDs? NAND the two wires. That says, not both. Now X, and not both. So, X alone. Y, and not both. So, Y alone. And we want either one."
+ ],
+ [
+  "bars",
+  "But those two also come out of NANDs, so each has a bar on top. Put them into one last NAND. Break its long bar, and the row turns into side by side. Two bars on one thing cancel. It's the plus we wanted."
+ ],
+ [
+  "nine",
+  "Four NANDs for each half, and one to join the carries. Nine NANDs. Thirty-six transistors. More than twenty-eight, but only one kind of brick to get right."
+ ],
+ [
+  "line",
+  "Either way, we have a column. Now make four. The carry out of each one is the Z of the next. The first has nothing before it, so its Z is held low."
+ ],
+ [
+  "load",
+  "Now put in a seven. And a three."
+ ],
+ [
+  "runa",
+  "One and one. Zero stays, one moves on."
+ ],
+ [
+  "runb",
+  "One, one, and the carry. One stays, one moves on."
+ ],
+ [
+  "runc",
+  "One, zero, and the carry. Zero stays, one moves on."
+ ],
+ [
+  "rund",
+  "And here, only the carry. One stays."
+ ],
+ [
+  "result",
+  "One, zero, one, zero. An eight, and a two. Ten."
+ ],
+ [
+  "atonce",
+  "But I told that too neatly. No column waits for its turn. All four start at the same moment, with whatever is on their wires."
+ ],
+ [
+  "early",
+  "So run it again, and call the time one column needs a step. After one step, no column has heard about its neighbour's carry. The wires say four. After two steps, they say two. After three, ten."
+ ],
+ [
+  "clean",
+  "If you looked too early, you got a wrong number, and it looked just as good as a right one. Real columns don't move in such neat steps, but the danger is the same."
+ ],
+ [
+  "clock",
+  "So a chip works to a beat. Engineers find the slowest case, and make the beat longer than that. Nobody uses the answer before the next beat. That beat is called the clock."
+ ],
+ [
+  "worst",
+  "What's the slowest case? A carry that has to cross every column. Fifteen, plus one. It says fourteen. Then twelve. Then eight. Then zero."
+ ],
+ [
+  "over",
+  "Zero? The last carry did come out, on the left. It's worth sixteen. But there's no wire there to take it. Add a fifth wire, and the answer is right. Leave it out, and the count starts again from zero. That's an overflow."
+ ],
+ [
+  "ahead",
+  "Now make it sixty-four columns. That's a long way for one carry. So fast adders spend extra switches, to work out the carry for a whole group of columns at once. Fewest switches isn't always fastest."
+ ],
+ [
+  "end",
+  "Seven plus three. No part of this knows what a seven is. Each column only has paths, that close for the right rows."
+ ],
+ [
+  "gone",
+  "Now take the seven and the three away. The wires go low, and the ten is gone."
+ ],
+ [
+  "next",
+  "But the next sum may need that ten. Something has to hold on to it. So how can a switch remember?"
+ ]
+]

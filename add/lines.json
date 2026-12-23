@@ -1,0 +1,154 @@
+[
+[
+"press",
+"Seven. Plus. Three. Ten."
+],
+[
+"ask",
+"But there's nothing inside that calculator except switches. So how does a switch add?"
+],
+[
+"wires",
+"Start with the seven. Inside, it's four wires. Each one is low, or high. We write zero, or one."
+],
+[
+"switch",
+"And a switch decides whether a wire goes high. Closed, the current gets through. Open, it doesn't."
+],
+[
+"letter",
+"Give the switch a letter. X. When X is one, it's closed. When X is zero, it's open."
+],
+[
+"chip",
+"In a chip, no finger presses it. Another wire does. When that wire goes high, it pulls electrons into the gap, and the gap conducts. That's a transistor."
+],
+[
+"row",
+"Now put two switches in a row. X, then Y."
+],
+[
+"rowt",
+"Zero and zero. Dark. One and zero. Dark. Zero and one. Dark. One and one. Light."
+],
+[
+"times",
+"Look at those numbers. It's multiplication. So we write X times Y."
+],
+[
+"side",
+"Now put them side by side. The current needs only one way through."
+],
+[
+"plus",
+"So we write X plus Y. Zero plus one is one. And one plus one?"
+],
+[
+"still",
+"Still one. A light can't be more than on."
+],
+[
+"bar",
+"One last kind. A switch that works backwards. When X goes high, it opens. We put a bar on top, and call it not X."
+],
+[
+"law",
+"Set X next to not X. When one opens, the other closes. So there's always a way through. X plus not X is one."
+],
+[
+"fan",
+"That's the whole algebra. Now watch what it can do. Run a fan if it's hot, and dark. Or if it's hot, and not dark."
+],
+[
+"fanq",
+"Hot is X. Dark is Y. X times Y, plus X times not Y. Four switches."
+],
+[
+"pull",
+"X is in both. So pull it out front, just like in school."
+],
+[
+"one",
+"And Y plus not Y is one. We just saw it. It's a plain wire."
+],
+[
+"left",
+"X times one is X. The dark never mattered. Four switches became one."
+],
+[
+"sum",
+"Now let's really add. Zero plus zero is zero. One plus zero is one. One plus one is two, and in wires, two is one, zero."
+],
+[
+"half",
+"The left wire is the carry. It's only on when both are on. That's X times Y. Two switches, and they've done some arithmetic."
+],
+[
+"right",
+"The right wire is on when exactly one of them is. X times not Y, plus not X times Y."
+],
+[
+"seven",
+"Seven plus three. Four columns. The first is easy. One plus one is zero, carry one."
+],
+[
+"three",
+"But now the next column has three things to add. X, Y, and the carry coming in. Call it Z."
+],
+[
+"when",
+"When does it carry again? When at least two of the three are on."
+],
+[
+"ways",
+"There are four ways for that to happen. Not X. Not Y. Not Z. Or all three."
+],
+[
+"twelve",
+"It works. But it's twelve switches, for one carry."
+],
+[
+"copy",
+"So let's shrink it. Remember, one plus one is still one. So anything plus itself is just itself. That means copies are free. Take three copies of the last one."
+],
+[
+"pair",
+"Give one to each of the others. Now look at the first pair. Y and Z are in both. X, plus not X, is one. So it vanishes."
+],
+[
+"again",
+"The same thing happens to Y. And to Z."
+],
+[
+"two",
+"Look at what's left. Any two of the three. The algebra found our own sentence."
+],
+[
+"five",
+"Pull out Z, and there are only five switches."
+],
+[
+"check",
+"Is it really the same? There are only eight cases. Try them all."
+],
+[
+"stay",
+"And the other wire, the digit that stays, is on for an odd number of ones. One, or three."
+],
+[
+"run",
+"Now let it run. One and one. Zero, carry one. Three ones. One, carry one. One and the carry. Zero, carry one. And the last carry drops in. One."
+],
+[
+"ten",
+"One, zero, one, zero. That's an eight, and a two. Ten."
+],
+[
+"end",
+"So nothing in there knows what a number is. It's only switches, laid out so that the current has no choice but to do the algebra."
+],
+[
+"next",
+"But let go of the keys, and the answer is gone. So next, we make a switch remember."
+]
+]

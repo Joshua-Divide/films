@@ -1,0 +1,334 @@
+[
+[
+"open",
+"This is a real drawing, by a real hand. What is it? A three? Or a nine? You might say, probably a three, but I'm not sure. Could a machine say that?"
+],
+[
+"old",
+"In the first film, a machine told threes from eights. Every inked square pushed one way or the other, and the pushes were added up. Above zero, eight. Below zero, three. One total, for two answers."
+],
+[
+"ten",
+"But there are ten digits. A line has only two ends. So where do the other eight go?"
+],
+[
+"number",
+"Here's a tempting idea. Let the total be the digit itself. If it comes out near four, say four."
+],
+[
+"numtry",
+"I trained that, on a thousand drawings. Then I showed it ours. Five point seven three. Round it. A six."
+],
+[
+"between",
+"Nobody would call this a six. But look where six is. Halfway between three and nine. On a line, a machine that's torn between two answers can only land in the middle."
+],
+[
+"names",
+"The digits have an order when we count. As shapes, they don't. A three looks far more like a nine than like a four. So these are names, not amounts. On fresh drawings, this machine got ninety-three right, out of three hundred and ninety-seven."
+],
+[
+"scores",
+"So give every answer its own total. One set of knobs collects pushes for zero. Another set, for one. Another, for two. Ten of the old machines, side by side, all looking at the same drawing. Six hundred and fifty knobs."
+],
+[
+"show",
+"I trained those too. How, comes later. Here's what they say about our drawing. For zero, minus two point nine. For two, one point three. For three, nine point four. And for nine, eight point six. Call these numbers scores. The highest wins. Three."
+],
+[
+"but",
+"Which is right. On the fresh drawings, three hundred and eighty-one are. But nine point four what? Is that sure? The nine was close behind, and the machine has no way to say so."
+],
+[
+"mean",
+"So what would it mean, to be seventy percent sure? This drawing is a three, or it isn't. It can't be seven tenths of a three."
+],
+[
+"promise",
+"But collect a hundred drawings where the machine said seventy percent. If about seventy of them turn out right, the number was honest. So it's a promise about many cases, never about one. Weather forecasts are checked the same way. Near the end, we'll check ours."
+],
+[
+"rules",
+"What must such numbers obey? Exactly one of the ten answers is right. So the ten numbers share out one whole. None below zero. All together, one hundred percent. And a higher score never gets a smaller share."
+],
+[
+"three",
+"Take only three answers first, with easy scores I made up. Two. One. And minus one."
+],
+[
+"divide",
+"The obvious way to share. Add them up. That's two. Then divide each one by the sum. A hundred percent. Fifty percent. And minus fifty percent. That can't be a share of anything."
+],
+[
+"cut",
+"So turn anything negative into zero? Two thirds. One third. Nothing. But now minus one and minus fifty look the same. And zero percent means impossible. One badly written five, and the impossible has happened."
+],
+[
+"want",
+"So what do we want? A number that's always above zero. That grows when the score grows. And since scores are built by adding pushes, one more push should do the same thing, wherever you start."
+],
+[
+"double",
+"Try this. Every point you gain doubles you. A score of zero counts as one. One, counts as two. Two, four. Three, eight. And going down, you halve. Minus one, a half. Minus two, a quarter. It gets tiny, but it never gets to zero."
+],
+[
+"powers",
+"That's two, to the power of the score. So our three become four, two, and a half. Six and a half, all together. Now divide. Sixty-one point five percent. Thirty point eight. Seven point seven."
+],
+[
+"gap",
+"And look what a gap means. These two are one point apart, so one gets double the other. Now raise all three scores by five. Every power grows thirty-two times. So does the sum. And the shares don't move. Only the differences count."
+],
+[
+"whytwo",
+"But why two? Why not ten? Then we get a hundred, ten, and a tenth. Ninety-one percent for the winner. It sounds surer. But turn up the knobs, so that every score stretches, and doubling gives you the same. So the base isn't a deep choice. Take a convenient one."
+],
+[
+"slope",
+"Convenient for what? For nudging. So draw the powers of two. The score goes across. The power goes up. At zero, the height is one, and the curve climbs with a slope of zero point six nine. At one, the height is two, and the slope is one point three nine. Twice the height, twice the slope."
+],
+[
+"base",
+"It's like that everywhere. The slope is zero point six nine, times the height. For the powers of ten, it's two point three times the height. So in between, there must be a base where it's exactly one times. Where the slope is the height. That base is about two point seven one eight. It's called E."
+],
+[
+"soft",
+"So use E. Seven point three nine. Two point seven two. Zero point three seven. Add them. Ten point four eight. And divide. About seventy-one percent. Twenty-six. Three and a half."
+],
+[
+"name",
+"This is called softmax. A hard maximum would give the winner everything. The soft one gives it most, and leaves something for the rest."
+],
+[
+"real",
+"Now our drawing, with all ten scores. E to the nine point four is about twelve thousand. For the nine, about five thousand two hundred. The others hardly count. Share it out. Seventy percent, three. Thirty percent, nine. Probably a three, but I'm not sure."
+],
+[
+"two",
+"And with only two answers? Three or eight, as in the first film. Only the difference counts. So slide both scores, until the three's is zero. One number is left. That's the old total."
+],
+[
+"curve",
+"Give it a graph. The total goes across, and the share for eight goes up. Total zero. Both powers are one. Fifty percent. Total two. Eighty-eight. Four. Ninety-eight. Minus two. Twelve. Join them, and you get an S. It leans towards a hundred, and never arrives."
+],
+[
+"sign",
+"It's called the logistic curve, or the sigmoid. So one total was enough for two answers. We just read its sign, and threw the rest away."
+],
+[
+"wrong",
+"Now it has to learn. So we need a price, for being wrong. We do know the truth. A person wrote it down. This was a three. So the truth is a hundred percent for three, and zero for the others."
+],
+[
+"count",
+"The simplest price is to count mistakes. Here are the ten totals, half trained, on a thousand drawings. Seventy-two are wrong. Nudge one knob by a thousandth. Still seventy-two. I nudged all six hundred and fifty, one at a time. The count moved for only nine of them. No change means no slope. It can't feel which way is down."
+],
+[
+"straight",
+"So use the shares. The right answer got seventy percent. Charge for the thirty that's missing. That does have a slope. But it rewards bluffing. Say drawings like this are threes seven times in ten. An honest seventy costs zero point four two, on average. Shouting a hundred costs only zero point three."
+],
+[
+"squares",
+"Then square what's missing, as we did with the taxi. That cures the bluffing. But take two answers, and a total of minus six for the right one. A quarter of one percent. It's sure, and it's wrong. And out here, the S is almost flat. Nudge the total, and the share hardly moves. So the price hardly moves. It's badly wrong, and it barely feels it."
+],
+[
+"pile",
+"So look at it another way. Three drawings. The right answers got a half, a quarter, and an eighth. What chance did the machine give to all three together? Half of a quarter of an eighth. One in sixty-four. That's a fair test. How likely did you say it was, the thing that really happened?"
+],
+[
+"tiny",
+"But we have a thousand drawings. If each right answer gets a tenth, the chance is a one, a thousand places after the point. An ordinary computer number can't even hold that."
+],
+[
+"halve",
+"So don't multiply. Count how often you halve. To get a half, once. A quarter, twice. An eighth, three times. And one in sixty-four, six times. One, plus two, plus three. The chances multiply, but the counts just add."
+],
+[
+"log",
+"A count like that is called a logarithm. It undoes a power. Two to the power of three is eight. So the logarithm of eight, is three."
+],
+[
+"graph",
+"Now draw it as a price. Across, the share that the right answer got. Up, the number of halvings. All of it. Zero. A half. One. A quarter. Two. An eighth. Three. Between the dots, the count isn't whole. Seventy percent is about half a halving. And towards zero, it climbs without end. Call the truth impossible, and no price is high enough."
+],
+[
+"nat",
+"We chose E for the powers. So count in steps of E, not in halvings. The same curve, only every height is multiplied by zero point six nine. This is the natural logarithm. For seventy percent, the price is zero point three six."
+],
+[
+"minus",
+"Shares are below one, so their logarithms are negative. A minus sign turns them into a price. That's the whole formula. Minus the logarithm, of the share you gave to the right answer. And the wrong answers? They don't need their own price. What they take is missing here."
+],
+[
+"honest",
+"Does it reward bluffing? Seven times in ten again. Say seventy, and it costs zero point six one. Say ninety, zero point seven six. Say ninety-nine, one point three nine. The cheapest thing to say is what you really expect."
+],
+[
+"cross",
+"It's called cross entropy. Entropy is Claude Shannon's measure from nineteen forty-eight. Roughly, the average surprise. And cross, because there are two sides. The world picks the answers. The machine sets the odds."
+],
+[
+"blame",
+"Now the last film's question. Blame flows backwards, from the price to every knob. So where does it start? Here, at the scores. If this score goes up a little, what happens to the price?"
+],
+[
+"back",
+"Take the easy three again. Two, one, and minus one. And say the drawing was really a nine. The nine got twenty-six percent. So the price is one point three five."
+],
+[
+"write",
+"Write it out. Minus the logarithm, of the nine's power, over the sum. Logarithms turn dividing into subtracting. So it's the logarithm of the sum, minus the logarithm of the nine's power. And that one undoes the power. Only the score is left."
+],
+[
+"own",
+"Now nudge a score, and watch the two pieces. The second one is easy. Nudge the nine, and the price falls by exactly as much. Nudge any other, and nothing happens here. One, for the right answer. Zero, for the rest. That's the truth."
+],
+[
+"sumup",
+"Now the sum. Nudge the three by a hundredth. With E, the slope is the height, so its power grows by about one percent. But it's only seventy-one percent of the sum. So the whole sum grows by seventy-one percent, of one percent. And growing by one percent is just a hundredth of a step of E. So the logarithm rises by seventy-one percent of our nudge. The slope is the share."
+],
+[
+"result",
+"Put them together. The blame at a score is the share it got, minus the truth. That's all of it. P, minus Y."
+],
+[
+"nums",
+"The three got zero point seven one, and deserved nothing. So push it down. The nine got zero point two six, and deserved one. Minus zero point seven four. Push it up. The five, down a little. Add the blames, and you get zero. What one gains, the others lose."
+],
+[
+"check",
+"Don't trust the algebra. Nudge each score by a thousandth, and measure. Zero point seven oh five. Minus zero point seven four oh. Zero point oh three five. It holds."
+],
+[
+"strong",
+"And the one that was sure, and wrong? At minus six, the squares pushed with zero point zero zero five. This pushes with almost one. Two hundred times harder. And would two have worked instead of E? Yes. Use it in the powers and in the price, and the extra factors cancel. E just saves us from carrying them."
+],
+[
+"net",
+"So let's train a real network. Sixty-four squares go in. Then thirty-two neurons. Each one adds up its pushes, and bends. Then ten scores, and ten shares. Two thousand four hundred and ten knobs, all set at random."
+],
+[
+"piles",
+"We have one thousand seven hundred and ninety-seven drawings. A thousand to train on. Three hundred and ninety-seven to watch, while it learns. And four hundred, locked away."
+],
+[
+"zero",
+"Before training, every share is around a tenth. The price is about two point three. That's what guessing costs, with ten answers."
+],
+[
+"steps",
+"Now, twenty drawings at a time. Shares, minus truth, sent backwards, and one small step. Follow this fresh eight. After fifty steps, twenty-two percent. After a hundred, it thinks it's a five. Two hundred. Forty-seven percent. A thousand. Ninety-eight."
+],
+[
+"fresh",
+"Of all the fresh drawings we watch, fifty-three were right at the start. After fifty steps, two hundred and ninety. After a thousand, three hundred and eighty-one. I looked at twelve moments, up to ten thousand steps. The fresh price was lowest at five thousand. So that's where we stop."
+],
+[
+"test",
+"Now unlock the last pile. Four hundred drawings. Three hundred and ninety-one, right."
+],
+[
+"missed",
+"And here are the nine it missed. This eight, it called a one. This nine, a five. This six, an eight, and it was ninety-nine point eight percent sure. Some of these would trouble you too. Not all of them."
+],
+[
+"mix",
+"Which digits does it mix up? Nine misses are too few to say. So train nine networks, each without a ninth of the drawings, and let each one answer only what it never saw. Truth goes down the side. The answer goes across. Forty-two mistakes, in all one thousand seven hundred and ninety-seven. Eights and ones, seven times. Then nines, with eights, fives and threes."
+],
+[
+"friends",
+"Remember the five that fooled our first machine? It's a five. More than ninety-nine percent. And the three that it missed? Sixty percent three. Thirty-six percent two. Right, and unsure. That's what we wanted."
+],
+[
+"inside",
+"What do the neurons in the middle look for? Nobody told them anything. But each has sixty-four knobs, so lay them over the squares. Solid means, ink here wakes it up. A ring means, ink here keeps it quiet."
+],
+[
+"readable",
+"This one, we can read. It wants ink on the left, and an empty centre. And it wakes up for zeros, fours, and sixes. That makes sense. There, the pen comes down on the left."
+],
+[
+"messy",
+"But this one? A bit of everything. I can't give it a name. And three of the thirty-two almost never wake up at all. If you're only shown the pretty ones, be careful. Switch off the pretty one, and eleven more drawings go wrong. Switch off this one, and it's twenty-four."
+],
+[
+"worth",
+"So was the middle layer worth it? Go back to the ten plain totals, without it. The same training, the same locked pile. Three hundred and eighty-seven. With the layer, three hundred and ninety-one."
+],
+[
+"twenty",
+"Four drawings could be luck. So I split everything again, twenty times. On average, three hundred and eighty-six point two with the layer. Three hundred and eighty-five point six without. That's almost nothing. For small, neat drawings, plain adding is nearly enough."
+],
+[
+"flip",
+"So make it harder. Turn half of the drawings into white on black. You can still read them. Train both machines again. The plain totals get seventy-six, out of four hundred. With the layer, three hundred and eighty-eight."
+],
+[
+"whyflip",
+"Because now, ink in this square can speak for a three, or against it. It depends on all the others. A plain total gives a square one push, for ever. Neurons that bend can switch between two ways of looking. That's what the layer buys."
+],
+[
+"calib",
+"Now, the promise. When it says ninety percent, is it right nine times in ten?"
+],
+[
+"ninety",
+"Take all the drawings again, each answered by a network that never saw it. Sixty-seven of them got between eighty-five and ninety-five percent. On average, it claimed ninety-one. And sixty of the sixty-seven were right. That's just under ninety percent. It's a small count, so a few either way would be luck. But it kept its word."
+],
+[
+"diag",
+"Do that at every level. What it claimed goes across. How often it was right goes up. Perfect honesty is this diagonal. Around fifty-five percent, eleven of twenty-two. Around eighty-six, twenty-eight of thirty-seven. Around ninety-six, a hundred and fifty-four of a hundred and fifty-eight. Close, but with so few drawings, the lower dots are shaky."
+],
+[
+"hands",
+"But all those drawings came from the same hands. So train on the start of the file, and test on the last four hundred, which seem to come from other writers. It claims ninety-six percent, on average. It gets ninety-two. The world moved a little, and the confidence didn't."
+],
+[
+"modern",
+"It can be much worse. In twenty seventeen, researchers tested the large networks of their day, and found many far too sure of themselves. A simple repair often worked well. One extra knob, that shrinks all the scores together, set on drawings kept aside."
+],
+[
+"noise",
+"Now show it something that isn't a digit. Random ink. It says two. More than ninety-nine percent. I made a thousand of these. For four hundred and thirty-four of them, it was over ninety percent sure."
+],
+[
+"letters",
+"The letter H? A four. The letter X? An eight. The letter T? A one. And a seven, upside down? Also a one. Each time, more than ninety-nine percent."
+],
+[
+"whysure",
+"Why so sure? Look at what softmax does. It shares out one whole, among ten boxes. There's no box for, none of these. And it only sees differences, so one score just has to beat the others. It never said, this is an eight. It said, if it's one of my ten, it's the eight."
+],
+[
+"refuse",
+"Can we repair it? We could let it refuse, whenever it's below ninety percent. On the locked pile, it then answers three hundred and seventy-three, and only four are wrong. That's useful. But those four hundred and thirty-four noise drawings walk straight through."
+],
+[
+"eleven",
+"So add an eleventh box. None of these. And train it with a hundred drawings of noise. Now it catches all thousand of the others. And the digits don't suffer. But the X is still an eight, and the T is still a one."
+],
+[
+"strange",
+"It learned the strange things we showed it. Not strangeness. There are better detectors, but none that catches everything. So somebody has to decide what may reach the machine, and who looks when it isn't sure."
+],
+[
+"words",
+"The same ending is at work, when a language model writes. It gives a score to every piece of text it knows. For GPT two, that was fifty thousand, two hundred and fifty-seven. Then powers of E. Then shares. Then one is picked, and that's the next piece."
+],
+[
+"words2",
+"In its basic training, the price is the same too. Minus the logarithm of the share it gave to the piece that really came next. So its percentages are about what comes next in a text. Not about what's true."
+],
+[
+"hist",
+"None of this is new. Pierre Verhulst used the S curve in eighteen thirty-eight, for growing populations. In eighteen sixty-eight, Ludwig Boltzmann used powers of E, for how energy is shared among molecules. And around nineteen ninety, John Bridle put them at the end of a neural network, and called it softmax."
+],
+[
+"end",
+"So, how does a network read? It gives every answer a score. Powers make the scores positive. Sharing makes them one whole. The logarithm makes it expensive to be sure and wrong. And the blame is simply what it said, minus what was true."
+],
+[
+"last",
+"And when a machine tells you ninety percent, ask two things. Ninety percent, out of which answers? And has anyone counted?"
+]
+]

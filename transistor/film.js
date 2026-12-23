@@ -1,0 +1,1 @@
+import{stage}from"../stage.js";import{role}from"../eq.js";import a from"./a.js";import b from"./b.js";import late from"./late.js";import{Engine}from"../flat.js";const tex=[];function build(eng,V){const st=stage(V);a(st);b(st);late(st);return st.film()}export{Engine,build,tex};

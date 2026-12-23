@@ -1,0 +1,1 @@
+import{mk}from"./ctx.js";import a from"./a.js";import b from"./b.js";import c from"./c.js";import d from"./d.js";import late from"./late.js";import{Engine}from"../flat.js";const tex=[];const build=(eng,V)=>{const st=mk(V);for(const part of[a,b,c,d,late])part(st);return st.film()};export{Engine,build,tex};

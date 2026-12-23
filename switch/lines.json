@@ -1,0 +1,394 @@
+[
+ [
+  "q",
+  "There are twenty-eight billion switches in one laptop chip. Not wires. Switches."
+ ],
+ [
+  "qq",
+  "But there are no lights to turn on in there. So what does a computer want with a switch?"
+ ],
+ [
+  "room",
+  "Start with something smaller. A battery here. And a lamp, in the next room."
+ ],
+ [
+  "one",
+  "Run a wire from the battery to the lamp. Still dark. Why?"
+ ],
+ [
+  "loose",
+  "Copper is full of loose electrons. The battery pushes them along, towards the lamp."
+ ],
+ [
+  "pile",
+  "But at the lamp, the road ends. They squeeze up, and electrons push each other away. So the crowd pushes back, and everything stops."
+ ],
+ [
+  "back",
+  "They need somewhere to go. So give them a second wire, back to the other end of the battery."
+ ],
+ [
+  "loop",
+  "Now it's a loop. Nobody has to stop, so everybody moves. That's all a circuit is. A loop."
+ ],
+ [
+  "cur",
+  "Pick one spot, and count how much charge goes past it each second. That's the current. The push that keeps it moving is the voltage."
+ ],
+ [
+  "glow",
+  "Inside the lamp, the wire gets very thin. The electrons are forced through, bumping into the atoms all the way, until the wire is so hot that it glows."
+ ],
+ [
+  "used",
+  "Does the lamp use them up? No. Every electron that goes in comes out again. What they hand over is energy, and the battery pays for it."
+ ],
+ [
+  "far",
+  "And the lamp doesn't wait for electrons to come all the way from the battery. The wire was full of them already. Push at one end, and almost at once, the whole loop is moving."
+ ],
+ [
+  "off",
+  "Now turn it off. The battery can't help. It never stops pushing. So cut the loop."
+ ],
+ [
+  "gap",
+  "One small gap, and the lamp is dark. But it's only a bit of air. Why can't they cross?"
+ ],
+ [
+  "hold",
+  "Inside the copper, an electron wanders freely. But if it steps outside, the metal it left pulls it straight back. In a cold wire, almost none of them get away."
+ ],
+ [
+  "air",
+  "And the air can't help. It has hardly any loose electrons of its own."
+ ],
+ [
+  "both",
+  "So on this side, they pile up. On that side, the first ones leave, and nobody comes to take their place. In a blink, the drift stops all the way round, on both sides of the gap."
+ ],
+ [
+  "spark",
+  "Can a push ever be strong enough? Yes. At about three thousand volts for every millimetre, the air itself breaks apart. That's a spark. Lightning is a very big one."
+ ],
+ [
+  "def",
+  "So that's a switch. Not a box on the wall. It's a gap in a loop, that something can close, and open again. Pulling out a plug counts too."
+ ],
+ [
+  "small",
+  "And notice who does the work. Closing the gap takes one small push. The battery does all the rest."
+ ],
+ [
+  "school",
+  "But a computer isn't a room with a lamp. So where does it need one? Try a sum from school. Twenty-three, plus thirty-five."
+ ],
+ [
+  "sone",
+  "Three and five make eight. Two and three make five. Fifty-eight."
+ ],
+ [
+  "stwo",
+  "Now change one digit. Twenty-seven, plus thirty-five. Seven and five make twelve. Write two, carry one. And now, two and three make six."
+ ],
+ [
+  "same",
+  "The same two. The same three. A different answer. Because one message came from the column next door. Did you carry, yes or no?"
+ ],
+ [
+  "msg",
+  "A yes or a no fits on one wire. High for yes. Low for no."
+ ],
+ [
+  "job",
+  "And when it arrives, this column has to do one thing, or the other. Light the five, or light the six."
+ ],
+ [
+  "try",
+  "Can a plain wire do that? Let's try. Join the message straight to the six."
+ ],
+ [
+  "yes",
+  "High. The six lights up. Good."
+ ],
+ [
+  "no",
+  "Low. The six goes dark. Good again. But now the five should light, and nothing is pushing it."
+ ],
+ [
+  "only",
+  "A wire only passes on the push it gets. It can't turn a low into a light. And it can't stop anything else."
+ ],
+ [
+  "swing",
+  "So put a switch there, with two gaps and one arm. It rests on the five. When the message goes high, the arm swings over to the six. One gap opens, and the other closes."
+ ],
+ [
+  "two",
+  "Now both lamps are pushed by the battery. The message only moves the switch."
+ ],
+ [
+  "point",
+  "And that's what a computer wants with a switch. With one, a wire can change what another wire does. One result can choose what happens next."
+ ],
+ [
+  "press",
+  "So who moves it? Say you do. You watch the wire, and when it goes high, you press."
+ ],
+ [
+  "five",
+  "It works. But say you manage five presses a second."
+ ],
+ [
+  "years",
+  "In that one second, a laptop chip takes about four billion steps. To press once for each of them, you'd need twenty-five years."
+ ],
+ [
+  "inout",
+  "And even a perfect finger has a worse problem. Look at what goes in, and what comes out."
+ ],
+ [
+  "broken",
+  "A press goes in. A wire comes out, high or low. But the next switch is waiting for a press. So the chain ends after one link."
+ ],
+ [
+  "chain",
+  "Now let a wire work the switch. A wire goes in, and a wire comes out. So this one can work the next. And that one, the next."
+ ],
+ [
+  "row",
+  "Nobody stands in between. Change the first wire, and the change runs down the whole row by itself."
+ ],
+ [
+  "why",
+  "But some of those switches only pass the message on. They don't choose anything. So why not take them out, and use one long wire?"
+ ],
+ [
+  "fade",
+  "Because messages fade. On a long line, current leaks away, or gets used, all along it. And pushing it through the copper uses up some of the push. Inside a chip, a long wire is mostly slow. The cure is the same."
+ ],
+ [
+  "nine",
+  "Say each step keeps nine tenths. One volt goes in. Then point nine. Then point eight one. Then point seven three."
+ ],
+ [
+  "half",
+  "After seven steps, it's under half a volt. Is that high, or low? There's no telling."
+ ],
+ [
+  "big",
+  "Then why not push harder at the start? For seventy steps, you'd need about sixteen hundred volts at this end, to get one volt out at that end."
+ ],
+ [
+  "cost",
+  "And the energy to fill a wire grows with the square of the voltage. Sixteen hundred times the voltage is more than two million times the energy. For one message."
+ ],
+ [
+  "fresh",
+  "So try a switch after every step. This one closes for anything above half a volt. Point nine arrives. It closes. And behind it is a new supply, at one full volt."
+ ],
+ [
+  "again",
+  "So one volt goes out. Point nine arrives at the next. One volt goes out. After seven steps, or seven million, it's still one volt."
+ ],
+ [
+  "noise",
+  "It cleans up the wobbles too. Point eight comes in, or one point one. The switch just closes, and out goes one volt. Only a wobble of about half a volt could fool it."
+ ],
+ [
+  "low",
+  "And a low? Then the switch stays open, and nothing holds the next wire down. That takes a second switch. We'll get to it."
+ ],
+ [
+  "free",
+  "Isn't that something for nothing? No. The old push doesn't grow. It ends here. The new one comes from the battery, and the battery pays."
+ ],
+ [
+  "need",
+  "So we need a switch that a wire can work. But a wire just lies there. How can it move anything?"
+ ],
+ [
+  "oer",
+  "In eighteen twenty, Hans Christian Oersted had a compass lying near a wire. He switched on the current, and the needle turned."
+ ],
+ [
+  "mag",
+  "So a wire with a current in it acts like a magnet. A weak one."
+ ],
+ [
+  "deep",
+  "Why does it? Moving charges pull and push each other in a way that still ones don't. The next level down is Einstein's relativity. We'll stop here, and use it."
+ ],
+ [
+  "coil",
+  "One wire is weak. So wind it round and round. In the middle, every turn pushes the same way, and it all adds up."
+ ],
+ [
+  "iron",
+  "Then slide in a bar of iron. Iron is full of tiny regions, and each one is a magnet already. But they point every way at once, so they cancel out."
+ ],
+ [
+  "line",
+  "Switch on, and the coil turns them all the same way. Now the iron is a magnet too, and far stronger than the coil alone."
+ ],
+ [
+  "arm",
+  "Above it, put a small iron arm, on a hinge. A spring holds it up. And the arm carries one side of a gap."
+ ],
+ [
+  "run",
+  "Current in the coil. The iron pulls. The arm comes down, and the gap closes. The lamp is on."
+ ],
+ [
+  "let",
+  "Current off. Soft iron loses its magnetism almost at once, and the spring lifts the arm again."
+ ],
+ [
+  "sep",
+  "Look at the two loops. They never touch. Only the magnet reaches across. A weak current on this side opens and closes a strong one on that side."
+ ],
+ [
+  "relay",
+  "It's called a relay. That's an old word for fresh horses, waiting along the road to take over from tired ones."
+ ],
+ [
+  "tele",
+  "And that was its job. On long telegraph lines, messages faded. So a relay sent them on, with a fresh push from its own battery."
+ ],
+ [
+  "zuse",
+  "And since a relay can work another relay, you can build a computer out of them. In nineteen forty-one, in Berlin, Konrad Zuse did. It had two thousand relays or more, and took roughly five steps a second."
+ ],
+ [
+  "slow",
+  "Why only five? The arm is a lump of iron. It has to be pulled into motion, and stopped, and pulled back. When it lands, it even bounces."
+ ],
+ [
+  "ms",
+  "And one step takes several flips, one after another. Even a quick little relay, made today, needs about two thousandths of a second. In that time, our laptop chip takes eight million steps."
+ ],
+ [
+  "wear",
+  "And it wears out. The contacts hit each other, and small sparks eat the metal. Say it's good for ten million flips. At a billion flips a second, that's one hundredth of a second."
+ ],
+ [
+  "moth",
+  "Things get into the gap, too. In nineteen forty-seven, a relay computer at Harvard went wrong. In one of the relays, they found a moth. They taped it into the logbook."
+ ],
+ [
+  "cube",
+  "And they're big. Shrink each relay to a cube, one centimetre wide. Twenty-eight billion of them make a block as tall as a ten-storey building, and just as wide, and just as deep."
+ ],
+ [
+  "root",
+  "Slow, and worn, and jammed, all for one reason. To close the gap, we move a piece of metal."
+ ],
+ [
+  "light",
+  "So don't. Leave the gap open. An electron is almost two thousand times lighter than the lightest atom. Send the electrons across, on their own."
+ ],
+ [
+  "but",
+  "But we said they can't leave the metal. In a cold wire, they can't."
+ ],
+ [
+  "hot",
+  "So heat it, until it glows. Now some of them are moving fast enough to break away."
+ ],
+ [
+  "vac",
+  "Take the air out, so nothing gets in their way, and the hot metal can't burn. On the far side, put a plate, and let a battery pull them over."
+ ],
+ [
+  "fly",
+  "That's a current, straight across empty space. But it isn't a switch yet. We can't stop it."
+ ],
+ [
+  "grid",
+  "So put a wire mesh in between, and call it the grid. The electrons fly through its holes."
+ ],
+ [
+  "neg",
+  "Now crowd extra electrons onto the grid. Electrons push electrons away. So the ones behind it are held back, and the current stops."
+ ],
+ [
+  "near",
+  "But the plate is still pulling. How does a thin mesh win? It's closer. It sits right beside the place where they start."
+ ],
+ [
+  "take",
+  "And because it pushes them away, almost none of them land on it. So the wire that works the grid loses hardly anything."
+ ],
+ [
+  "tube",
+  "This is a vacuum tube. A gap that a wire can open and close, and nothing in it moves but electrons. Lee de Forest added the grid around nineteen oh six. He wanted it for radio."
+ ],
+ [
+  "eniac",
+  "About forty years later, it was a computer. ENIAC. About eighteen thousand tubes, and five thousand additions a second. Harvard's first big machine, with moving parts, managed three."
+ ],
+ [
+  "heat",
+  "But every tube has a heater. And it has to glow all the time, even while the tube does nothing."
+ ],
+ [
+  "power",
+  "Together, ENIAC took a hundred and fifty kilowatts. That's seventy-five kettles, boiling day and night."
+ ],
+ [
+  "burn",
+  "And heating and cooling wears a tube out. Even when the engineers had learned to look after them, one failed about every two days."
+ ],
+ [
+  "good",
+  "Bad tubes? Do the sum. Eighteen thousand of them, and one lost every two days. That's almost a hundred years for each tube. The tubes were good. There were just so many."
+ ],
+ [
+  "now",
+  "Now build our laptop chip out of them. Nine tubes would fail every second. And it would need more than two hundred large power stations."
+ ],
+ [
+  "list",
+  "So let's write down what we want. A wire must work it, and lose almost nothing. And it must send out a full, fresh push."
+ ],
+ [
+  "listb",
+  "Nothing heavy may move. Nothing may need to glow. And it must be tiny, and cheap enough to make by the billion."
+ ],
+ [
+  "solid",
+  "No moving arm. No heater. No empty space. So what's left? A solid lump, that just sits there."
+ ],
+ [
+  "lil",
+  "That idea is older than ENIAC. In the nineteen twenties, Julius Lilienfeld applied for a patent on it. A metal plate, held close to a thin solid, would control the current inside, without touching it. As far as we know, he never got one to work."
+ ],
+ [
+  "shock",
+  "In nineteen forty-five, William Shockley tried something similar at Bell Labs. It failed. John Bardeen worked out a reason. Electrons were stuck at the surface, and they blocked the push from getting in."
+ ],
+ [
+  "gold",
+  "Chasing that problem, Bardeen and Walter Brattain found another way. In December nineteen forty-seven, they pressed two gold contacts onto a lump of germanium. One could control the current through the other. It was named the transistor."
+ ],
+ [
+  "mos",
+  "But the plate wasn't finished. At the same lab, Mohamed Atalla found that a thin layer of glass, grown on silicon, quiets that surface. And around nineteen fifty-nine, he and Dawon Kahng made the plate work."
+ ],
+ [
+  "shrug",
+  "Bell Labs didn't want it. It was slow, and the telephones didn't need it. But it was easy to make, and you could put many on one piece."
+ ],
+ [
+  "count",
+  "By twenty eighteen, the world had made about thirteen sextillion transistors, and nearly all of them were this kind. That's more than a trillion, for every person alive."
+ ],
+ [
+  "lump",
+  "So here it is. A piece of silicon, with a plate on top. No arm. No glow. Nothing you could see move."
+ ],
+ [
+  "end",
+  "But think about what we're asking. Copper always lets electrons through. Glass never does. This one piece has to do both, and change over when a wire tells it to. How can it?"
+ ]
+]

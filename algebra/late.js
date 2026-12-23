@@ -1,0 +1,1 @@
+import{digit}from"./late1.js";import{mirror}from"./late2.js";import{nands}from"./late3.js";import{running}from"./late4.js";var stdin_default=(st,ctx)=>{for(const f of[digit,mirror,nands,running])f(st,ctx)};export{stdin_default as default};

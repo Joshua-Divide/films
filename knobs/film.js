@@ -1,0 +1,1 @@
+import{stage}from"../stage.js";import{Engine}from"../flat.js";import a from"./a.js";import b from"./b.js";import c from"./c.js";import d from"./d.js";import late from"./late.js";const tex=[];function build(eng,V){const st=stage(V);for(const part of[a,b,c,d,late])part(st,V);return st.film()}export{Engine,build,tex};

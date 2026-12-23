@@ -1,0 +1,1 @@
+import one from"./late1.js";import two from"./late2.js";import three from"./late3.js";import four from"./late4.js";var stdin_default=st=>{one(st);two(st);three(st);four(st)};export{stdin_default as default};

@@ -1,0 +1,350 @@
+[
+ [
+  "open",
+  "Look at these two drawings. One is a three. One is an eight. You knew at once. Now explain how you knew."
+ ],
+ [
+  "prog",
+  "That's harder. And it matters, because an ordinary program is exactly that, an explanation. To turn metres into centimetres, multiply by a hundred. Somebody knew the rule, and wrote it down."
+ ],
+ [
+  "grid",
+  "So let's write a rule for the drawings. First, what does the computer get? A grid. Eight squares by eight. In each square, a number for the ink. Zero is empty. Sixteen is full."
+ ],
+ [
+  "rule",
+  "Now the rule. An eight is closed on the left. A three is open there. So look at the left side. If there's any ink, say eight. If not, say three."
+ ],
+ [
+  "have",
+  "And here are two hundred real drawings to try it on. Under each one, a person has written the right answer."
+ ],
+ [
+  "tryit",
+  "A hundred and twenty-two right. The other seventy-eight are threes, and the rule calls them eights. A little ink had strayed into the left side."
+ ],
+ [
+  "patch",
+  "So patch it. A trace of ink isn't enough. Ask for at least eight, out of sixteen. A hundred and sixty-five right. Ask for twelve. A hundred and seventy. Ask for sixteen. It drops, because now it misses real eights."
+ ],
+ [
+  "hump",
+  "Put down a dot for every number we could have asked for. Up, over the top, and down again. Twelve is the best this rule can do. And thirty drawings are still wrong."
+ ],
+ [
+  "more",
+  "Why not write more rules? You can. But look at the ones that are left. Each needs its own excuse, and an excuse for one can break another. Then somebody new picks up a pen."
+ ],
+ [
+  "shift",
+  "But go back to that twelve. Nobody knew it was twelve. We tried a number, counted the mistakes, and kept the best one. That took no understanding of threes and eights. Only counting. And counting is what computers are good at."
+ ],
+ [
+  "name",
+  "So write a rule, but leave some numbers open. Then let the examples choose them. That's machine learning."
+ ],
+ [
+  "allq",
+  "Is that all? At heart, yes. What's left is which numbers to leave open, how to choose them, and how to know you haven't fooled yourself."
+ ],
+ [
+  "knob",
+  "Call an open number a knob, because we can turn it. We had one knob, and it watched one small patch. But we picked that patch ourselves. Why not let the examples pick that too?"
+ ],
+ [
+  "every",
+  "Give every square its own knob. Count a full square as one, and an empty one as zero. Then take the ink in a square, and multiply it by that square's knob."
+ ],
+ [
+  "sign",
+  "If the knob is above zero, ink here is a push towards eight. Below zero, a push towards three. At zero, ink here changes nothing."
+ ],
+ [
+  "vote",
+  "Now add up all sixty-four pushes. And add one more knob, which isn't tied to any square. It sets where the count begins. If the total is above zero, say eight. Below zero, say three."
+ ],
+ [
+  "model",
+  "Numbers go in, knobs act on them, and an answer comes out. That's called a model."
+ ],
+ [
+  "shape",
+  "Who decided to multiply and add? We did. It's a simple shape that gives every square a say. Nothing proves it's the right one. The shape is our guess. The knobs are up to the examples."
+ ],
+ [
+  "given",
+  "So let's be clear about what we have. We're given examples. Each one is some numbers, and the right answer. We chose the shape. What we don't have is the sixty-five knobs."
+ ],
+ [
+  "nums",
+  "And does everything have to be numbers? Yes. Multiplying and adding is all this machine can do. So a house becomes its size, its rooms, its age. A message becomes a count of its words."
+ ],
+ [
+  "lost",
+  "Something always gets lost. The house is next to a railway, and that isn't on the list. Dog bites man, and man bites dog, have exactly the same count. And our grid has already blurred the pen."
+ ],
+ [
+  "small",
+  "Sixty-five knobs are too many to watch. So for a while, take a problem with only two."
+ ],
+ [
+  "rides",
+  "Five taxi rides. The meter was covered, so nobody saw the rule. We only know how far each one went, and what it cost. I made these numbers up, to keep them easy."
+ ],
+ [
+  "plot",
+  "Distance goes across. Price goes up. One kilometre, three coins. That's one dot. Two, five. Three, six. Four, eight. And five, also eight. So what would six kilometres cost?"
+ ],
+ [
+  "line",
+  "The dots climb, almost in a straight line. Not exactly. Perhaps there was traffic. So guess a line. The price is w times x, plus b."
+ ],
+ [
+  "wb",
+  "X is the distance. W is the price of each kilometre. B is the fee for getting in. And the answer is y, with a hat on, because it's only the machine's guess. Plain y is what was really paid."
+ ],
+ [
+  "turn",
+  "Turn w, and the line tilts. Turn b, and the whole line slides up or down. So where should they stop? First we need to say how wrong a line is."
+ ],
+ [
+  "flat",
+  "Take a bad one. Six coins, for every ride. How far off is each guess? Call that its miss, or its error. The first is three too high. The next, one too high. Then exactly right. Then two too low. And two too low."
+ ],
+ [
+  "zero",
+  "Add up those misses. Three, plus one, minus two, minus two. Zero. So it's perfect? Clearly not. The highs have cancelled the lows."
+ ],
+ [
+  "fix",
+  "So throw away the minus signs. Three, one, zero, two, two. That's eight. Or multiply each miss by itself. Nine, one, zero, four, four. Eighteen. A minus times a minus is a plus, so nothing cancels now."
+ ],
+ [
+  "which",
+  "Two ways to count. Which is right? Try both, on two better lines. This one hits three rides, and misses two by a whole coin. This one hits only one, but its misses are smaller."
+ ],
+ [
+  "tie",
+  "Without the signs, it's a tie. Two coins each. With squares, the second line wins. One point one, against two. Squaring punishes one big miss more than several small ones."
+ ],
+ [
+  "choice",
+  "So neither is a law of nature. It's a choice. Which mistakes do we mind most? We'll take the squares, partly because they'll make the search easier."
+ ],
+ [
+  "loss",
+  "Last, divide by the number of rides, so that a longer list doesn't look worse just for being long. One point one, over five. Zero point two two. This one number is called the loss."
+ ],
+ [
+  "notloss",
+  "But be careful with it. A small loss only means, small by the count we chose. If something matters and we left it out, the machine will never know."
+ ],
+ [
+  "search",
+  "Now the wish is clear. Find the knobs with the smallest loss. So why not try them all?"
+ ],
+ [
+  "count",
+  "Give each knob ten positions. Two knobs, a hundred settings. Easy. Three, a thousand. But sixty-five knobs? A one, with sixty-five zeros. There aren't that many atoms in the Sun."
+ ],
+ [
+  "feel",
+  "So feel the way instead. Start with w and b at zero. The loss is thirty-nine point six. Turn w up a touch, to zero point one. Thirty-five point six. Smaller. So up is the right way. Test b as well. Then move both, and test again."
+ ],
+ [
+  "fog",
+  "It's like walking downhill in fog. You can't see the valley, but you can feel which way the ground drops. How to do that well is the whole of the next film."
+ ],
+ [
+  "stop",
+  "For now, watch where it settles. One point three coins a kilometre, and two point one to get in. So six kilometres? Seven point eight, plus two point one. Nine point nine coins."
+ ],
+ [
+  "back",
+  "Now the same thing, with the drawings. To measure a miss, we need a target. We pick plus one for an eight, and minus one for a three. Any matching pair would do. Miss, square, average. And every knob starts at zero."
+ ],
+ [
+  "go",
+  "Step downhill. After one step, a hundred and eighty-seven are right, out of two hundred. After ten, a hundred and ninety-two. After a thousand, all of them."
+ ],
+ [
+  "look",
+  "And look at which knobs grew. The strongest pushes for eight are on the left, where an eight is closed and a three is open. That was our own rule. But nobody told the machine."
+ ],
+ [
+  "through",
+  "Send a new drawing through. This square is completely full, so its ink is one. Its knob is zero point five. Multiply, and that's a push of zero point five, towards eight. This square pushes back, by zero point four two. Add up everything. Zero point five three. That's above zero, so, eight."
+ ],
+ [
+  "really",
+  "But is that learning? It has no idea what a three is. I can prove it. Shuffle the squares, the same way in every drawing. You can't read them any more. Train a new machine on these, and it does exactly as well. It never saw a picture. It saw a list."
+ ],
+ [
+  "mitch",
+  "So don't ask what it feels like inside. Ask something we can test. Tom Mitchell put it this way in nineteen ninety-seven. A program learns if, with more experience, it gets better at a task, by some measure."
+ ],
+ [
+  "curve",
+  "So test ours. The task is three or eight. The measure is eighty drawings it has never seen. The experience is how many examples it got. With two examples, it gets sixty-three right. With ten, seventy-three. With fifty, seventy-eight. With all two hundred, seventy-nine. By that test, it learns."
+ ],
+ [
+  "samuel",
+  "The idea is older than that. In nineteen fifty-nine, Arthur Samuel wrote about a program that played checkers. He listed things that might matter on the board, but not how much each one should count. It worked that out by playing. And he reported that it could learn to play better than he did."
+ ],
+ [
+  "unseen",
+  "But notice what we counted just now. Drawings it had never seen. Why not count the ones it trained on?"
+ ],
+ [
+  "list",
+  "Because there's a cheap way to be perfect on those. Keep a list. When a drawing comes in, find it, and read out the answer. Two hundred out of two hundred. Now bring a fresh one. It isn't there. The list has nothing to say."
+ ],
+ [
+  "near",
+  "So take the closest one on the list? Good idea. Here, that gets seventy-nine of the eighty, the same as our knobs. It's a real method, called nearest neighbour. But it asks a different question. Not, have I seen this before. It asks, what is this like?"
+ ],
+ [
+  "coin",
+  "Can a machine with knobs fall into the list's trap? Take forty drawings. Throw away the right answers, and toss a coin for each one. Three. Eight. Eight. Now there is nothing to learn."
+ ],
+ [
+  "swallow",
+  "Then turn the knobs until it fits. Forty out of forty. Perfect. Now eighty fresh drawings. On average, forty right. You'd get that by tossing the coin again. It had enough knobs to store forty accidents."
+ ],
+ [
+  "same",
+  "Now give it forty real answers, and push all the way to a perfect fit again. Forty out of forty. On the fresh ones, about sixty-nine. Our usual thousand steps would have got about seventy-seven. So pushing that hard did harm. But the practice scores were identical. Only the fresh drawings could tell them apart."
+ ],
+ [
+  "gener",
+  "Doing well on cases you've never seen is called generalising. That's the whole point, because we already had the answers to the old ones."
+ ],
+ [
+  "whywork",
+  "And why should it ever work? Because the fresh threes come from the same world as the old threes. If they don't, nobody can promise anything."
+ ],
+ [
+  "piles",
+  "So before you train, split the pile. Most of it turns the knobs. That's the training set. Some of it is locked away. That's the test set."
+ ],
+ [
+  "third",
+  "And there are choices that aren't knobs. Which shape? How many steps? To compare those, we need a third pile, in between. The validation set. That's what our eighty drawings were. We've looked at them again and again, so they can't be the final test."
+ ],
+ [
+  "peek",
+  "Why not just compare them on the test set? Watch. A thousand machines, and all they do is toss coins. Give each one twenty drawings. Most get around ten. But the luckiest gets sixteen. It looks like talent. Give it eighty more. Forty."
+ ],
+ [
+  "flatter",
+  "So if you use a pile to pick the winner, that pile will flatter the winner. That's why the test set is opened once, at the very end."
+ ],
+ [
+  "reveal",
+  "So let's open the locked pile. Seventy-seven drawings. Seventy-six right. The best rule we wrote by hand gets seventy."
+ ],
+ [
+  "missed",
+  "And here's the one it missed. It's a three, but the end curls round until the loop is almost closed. The total was zero point zero four. Just on the wrong side."
+ ],
+ [
+  "lucky",
+  "But was that just a lucky split? Shuffle all the drawings, split them again, and train again. Thirty times. On average, about seventy-six right. At worst, seventy-three. And I have to admit something. I chose the split you just saw, after seeing its score, because it's a typical one. That's peeking too. So trust the thirty, more than the one."
+ ],
+ [
+  "flex",
+  "Now back to the taxi, for one of those choices. How much should the shape be allowed to bend?"
+ ],
+ [
+  "bend",
+  "With one knob, every ride costs the same. It can't follow the dots at all. That's too simple, and it's called underfitting. With two knobs, a line. With five, a curve that goes through every single dot. Its loss is zero. So that's the best one?"
+ ],
+ [
+  "minus",
+  "Ask it about six kilometres. Minus two coins. The driver pays you."
+ ],
+ [
+  "three",
+  "So take three new rides. The flat line's loss is three point four. The sloping line, one point three. And the perfect curve, more than thirty-three."
+ ],
+ [
+  "over",
+  "It bent itself around the traffic and the rounding, as if those would happen again. That's called overfitting. It's the list's trap, drawn as a curve."
+ ],
+ [
+  "big",
+  "So are more knobs always bad? No. With enough examples, very big machines can do very well. You just can't tell by looking at the practice score."
+ ],
+ [
+  "sup",
+  "So far, every example came with its answer. That's called supervised learning. But what if nobody wrote the answers down?"
+ ],
+ [
+  "groups",
+  "Mix up all the drawings, without a single label. Ask only for two groups, where every drawing sits close to the middle of its own group. In one, there are a hundred and seventy-two eights, and seventeen threes. In the other, a hundred and sixty-six threes, and two eights."
+ ],
+ [
+  "noname",
+  "It found the two shapes. But it can't tell you what they're called. That's unsupervised learning."
+ ],
+ [
+  "reward",
+  "And sometimes nobody knows the right answer, but you can tell when things went well. A driver can wait in two places. One brings a passenger three times in ten. The other, six in ten. The driver doesn't know that."
+ ],
+ [
+  "tries",
+  "So go back to whatever has paid best. But now and then, try the other one again, in case you were wrong. After a hundred tries, ninety-two went to the better place. Learning from rewards is called reinforcement learning."
+ ],
+ [
+  "lm",
+  "And the machines that write to you? Take any text, and hide the next word. The answer is already there, in the text, so nobody has to label it. Words go in as numbers. Out comes a score for every word that could follow."
+ ],
+ [
+  "count2",
+  "Here's a toy, which has read only the words of this film. After the word, the, these are what it has seen. Pick one, and ask again. Pick, and ask again. It writes."
+ ],
+ [
+  "bigger",
+  "The big ones don't count pairs. They have billions of knobs, and look back over thousands of words. After that, many are trained again, on answers that people preferred. But the first lesson was the likely next word. And likely isn't the same as true."
+ ],
+ [
+  "words",
+  "Artificial intelligence is the wide name, for machines doing things we'd call clever. Machine learning is one way to get there. And deep learning is machine learning with knobs in many layers, each one feeding the next."
+ ],
+ [
+  "when",
+  "So when shouldn't you use it? When you already know the rule. Nobody needs to train a machine to turn metres into centimetres. And when you have no good examples, there's nothing to train on."
+ ],
+ [
+  "world",
+  "Watch out when the world changes. Say every taxi price goes up by half. The knobs won't notice. They stopped turning when training stopped. The loss jumps from zero point two, to more than ten, and stays there until somebody trains it again."
+ ],
+ [
+  "hands",
+  "Even new hands can be a change. We had shuffled our drawings first. Train on the start of the pile instead, and test on the last eighty, which seem to come from other writers. Seventy-one."
+ ],
+ [
+  "lop",
+  "Watch out for lopsided examples. Train it on ninety threes, but only five eights. In practice, it's nearly perfect. On fresh drawings, it finds every three, and misses more than half of the eights. Now imagine that these are people, asking for a loan."
+ ],
+ [
+  "stain",
+  "And it takes any clue that works. So let's set a trap. In training, every eight gets a stain in the corner. Perfect score. Now take away the stain, and it misses every eight there is. It had learned the stain."
+ ],
+ [
+  "five",
+  "It can't even say, I don't know. Show it a five. It only has two answers, so it gives one. This five got a higher total than our real eight."
+ ],
+ [
+  "end",
+  "So, what is machine learning? Pick a shape, and leave its numbers open. Say what counts as a mistake. Let examples turn the numbers, until the mistakes are small. Then check it, on cases it has never seen."
+ ],
+ [
+  "us",
+  "None of that needs understanding. So the understanding has to be ours. What to show it, what to count, and when not to trust it."
+ ],
+ [
+  "next",
+  "But we skipped something. We said, feel which way is down. With sixty-five knobs at once, or billions, how? And how big a step do you dare to take? That's next."
+ ]
+]

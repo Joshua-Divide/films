@@ -1,0 +1,370 @@
+[
+ [
+  "open",
+  "A taxi ride. Four kilometres. The machine guesses ten coins. The meter says seven."
+ ],
+ [
+  "miss",
+  "That's three too many. Square the miss, and the loss is nine."
+ ],
+ [
+  "inside",
+  "Look inside. Four goes in. It's multiplied by a knob, and a second knob is added. Then a bend, which stops anything below zero."
+ ],
+ [
+  "inside2",
+  "What comes out feeds two more neurons. Each has its own two knobs. Then both answers are weighed, one last knob is added, and that's the guess."
+ ],
+ [
+  "who",
+  "Nine knobs made this mistake together. So which ones should turn? Which way? And how much?"
+ ],
+ [
+  "given",
+  "What do we have? The ride, the price, the nine knobs, and every step between them. What do we want? A slope for each knob. How much the loss moves, if we turn that knob a little."
+ ],
+ [
+  "nudgeone",
+  "There's an honest way. Take the first knob, and turn it up by a thousandth. Run the whole machine again. The loss rose by about seven hundredths. Divide by the thousandth. The slope is about seventy-two."
+ ],
+ [
+  "nudgeall",
+  "Put it back. Take the next knob, and run everything again. Then the next. Nine knobs, nine more runs."
+ ],
+ [
+  "hopeless",
+  "For nine knobs, that's fine. But GPT three has a hundred and seventy-five billion. If one run took a single second, then one step of learning would take five and a half thousand years."
+ ],
+ [
+  "waste",
+  "And look at how those runs differ. By one knob. Everything else is worked out again, from the start, every time. There must be something we can keep."
+ ],
+ [
+  "chain",
+  "To find it, take a smaller machine. A single road. Four goes in. Times two, is eight. The next knob adds minus three. Five. That's above zero, so the bend lets it through. Times two, is ten."
+ ],
+ [
+  "chain2",
+  "Take away the price, seven. The miss is three. Square it. Nine. Three knobs live on this road. We call them W, B, and V."
+ ],
+ [
+  "push",
+  "Now nudge W. The change can't jump to the end. It has to walk there, one step at a time. So walk with it."
+ ],
+ [
+  "times",
+  "The first step multiplies. Draw it as a rectangle. Four wide, and W high. Now make it taller, by a tiny H. The new strip is just as thin, but it's four wide. So the nudge comes out four times bigger. That step has a slope of four."
+ ],
+ [
+  "other",
+  "So in a multiplication, the slope for one number is the other number. It's worth remembering. We'll need it at every knob."
+ ],
+ [
+  "plus",
+  "Next, a knob is added. That slides the number, and slides the nudge with it. The nudge keeps its size. The slope is one."
+ ],
+ [
+  "bend",
+  "Then the bend. Above zero, whatever goes in comes out. A slope of one. Below zero, nothing comes out, however you push. A slope of zero. We're at five. So, one."
+ ],
+ [
+  "corner",
+  "And exactly on the corner? There, it has no single slope. Programs just pick one, usually zero."
+ ],
+ [
+  "outer",
+  "Times V. V is two, so the nudge doubles. Then the price is taken away. That only slides it. One."
+ ],
+ [
+  "square",
+  "Last, the square. We met this one in the film before. When the side grows, the square gains two strips, each as long as the miss. So the slope is two times three. Six."
+ ],
+ [
+  "six",
+  "Four. One. One. Two. One. Six. Six steps, and six small slopes. How do they become one slope, for the whole road?"
+ ],
+ [
+  "addtry",
+  "Suppose we add them. That makes fifteen. Is it true? Ask the machine."
+ ],
+ [
+  "addfail",
+  "Nudge W by a thousandth, and run it. The loss goes from nine, to nine point zero four eight. That's forty-eight for each unit of knob. Not fifteen."
+ ],
+ [
+  "why",
+  "Because each step works on what the last one handed over. After the first, the nudge is four times bigger. The outer knob doubles that. Twice four is eight. And six times eight, is forty-eight."
+ ],
+ [
+  "shut",
+  "A shut bend shows it best. Its slope is zero, and nothing gets through. If we added, the other steps would still count. But times zero is zero."
+ ],
+ [
+  "chainrule",
+  "So we multiply. The slope of the whole road, is the product of the small slopes along it. This is called the chain rule. And that's all it says."
+ ],
+ [
+  "exact",
+  "But the honest nudge gave a little more. Forty-eight point zero six. It's the corner of the square again. Make the nudge ten times smaller, and the extra is ten times smaller too. The product is what remains, when the nudge has shrunk to nothing."
+ ],
+ [
+  "here",
+  "And it's only true at this spot. Turn a knob, and the numbers on the road change. Then some of the slopes change with them."
+ ],
+ [
+  "three",
+  "One slope is done. Now all three. W has the longest road. B starts one step later. One, one, two, one, six. Twelve. V starts near the end. Five came in, so its first slope is five. Then one, and six. Thirty."
+ ],
+ [
+  "same",
+  "Now put the roads under each other. Look at their ends. One times six is in all three. Two is there twice. We're working out the same endings, again and again."
+ ],
+ [
+  "tri",
+  "With three knobs, who cares? But take ten steps, with a knob at each. The first knob needs ten. The next one, nine. Then eight. That's fifty-five. For a hundred steps, it's five thousand and fifty."
+ ],
+ [
+  "front",
+  "Could we save work by starting at the front? Carry W's nudge along. Four. Four. Four. Eight. Eight. Forty-eight. But every number here is about W. For B, none of them help. We'd have to start again."
+ ],
+ [
+  "backa",
+  "So stand at the other end. And ask each place the same question. If this number moved a little, how much would the loss move? At the miss, six times as much."
+ ],
+ [
+  "backb",
+  "One step earlier, at the guess. The guess moves the miss by the same amount. So, still six. Before the outer knob, twice that. Twelve. Before the bend, twelve. And before the first knob, twice twelve. Twenty-four."
+ ],
+ [
+  "whoever",
+  "And notice what we never asked. Who is pushing? It could be B. It could be W. It could be something before them. This twelve is true for all of them. So we work it out once, and keep it."
+ ],
+ [
+  "blame",
+  "A number that useful needs a name. How much the loss moves, if this place moves. We'll call it the blame. Books write it with a Greek letter, delta, and mostly use it for the place just before a bend."
+ ],
+ [
+  "once",
+  "So, one walk, from the end to the start. One new number at each place. For ten steps, that's ten, and not fifty-five."
+ ],
+ [
+  "oneloss",
+  "Is backwards always better? No. It wins here because there are many knobs, and only one loss. With one knob, and a thousand results, you'd start at the front."
+ ],
+ [
+  "knobv",
+  "The knobs still want their slopes. Each one is a single step away. V multiplies the five that came in. So nudge V, and the next place moves five times as much. The blame there is six. Five times six, thirty."
+ ],
+ [
+  "knobw",
+  "W multiplies four. The blame where that goes, is twelve. Four times twelve, forty-eight. The same as before."
+ ],
+ [
+  "knobb",
+  "And B is only added. Its step has a slope of one. So it takes the blame as it is. Twelve."
+ ],
+ [
+  "rule",
+  "That's the rule for every knob that multiplies. Its slope, is the number that came in, times the blame where it goes."
+ ],
+ [
+  "sense",
+  "Does that make sense? Say zero came in. Then this knob did nothing on this ride. Turn it, and nothing changes. Slope zero."
+ ],
+ [
+  "keep",
+  "But look what we needed. The four, and the five, from the way forward. So the machine can't forget its numbers. It must hold them until the blame comes back. That's one reason why training needs far more memory than using."
+ ],
+ [
+  "split",
+  "Now give the five a second road. It feeds two neurons at once. Suppose we know the blame at both. Twelve above, and minus six below."
+ ],
+ [
+  "minus",
+  "Why minus? The outer knob down there is minus one. More from this neuron, and the guess goes down. It was too high, so that would help."
+ ],
+ [
+  "fork",
+  "Now nudge the five, by H. Above, it's multiplied by two. Two times twelve. The loss goes up by twenty-four H. Below, it's multiplied by one. One times minus six. The loss goes down by six H."
+ ],
+ [
+  "join",
+  "Both arrive at the same loss. Up twenty-four, down six. Together, eighteen. That's the blame of the five."
+ ],
+ [
+  "whyadd",
+  "So here we add. Along one road, each step changes what the last one gave, so we multiply. On two roads, two separate changes arrive at the same place, so we add."
+ ],
+ [
+  "fwda",
+  "That was the last piece. Now the whole machine. Forward first. Four comes in. Twice four, minus three. Five."
+ ],
+ [
+  "fwdb",
+  "Above, twice five, minus seven. Three. Below, one times five, minus one. Four."
+ ],
+ [
+  "fwdc",
+  "Two times three, is six. Minus one times four, is minus four. And plus eight. Ten. The miss is three. The loss is nine."
+ ],
+ [
+  "bka",
+  "Now back. The blame at the guess is twice the miss. Six. The knob that's added takes it as it is. Six."
+ ],
+ [
+  "bkb",
+  "The outer knobs. Three came in. Three times six, eighteen. Four came in. Four times six, twenty-four."
+ ],
+ [
+  "bkc",
+  "Now carry the blame through them. Two times six, twelve. Minus one times six, minus six. Both bends are open, so it passes."
+ ],
+ [
+  "bkd",
+  "Next, the knobs that feed those bends. Five came in. Five times twelve, sixty. Five times minus six, minus thirty. The added ones take twelve, and minus six."
+ ],
+ [
+  "bke",
+  "Then the two roads meet. Twenty-four, and minus six. Eighteen. That bend is open too. So the first knob gets four times eighteen, seventy-two. And the added one, eighteen."
+ ],
+ [
+  "nine",
+  "Nine slopes. One walk forward, one walk back."
+ ],
+ [
+  "check",
+  "Is it right? Nudge every knob for real, and compare. Seventy-two. Seventy-two point one four. Sixty. Sixty point one. Minus thirty. All nine agree, except for that small corner. People who write new machines really do run this check."
+ ],
+ [
+  "count",
+  "And the price? One run is fifteen small operations. Nudging takes ten runs. A hundred and fifty. One forward and one back, twenty-nine."
+ ],
+ [
+  "step",
+  "But so far, nothing has been learned. We only have slopes. The step is the rule from the last film. New is old, minus the step size, times the slope. All nine turn at once."
+ ],
+ [
+  "walk",
+  "Run it again. The loss is four point four. Go back again, for new slopes. Step. Two point two. Again. One point two."
+ ],
+ [
+  "apart",
+  "So these are two different jobs. Backpropagation finds the slopes. Gradient descent turns the knobs."
+ ],
+ [
+  "ride2",
+  "Put the knobs back. Another ride. Three kilometres, five coins. The first neuron gives three. Above, twice three, minus seven, is minus one. That bend is shut. It gives zero."
+ ],
+ [
+  "ride2b",
+  "Below, three minus one is two. The guess is six. The miss is one."
+ ],
+ [
+  "dead",
+  "Now send the blame back. Two. Above, it becomes four, and reaches the shut bend. Times zero. It ends there. The two knobs that feed it get zero. And the outer one? Zero came in. Zero again."
+ ],
+ [
+  "deadfair",
+  "Is something broken? No. Nudge those three knobs, and the loss really doesn't move. This neuron had no part in this guess. And the first neuron still learns, by the lower road."
+ ],
+ [
+  "always",
+  "But suppose a bend is shut on every ride. Then its own knobs never hear anything. They stay where they are, and it may stay shut for good. People call that a dead neuron."
+ ],
+ [
+  "smooth",
+  "A bend doesn't have to be all or nothing. Here's a smooth one. It squeezes any number in between zero and one. Nudge it in the middle. The slope is a quarter. Further out, a fifth. Out here, less than a twentieth."
+ ],
+ [
+  "quarter",
+  "Nothing else changes. A blame of twelve arrives, times a quarter, and three goes on. But a quarter is the most this bend ever gives. Remember that."
+ ],
+ [
+  "long",
+  "Because deep networks are long roads, and along a road, we multiply. Say every step gives a quarter. A quarter of a quarter. A quarter of that. After ten steps, about one millionth is left."
+ ],
+ [
+  "vanish",
+  "So the first knobs hear almost nothing, and hardly move. People say, the gradient vanishes."
+ ],
+ [
+  "explode",
+  "The opposite is just as bad. Say every step doubles. Ten steps, a thousand times. Fifty steps, a million billion times. One such step throws the knobs far away."
+ ],
+ [
+  "fixa",
+  "So what do people do? They use bends that have a slope of one when they're open. They choose the starting knobs so that a step neither shrinks nor grows much. And if the slopes still get huge, they cut them down to a limit."
+ ],
+ [
+  "fixb",
+  "And they add a second road, straight past the step. Two roads, so we add. One, plus whatever the step gives. Even if the step gives almost nothing, the one gets through. All this helps a lot. It doesn't make every long road safe."
+ ],
+ [
+  "rides",
+  "All that was for one ride. Another ride gives other slopes. For the first knob, seventy-two. From the second ride, minus six. From a third one, sixty. The slope of an average is the average of the slopes. Forty-two. And that's what we step with."
+ ],
+ [
+  "layer",
+  "And real layers are wide. Take three numbers, going to two neurons. Six roads, six knobs. Put the knobs in a table, one row for each neuron."
+ ],
+ [
+  "rowread",
+  "Forward, each neuron reads along its row. Three times two. One times minus one. Two times one. Seven. The other row gives three. Then the added knobs, and the bends, as always."
+ ],
+ [
+  "colread",
+  "Now the blames come back. Two, and five. The first number fed both neurons. So it reads down its column. Two times two. One times five. Nine. That's nothing but two roads, added. The other columns do the same."
+ ],
+ [
+  "turned",
+  "So it's the same table, turned over on its corner. The columns have become rows."
+ ],
+ [
+  "outer2",
+  "And the slopes? One for every knob. The number that came in, times the blame where it goes. Another table, of the same shape."
+ ],
+ [
+  "compact",
+  "Now you can read what books write. A capital W is the whole table. A small T means, turned over. One line for the blames, one line for the slopes. There's no new idea in it. It's only shorter."
+ ],
+ [
+  "cost",
+  "The table also shows the price. Forward, each knob is used once. Back, twice. Once to carry the blame, once for its own slope. So, counted in multiplications, the way back costs about two runs. Not a hundred and seventy-five billion."
+ ],
+ [
+  "fault",
+  "Some doubts are left. Does blame mean fault? No. Go one step further back, and the four kilometres get a blame too. Thirty-six. The distance did nothing wrong. It only says, a little longer, and the loss would rise."
+ ],
+ [
+  "use",
+  "When you use a trained machine, does anything run backwards? No. A distance goes in, a price comes out. Blame starts from the miss, and without a true price, there's no miss."
+ ],
+ [
+  "again",
+  "Does it find the best knobs? No. It gives the slope where you stand. It can still end up in a poor place, like any walk downhill."
+ ],
+ [
+  "brain",
+  "And does the brain do this? Nobody has shown that it does. It's hard to see how nerve cells would send exact blames back along the same roads. Some researchers look for something similar. The question is open."
+ ],
+ [
+  "hista",
+  "So who found it? Not one person. In nineteen sixty, Henry Kelley used steps like these, to plan flight paths. In nineteen seventy, Seppo Linnainmaa, a student in Helsinki, wrote down the way back for any calculation. He was after rounding errors."
+ ],
+ [
+  "histb",
+  "Paul Werbos worked on it in the seventies, and later proposed it for neural networks. And in nineteen eighty-six, David Rumelhart, Geoffrey Hinton, and Ronald Williams showed what it could do. The neurons in the middle found useful features by themselves. That's when many people started using it."
+ ],
+ [
+  "end",
+  "So the blame starts as one number, at the end. It's multiplied along each road. It's added where roads meet. And at every knob, it's multiplied by what came in."
+ ],
+ [
+  "last",
+  "None of it knows what a taxi is. It works for any chain of small steps, if each step has a slope."
+ ],
+ [
+  "next",
+  "So far, our machine says one number. But what if it should read? Show it a handwritten digit. How does a network read, and how sure is it? That's the next film."
+ ]
+]

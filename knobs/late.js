@@ -1,0 +1,1 @@
+import a from"./late1.js";import b from"./late2.js";import c from"./late3.js";import d from"./late4.js";import{wide}from"./late0.js";var stdin_default=(st,V)=>{const w=wide(st);for(const part of[a,b,c,d])part(w,V)};export{stdin_default as default};

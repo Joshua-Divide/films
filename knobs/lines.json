@@ -1,0 +1,450 @@
+[
+ [
+  "open",
+  "Five taxi rides. For each one, we know how far it went, and what it cost."
+ ],
+ [
+  "ask",
+  "A new ride is six kilometres. What will it cost?"
+ ],
+ [
+  "given",
+  "So what are we given? Five distances. Call a distance X. And five prices. Call a price Y. The numbers are invented, and that's all there is."
+ ],
+ [
+  "line",
+  "Put them on a graph. Distance goes to the right. Price goes up. The first ride is one kilometre, three coins. That's one dot. Now the other four."
+ ],
+ [
+  "model",
+  "They nearly make a straight line. So let's guess with a line. A starting fee, B, before the taxi moves. Then a price for every kilometre, W. The guess is W times X, plus B."
+ ],
+ [
+  "knobs",
+  "X comes from the ride. We can't touch it. But W and B are ours. They're two knobs. Turn W, and the line tilts. Turn B, and it slides up or down."
+ ],
+ [
+  "which",
+  "So which setting is best? And how could a machine find it, with nobody watching the line?"
+ ],
+ [
+  "fix",
+  "Two knobs at once is a lot. So hold B still, at two coins. We'll free it later. For now, there's only W."
+ ],
+ [
+  "try",
+  "We have to start somewhere. Say W is two. Then the third ride, three kilometres, gets two times three, plus two. Eight coins. It really cost six."
+ ],
+ [
+  "err",
+  "The gap is guess, minus price. Two coins too much. Call it E, for error."
+ ],
+ [
+  "errs",
+  "Do the same for all five. One, one, two, two, four."
+ ],
+ [
+  "square",
+  "Why not just add the errors up? Because on another line, some are above, and some are below. They'd cancel, and a bad line could score zero. So square each one. A square is never negative."
+ ],
+ [
+  "squarefair",
+  "You could just drop the minus signs instead. People do that too. But squares punish a big miss more, and they'll make the search easier."
+ ],
+ [
+  "mean",
+  "Add the five squares, and share by five, so that more rides doesn't mean more wrong. Five point two. That one number is called the loss. Smaller is better."
+ ],
+ [
+  "dot",
+  "Now a new graph. Along the bottom, not distance. The knob, W. Going up, the loss. Our whole line, with all five errors, is one dot here."
+ ],
+ [
+  "dots",
+  "Turn the knob to three. A new line, a new loss. Thirty-one. Turn it to one. One point four. Zero. Nineteen point six."
+ ],
+ [
+  "curve",
+  "Try every setting in between, and the dots join into a bowl. Somewhere near the bottom is the best W."
+ ],
+ [
+  "why",
+  "Then why not do exactly that? Try them all, and take the lowest."
+ ],
+ [
+  "count",
+  "With one knob, you can. Forty settings, forty tries. With two knobs, it's forty times forty. With seven, more than a hundred and sixty billion."
+ ],
+ [
+  "dark",
+  "So for a real machine, nobody ever sees this curve. Turn it dark. All we can do is stand at one setting, and work out the loss right there."
+ ],
+ [
+  "feel",
+  "But standing in the dark, on a hill, you can still do one thing. Feel which way the ground tilts."
+ ],
+ [
+  "nudge",
+  "So stand at two, and nudge the knob. Up by a tenth. The loss goes from five point two, to six point seven nine. It rose by one point five nine."
+ ],
+ [
+  "rate",
+  "A rise of one point five nine, for a nudge of a tenth. Divide them. Fifteen point nine. That's the slope. How much the loss rises, for each unit of knob."
+ ],
+ [
+  "smaller",
+  "But the ground is curved, so a big nudge measures the wrong place. Nudge less. A hundredth gives fourteen point nine one. A thousandth, fourteen point eight one. It's settling on something."
+ ],
+ [
+  "want",
+  "What is it settling on? And do we need all this nudging? Let's take it apart, with one ride, and letters."
+ ],
+ [
+  "one",
+  "The third ride again. Its error is W times X, plus B, minus Y. That's nothing new. Guess, minus price."
+ ],
+ [
+  "eh",
+  "Now add a small nudge to W. Call it H. X multiplies the whole bracket, so the guess grows by H times X. And so does the error. E becomes E, plus H X."
+ ],
+ [
+  "sq",
+  "We want the square of that. So draw it, as a real square. The old side is E. The new side is longer, by H X."
+ ],
+ [
+  "strips",
+  "What was added? A strip on the side, E by H X. The same strip on top. And a tiny corner, H X by H X."
+ ],
+ [
+  "rise",
+  "So the rise is two strips, and one corner. Two E H X, plus H X squared."
+ ],
+ [
+  "div",
+  "The slope is the rise, divided by the nudge. So divide by H. The strips lose their H. The corner had two of them, so it keeps one."
+ ],
+ [
+  "shrink",
+  "Now shrink the nudge. The strips get thin, but the corner shrinks in both directions. It dies much faster. After dividing, only one piece still has an H in it, and that piece goes to zero."
+ ],
+ [
+  "two",
+  "What's left is two, times E, times X. That's the slope for one ride. It isn't a rule to remember. It's two strips."
+ ],
+ [
+  "name",
+  "Books write it like this. A tiny change in L, over the tiny change in W that caused it. And they call it a derivative."
+ ],
+ [
+  "number",
+  "Try it. E is two. X is three. Two times two times three is twelve. A real nudge of a thousandth gives twelve point zero zero nine. The extra is the corner."
+ ],
+ [
+  "sense",
+  "And it makes sense. The error matters, because a big miss has long strips. The distance matters, because W is a price per kilometre. On a long ride, it does more damage."
+ ],
+ [
+  "avg",
+  "That was one ride. The loss is the average of five. Nudge W, and all five squares change together. So the slope of the average, is the average of the slopes."
+ ],
+ [
+  "sum",
+  "Two. Four. Twelve. Sixteen. Forty. Add them, and share by five. Fourteen point eight."
+ ],
+ [
+  "check",
+  "That's the number the nudges were settling on. And this time, we never nudged."
+ ],
+ [
+  "flat",
+  "Now, at the bottom of the bowl, the ground is flat. The slope is zero. So couldn't we just ask, which W makes the slope zero?"
+ ],
+ [
+  "open2",
+  "For this line, yes. The slope is twice the average of E times X. For that to be zero, the average itself must be zero. Open up E. It becomes W times X squared, minus X times the price without its starting fee."
+ ],
+ [
+  "solve",
+  "Now put in the five rides. The average of X squared is eleven. The other average is fourteen point six. So eleven W, is fourteen point six. W is about one point three three."
+ ],
+ [
+  "nowalk",
+  "One line of algebra, and we're done. So why would anyone walk?"
+ ],
+ [
+  "because",
+  "Because this only worked since W stood alone, and could be pulled out. Soon the knobs will sit inside each other, and there'll be nothing to pull. Walking still works there. So we learn to walk here, where we can check the answer."
+ ],
+ [
+  "sign",
+  "We're at two. The slope is plus fourteen point eight. Plus means, turn the knob up, and the loss goes up. We want down. So go the other way."
+ ],
+ [
+  "other",
+  "And at zero, the slope is minus twenty-nine. Up is good there. So again, go against the slope. That always points downhill. How far to go is another matter."
+ ],
+ [
+  "far",
+  "But how far? The slope isn't a distance. It's a steepness. So we choose a number to turn one into the other. It's called the step size, or the learning rate."
+ ],
+ [
+  "rule",
+  "New W is old W, minus step, times slope. That's the whole rule. It's called gradient descent. Cauchy wrote about the idea in eighteen forty-seven."
+ ],
+ [
+  "whymul",
+  "Why multiply by the slope? Why not always move by a fifth, downhill? Watch. One point eight. One point six. One point four. One point two. One point four. One point two. It hops over the bottom forever."
+ ],
+ [
+  "self",
+  "With the slope in there, the moves shrink by themselves. Near the bottom the ground is flatter, so the step is shorter."
+ ],
+ [
+  "walk",
+  "Take a step size of zero point zero three. Fourteen point eight times that, is about zero point four four. So W goes from two, to one point five six."
+ ],
+ [
+  "again",
+  "New place, so work out the slope again. It's only five now. Step. One point four one. Again. One point three five. Again. One point three four."
+ ],
+ [
+  "arrive",
+  "The loss went from five point two, to zero point two two. And on the taxi graph, the line swung into the dots."
+ ],
+ [
+  "small",
+  "Now a tiny step size. Zero point zero zero two. It's safe. But after twenty steps, it's still far from the bottom."
+ ],
+ [
+  "big",
+  "And a large one. Zero point one. It jumps right over the bottom, and lands higher on the other side. It's steeper there, so the next jump is longer. Five. Seven. Ten. Fifteen. It's climbing out."
+ ],
+ [
+  "whyblow",
+  "Same rule, same bowl. So where exactly does it break? For this bowl, we can find out."
+ ],
+ [
+  "twentytwo",
+  "Look at the slope again. Two, times the average of E X. W is inside E, multiplied by X. So altogether, W is multiplied by X squared. And that average was eleven. Twice eleven is twenty-two."
+ ],
+ [
+  "dist",
+  "So move one unit away from the bottom, and the slope grows by twenty-two. Slope is twenty-two, times the distance from the bottom."
+ ],
+ [
+  "factor",
+  "Put that in the rule. The new distance is the old one, minus step times twenty-two of it. Pull the distance out. Each step multiplies it by one, minus twenty-two times the step size."
+ ],
+ [
+  "cases",
+  "Step zero point zero three. The distance is multiplied by zero point three four. Each time, about a third is left. Step zero point one. It's minus one point two. Minus, so it lands on the other side. And bigger than one in size, so it's farther away."
+ ],
+ [
+  "edge",
+  "The edge is minus one. Same distance, other side, forever. That's a step of two over twenty-two. About zero point zero nine."
+ ],
+ [
+  "real",
+  "In a real machine, nobody hands you the twenty-two. So people try a few step sizes, watch the loss, and turn it down if it explodes."
+ ],
+ [
+  "free",
+  "Now let go of B. Two knobs, so we need two slopes. Nudge one, hold the other."
+ ],
+ [
+  "bslope",
+  "For B, it's the same square. But nudging B by H moves the guess by just H. No X. So its strips are E by H, and its slope is two E. At our old spot the average error is two, so the slope is four."
+ ],
+ [
+  "both",
+  "Then turn both knobs at once, each against its own slope. For small nudges, the two effects simply add. The list of slopes has a name. The gradient."
+ ],
+ [
+  "map",
+  "Where would the loss go now? The bottom is taken. Left and right is W. Up and down is B. So one point here is one setting of both knobs, which is one line on the taxi graph."
+ ],
+ [
+  "rings",
+  "The loss would need a third direction, out of the screen. Draw it as on a hiking map instead. Join all the points with the same loss, and you get a ring. Inside, a lower ring. The best point is here. One point three, and two point one."
+ ],
+ [
+  "valley",
+  "But these aren't round. It's a long, thin valley. Why?"
+ ],
+ [
+  "trade",
+  "Because our knobs do almost the same job. Turn W up, and every guess rises. Turn B up, and every guess rises. So raise one, lower the other, and the line hardly changes. Neither does the loss. That's the floor of the valley."
+ ],
+ [
+  "zig",
+  "Start with both knobs at zero, and walk. Across the valley, it's steep, so it jumps from wall to wall. Along the valley, it's nearly flat, so it creeps. Seventy-one steps to get close."
+ ],
+ [
+  "faster",
+  "A bigger step would help along the valley. But at zero point zero nine, the steep walls throw it out. The steepest direction sets the limit for everyone."
+ ],
+ [
+  "centre",
+  "So change the question, not the rule. The average distance is three. Measure every ride from there. Minus two. Minus one. Zero. One. Two."
+ ],
+ [
+  "tilt",
+  "Now W tilts the line about its middle. Some guesses go up, and others go down. It no longer does B's job. And B now means the price of a three kilometre ride."
+ ],
+ [
+  "round",
+  "Same rides, same lines, but the valley opens up. Now a bigger step is safe. Five steps, instead of seventy-one. Divide by the usual spread as well, and the rings become circles. One step."
+ ],
+ [
+  "scale",
+  "One perfect step is the luck of a small example. But this habit is real. Before training, the numbers going in are often shifted and scaled."
+ ],
+ [
+  "many",
+  "Now something that may have bothered you. Every step uses all five rides. Why the full average? Why not one ride at a time?"
+ ],
+ [
+  "wishes",
+  "Let's see what one ride wants. Go back to one knob. Ride one alone would like W to be one. Ride two, one and a half. Ride five, one point two. Five rides, five different bowls."
+ ],
+ [
+  "pull",
+  "So one ride pulls you to its own bottom, not to the best place for all. That's the case for the average."
+ ],
+ [
+  "cost",
+  "But the average has a price. With a hundred thousand rides, you must look at all of them, before you move at all."
+ ],
+ [
+  "fair",
+  "So look at the single slopes again. Two, four, twelve, sixteen, forty. Pick one at random. It's probably wrong. But over many fair picks, the average is fourteen point eight. The true slope."
+ ],
+ [
+  "noisy",
+  "So let's do it. One random ride, one small step. Then another. It staggers, because each ride pulls its own way. But the wrong parts mostly cancel, and it drifts down."
+ ],
+ [
+  "wobble",
+  "And at the bottom, it doesn't stop. The rides still disagree. So it wobbles, between one point two and one point five. Shrink the step as you go, and the wobble shrinks too."
+ ],
+ [
+  "hand",
+  "In practice, people take a handful. I made up a hundred thousand rides, and used ten at a time. After twenty handfuls, it was next to the bottom. That's two hundred rides. One full average would still be reading."
+ ],
+ [
+  "sgd",
+  "Picking at random is called stochastic. So this is stochastic gradient descent. And the handful is a mini batch."
+ ],
+ [
+  "new",
+  "So, the line is found. One point three, and two point one. Now that ride of six kilometres. It says nine point nine. The meter says eight."
+ ],
+ [
+  "more",
+  "And here are longer ones. So the flattening wasn't only traffic. In this city, the price stops rising for a while. Then, past the city border, it climbs again. Five rides couldn't tell us that."
+ ],
+ [
+  "best",
+  "Walk again, with all ten. The best line has a loss of zero point six seven. The walking works. It did find the bottom. A line just can't bend."
+ ],
+ [
+  "stack",
+  "Could we stack two lines? Feed the first into the second? Multiply it out. One number times X, plus another number. It's a line again."
+ ],
+ [
+  "bend",
+  "So between them, put something that isn't straight. The simplest one there is. If the number is below zero, send zero. If it's above, let it through."
+ ],
+ [
+  "neuron",
+  "Now it's flat, then it climbs. The inside knobs choose where it bends. The outside knob chooses how steep, and which way. A line, then a bend. That's called a neuron. It's a loose comparison with the brain, and nothing more."
+ ],
+ [
+  "sumtwo",
+  "One neuron bends once. We need two bends. So take two neurons. The first climbs, and stops at four. The second waits until six and a half, then climbs again. Add them up, with one more knob for the height."
+ ],
+ [
+  "seven",
+  "Seven knobs. And I didn't set them. The walk did, from a random start. It's still new, is old, minus step, times slope."
+ ],
+ [
+  "change",
+  "But two things have changed. First, the knobs are now inside each other. The slope can't be solved for zero in one line any more. That's why we learned to walk."
+ ],
+ [
+  "inside",
+  "Second, how do you get the slope for a knob deep inside? Nudge it, and the change must travel. Through the bend, through the outer knob, into the guess, and into the loss. If the bend is sending zero, the nudge dies right there."
+ ],
+ [
+  "back",
+  "You could nudge every knob, one by one. But a language model from twenty twenty, GPT three, has a hundred and seventy-five billion. There's a way to get every slope in one pass, going backwards. It's called backpropagation, and it needs its own film."
+ ],
+ [
+  "stuck",
+  "Now the big worry. We only go downhill. Can't we get stuck?"
+ ],
+ [
+  "bowl",
+  "With a line and squared errors, no. The loss is one bowl, or one valley. If you're at the bottom of it, you're at the bottom of everything."
+ ],
+ [
+  "saddle",
+  "With knobs inside each other, there are new places. Take two knobs in a row, V times W, both at zero. Nudge one. The other is zero, so nothing happens. Both slopes are zero. It looks finished."
+ ],
+ [
+  "saddlego",
+  "But nudge both up together, and the loss falls. One up, one down, and it rises. That's a saddle. Start exactly on it, and you'd stay. Start a little to the side, and you slowly slide off."
+ ],
+ [
+  "runs",
+  "And there are real dead ends. I trained those two neurons from two hundred random starts. How many found the good curve?"
+ ],
+ [
+  "tworuns",
+  "Two. The curve I showed you was one of them."
+ ],
+ [
+  "dead",
+  "Here's one that didn't. It has bent only once. All seven slopes are practically zero. I tried twenty thousand small nudges, and not one helped. It's a real low point. Just not the lowest."
+ ],
+ [
+  "eight",
+  "So give it more than it needs. Eight neurons, not two. A hundred random starts. Now seventy-one get there. With more knobs, there are more ways down. The exact counts depend on how you start."
+ ],
+ [
+  "known",
+  "Is that always true? No. Researchers have proved that small networks can have bad low points. In very large ones, bad ones seem to matter much less, and flat places and saddles may be the bigger trouble. There are theories for simplified cases. For the giant ones, there's no full proof."
+ ],
+ [
+  "done",
+  "So how do we know when to stop? A slope of zero isn't enough. The stuck one had that too."
+ ],
+ [
+  "stop",
+  "And a low loss isn't enough either. Keep some rides aside, and never train on them. On the training rides, the loss keeps falling. On the fresh ones, it falls, and then it creeps back up."
+ ],
+ [
+  "creep",
+  "The machine has started to fit the small accidents of its own ten rides. So stop near the lowest point of the fresh curve. It's only five fresh rides here, so don't trust it to the last digit."
+ ],
+ [
+  "fresh",
+  "Now run it, on a ride we've used for nothing so far. Seven and a half kilometres. It says ten point four. The meter says ten."
+ ],
+ [
+  "snow",
+  "One more. Two kilometres. It says four point seven. The meter says eleven."
+ ],
+ [
+  "snowwhy",
+  "It was snowing. The taxi stood still for half an hour. But we only gave the machine the distance. No setting of any knob can fix that. Two kilometres goes in, and one price comes out."
+ ],
+ [
+  "end",
+  "So a machine finds its knobs in the dark. Feel the slope. Step against it. Feel again."
+ ],
+ [
+  "last",
+  "It doesn't know what a taxi is. And it can only be as good as what we give it, and what we ask it to make small."
+ ]
+]

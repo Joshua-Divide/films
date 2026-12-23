@@ -1,0 +1,34 @@
+[
+[
+"row",
+"Now put two switches in a row. X, then Y."
+],
+[
+"rowt",
+"Zero and zero. Dark. One and zero. Dark. Zero and one. Dark. One and one. Light."
+],
+[
+"times",
+"Look at those numbers. It's multiplication. So we write X times Y."
+],
+[
+"side",
+"Now put them side by side. The current needs only one way through."
+],
+[
+"plus",
+"So we write X plus Y. Zero plus one is one. And one plus one?"
+],
+[
+"still",
+"Still one. A light can't be more than on."
+],
+[
+"bar",
+"One last kind. A switch that works backwards. When X goes high, it opens. We put a bar on top, and call it not X."
+],
+[
+"law",
+"Set X next to not X. When one opens, the other closes. So there's always a way through. X plus not X is one."
+]
+]
