@@ -1,0 +1,794 @@
+[
+ [
+  "a01",
+  "In twenty-twenty, the Mac changed its language. New chips, new instructions. And the old programs still opened. They were translated, we said in film thirteen. But how do you translate bytes?"
+ ],
+ [
+  "a02",
+  "We know what a language is, down there. It's a contract. A sheet that says which places there are, which orders, and how they're spelled. Ours is called RISC-V. We built a machine that keeps it, and it works."
+ ],
+ [
+  "a03",
+  "And because it was the only one we knew, it looked natural. It isn't. Somebody sat down and made choices. Let's circle them."
+ ],
+ [
+  "a04",
+  "How many registers? We've got thirty-two, and one of them is always zero. More would be handy. But every instruction has to name them. Thirty-two names take five wires each. Sixty-four would take six, three times in one line."
+ ],
+ [
+  "a05",
+  "And fewer? The first chips for x eighty-six had eight. Then the program runs out of drawers. Film thirteen tried that once, with only the total. We kept it on a shelf, not in a register. Sixteen trips to memory, where six had been enough. So fewer registers means shorter names, and more walking."
+ ],
+ [
+  "a06",
+  "How long is an instruction? With us, always four bytes. Even clear a register, which hardly says anything, takes four."
+ ],
+ [
+  "a07",
+  "May an add reach into memory? With us, never. First load, then add. Two instructions, where one could do."
+ ],
+ [
+  "a08",
+  "Why not allow it? Try it on our own machine. An add from memory. First the address, that's the adder. Then the trip to memory. And then the add. But the adder comes before memory on our road. So we need another adder, behind it. And a tick that lasts longer, for everybody, because of that one line."
+ ],
+ [
+  "a09",
+  "So our people said no, and the programs got a little longer. Others said yes, and the machine got harder to build. You can't have it for nothing. You can only choose who pays."
+ ],
+ [
+  "a10",
+  "And where does a comparison go? With us, straight into a jump. Not equal? Go. Nobody keeps the answer."
+ ],
+ [
+  "a11",
+  "Now draw three columns. Ours is filled. The other two belong to the machines you own. In most Windows laptops, it's x eighty-six. In your phone, and in newer Macs, it's ARM."
+ ],
+ [
+  "a12",
+  "So who is right? Nobody, yet. Each choice moves work from one place to another. Shorter programs, or simpler circuits. More to spell, or more to do. We'll fill the columns, and look where the work went."
+ ],
+ [
+  "b01",
+  "Start with what our tally does most. It fetches the next number of a list. Say we want the third one. A nine, on hex forty-eight. How do you say where?"
+ ],
+ [
+  "b02",
+  "The first way. A register says where the list begins, and a small number says how much further. Hex forty, and eight."
+ ],
+ [
+  "b03",
+  "That's fine if you know, while you're writing, that you want the third. In a loop you don't. The eight is cut into the instruction. It can't become twelve."
+ ],
+ [
+  "b04",
+  "So the second way. One register for the beginning, and one for which number it is. Four times two, plus hex forty. We can say that too. But it takes us three instructions. Shift, add, load."
+ ],
+ [
+  "b05",
+  "On x eighty-six, that's one. This register, plus that one times four, and fetch."
+ ],
+ [
+  "b06",
+  "And it doesn't stop there. The same instruction also adds what it found to the total. The total was ten. Now it's nineteen. Four of our instructions in one."
+ ],
+ [
+  "b07",
+  "The third way. Let the address walk. Load from where the register points, and in the same breath, move the register on by four. Next time, it already points at the next one. ARM has that."
+ ],
+ [
+  "b08",
+  "We do the same in two lines. Load, then add four. And look, it's the same two sums. There's still an add, and still a trip to memory. It's only one line less to read."
+ ],
+ [
+  "b09",
+  "And the fourth way. Write the whole address into the instruction. Hex forty-eight. No register at all. For us, that only works for small addresses, because there are only twelve wires for it. Where instructions may be longer, a longer address fits."
+ ],
+ [
+  "b09b",
+  "Such a way to say where a number is, is called an addressing mode. Each one is a small sum. The sheet only decides, how much of that sum fits into one line."
+ ],
+ [
+  "b10",
+  "Why so many? Because programs keep things in different shapes. A thing in a shop has a number, a price, and how many are left. Three words, one behind the other. The price is always four bytes in. That's a register, and a constant."
+ ],
+ [
+  "b11",
+  "A list, where you jump about, wants a beginning and an index. A list you walk from front to back wants a pointer that steps. And a thing there's only one of, like the keyboard, has one fixed address, for ever."
+ ],
+ [
+  "b12",
+  "And our sheet has only the first. Did you notice? A register plus a constant. If the constant is zero, it's a plain pointer. If the register is zero, it's a fixed address. And the other two are made with an add. One way, that can be bent into four."
+ ],
+ [
+  "b13",
+  "Four ways, and the nine came out every time. Now count the loop of our tally on each sheet. x eighty-six, four lines. ARM, four lines. Ours, five."
+ ],
+ [
+  "b14",
+  "So are we slower? You can't tell from here. Each round needs one trip to memory, an add for the total, one to step on, and one to count. On all three. They've only packed it differently. A long line isn't quick because it's one line."
+ ],
+ [
+  "c01",
+  "There's something odd in the loop for x eighty-six. Compare is a line of its own. Then comes the jump. But when the jump runs, the comparison is over. So how does it know what came out?"
+ ],
+ [
+  "c02",
+  "Somebody has to write it down. Go back to our adder. We've seen that a subtraction says more than its result. Take three from three, on four wires. All of them come out low. So one wire can say, it was zero."
+ ],
+ [
+  "c03",
+  "The top wire is low, so it isn't minus. A one ran off the end. And the sign isn't wrong. Four yes or no answers, for free."
+ ],
+ [
+  "c04",
+  "Now put four flip-flops there. Each keeps one of those answers, until the next sum. The jump, one line later, doesn't look at any number. It looks at those four."
+ ],
+ [
+  "c04b",
+  "They're called flags. One line sets them, and a later one reads them. They cost almost nothing, because the adder makes the answers anyway."
+ ],
+ [
+  "c05",
+  "Remember film six? A one ran off the end of our adder, and we said that many chips keep it, so a program can look. That was this. The carry flag."
+ ],
+ [
+  "c06",
+  "And one subtraction can answer several questions. Take thirteen away from three. As plain counts, three is smaller. But if those four wires mean a number with a sign, thirteen is minus three, and three is larger. Same wires, same subtraction. Only the question is different."
+ ],
+ [
+  "c07",
+  "So there are two jumps. The first one asks, is it below? It looks at the carry. No one ran off the end, so it says, yes. Three is below thirteen. That's how ARM keeps it. X eighty-six writes this one answer the other way up, and its jump reads it the other way up. So the end is the same."
+ ],
+ [
+  "c08",
+  "The second one asks, is it less, with signs? It looks at minus, and at wrong sign. Both are low, so it says, no. Three isn't less than minus three."
+ ],
+ [
+  "c09",
+  "The compare doesn't need to know which one you'll ask. Our sheet has two kinds of branches for that. Theirs has one compare, and two readers."
+ ],
+ [
+  "c10",
+  "What's it good for? Our registers have thirty-two wires. Take a number with sixty-four, cut in two halves. Add the lower halves. If a one runs off the end, it belongs to the upper half."
+ ],
+ [
+  "c11",
+  "With a carry flag, that's two lines. Add. The one lands in the flag. And then, add with what was left over. Nought, and nought, and one."
+ ],
+ [
+  "c12",
+  "Our machine keeps nothing. So it has to find out afterwards. Add the lower halves. We get zero. Is that smaller than what we put in? Yes. A sum can't be smaller than its parts, unless something ran off. So that yes is our one."
+ ],
+ [
+  "c13",
+  "Add the upper halves. Then add the one. Four lines, where they need two."
+ ],
+ [
+  "c14",
+  "There's a saving in the loop as well. Take one from the count. That's a sum, so the flags already say whether it came to zero. No compare needed. ARM's loop does it like that, and it's one line shorter than with a compare."
+ ],
+ [
+  "c15",
+  "So flags are a gift. Why did the people of our sheet leave them out? Because a remembered thing can be forgotten, or written over. Watch the loop on x eighty-six. Compare. Then the jump. And now somebody puts one harmless line in between. Clear a register that has nothing to do with it."
+ ],
+ [
+  "c16",
+  "On x eighty-six, clearing a register like that is a sum too. Its result is zero. So the flag now says, zero. The jump looks, and thinks the list has ended. We ran it. After one number. Seven."
+ ],
+ [
+  "c17",
+  "On ARM, the same line does no harm. There, a sum touches the flags only if you ask for it. There's a letter for it, an S. Subtract, with S. Without it, the flags stay as they were. We ran that as well. Twenty-five."
+ ],
+ [
+  "c18",
+  "And a key? The visitor from film nineteen can come in just between those two lines, and it does sums of its own. So on both sheets, the wires put the flags away together with the way back. And when it returns, both come back."
+ ],
+ [
+  "c19",
+  "And ours? Compare and jump are one line. Nothing can get in between, because there's no between. The price is that a single instruction must hold two registers, the kind of question, and the distance. That leaves only twelve wires to say how far."
+ ],
+ [
+  "c20",
+  "So neither is a mistake. One side bought room, and pays with care. The other bought safety, and pays with room."
+ ],
+ [
+  "d01",
+  "Now the second column. This is sum, the function from film eighteen, in C. A list, a count, a total. We gave it to a compiler for x eighty-six, and asked for a short program. Here's what came out."
+ ],
+ [
+  "d02",
+  "Eighteen bytes. Ours takes thirty-two. For the very same job. The bytes lie here as they lie in memory, lowest byte first, like in film thirteen. So let's cut it up. Where does the first instruction end?"
+ ],
+ [
+  "d03",
+  "You can't see it. There's no line between them. You have to read. Eighty-nine. That means, copy one register to another, and the next byte says which. So this one has two bytes. The next, two again. And two."
+ ],
+ [
+  "d04",
+  "Zero three. Add something from memory to a register. The next byte says, look at the one after me. And that one says, this register, plus that one, times four. Three bytes."
+ ],
+ [
+  "d05",
+  "And so on. Two, two, two, three, three, three, two. And at the end, a single byte. C three. Return. Eight instructions, just like ours. But none of them longer than it needs to be."
+ ],
+ [
+  "d06",
+  "The shortest have one byte. The longest allowed has fifteen."
+ ],
+ [
+  "d07",
+  "What does a long one look like? Put a twenty-five on a shelf. The shelf is, this register, plus that one times four, plus a distance. The distance takes four bytes, written out. The number twenty-five takes four more. Together, eleven."
+ ],
+ [
+  "d08",
+  "Could we do that? The distance alone has thirty-two wires. That's a whole instruction of ours, with nothing left to say what to do. So we need six lines. Times four. Add the start. The upper part of the distance, and add that. Make a twenty-five. Store, with the lower part. Twenty-four bytes, against eleven."
+ ],
+ [
+  "d09",
+  "Now try a small accident. Start one byte too late. Not at zero three, but at zero four. Zero four, ninety-seven. That's not nonsense. It's an instruction. Add a hundred and fifty-one to the lowest byte of a register. A perfectly good one. And after that, the cutting is right again, as if nothing had happened."
+ ],
+ [
+  "d10",
+  "With our instructions, you'd land between two multiples of four, and the machine refuses. Here, there's no between. Every byte could be a beginning. The bytes don't know where they begin. Only the one who has been reading from the right place knows."
+ ],
+ [
+  "d11",
+  "And here's what that costs. Suppose a processor wants to look at four instructions at once. For us, that's easy. They're at zero, four, eight, and twelve. Four windows, side by side."
+ ],
+ [
+  "d12",
+  "On x eighty-six, where's the second one? After the first. And how long is the first? You have to read it to know. And the third comes after the second. So the frames must wait for each other. It's the carry again. Each place needs to hear from the one before."
+ ],
+ [
+  "d13",
+  "So a chip for x eighty-six spends circuits only to find the cuts. We'll come back to that, when we want four at once. Film thirty-six."
+ ],
+ [
+  "d14",
+  "Then why would anyone want it? Because it began in nineteen seventy-eight. Memory was small and dear, and a byte saved was worth something. Orders you need often got short spellings."
+ ],
+ [
+  "d15",
+  "And a compiler can be wordier than this. Ask it the usual way, and it puts three more lines around the job. Keep an old register on the stack, note where the frame is, and put it back at the end. Twenty-three bytes. They do nothing for the sum. They're there so that somebody can find the way back through the calls, when the program crashes."
+ ],
+ [
+  "d16",
+  "And how can return be so short? One byte, and no register named. Because here, a call writes its note into memory by itself, onto the stack. And return fetches it from there. The pile is built into the sheet. Ours leaves the note in a register, and the pile is only a habit."
+ ],
+ [
+  "d17",
+  "And then came the rule from film thirteen. You may add to a sheet. You don't take a line away. See this forty-eight? It means nothing by itself. It says, what follows is about sixty-four wires."
+ ],
+ [
+  "d18",
+  "Where did they find a free byte? They didn't. On the old sheet, forty-eight was an order of its own. Take one from a register."
+ ],
+ [
+  "d19",
+  "So the chip has two ways of reading. An old program is read the old way, and there it still takes one away. A wide one is read the new way."
+ ],
+ [
+  "d20",
+  "So an x eighty-six program is short, and it's grown. Like an old town. The streets are crooked, and some houses have a new sign. But whoever comes with the old map is still led by the old map."
+ ],
+ [
+  "e01",
+  "The third column. This is probably in your pocket right now. The same five lines of C, the same compiler, for ARM."
+ ],
+ [
+  "e02",
+  "Eight instructions, four bytes each. Thirty-two bytes. It cuts itself, like ours."
+ ],
+ [
+  "e03",
+  "Lay them next to each other. Copy, clear, copy, that's getting ready. Then the loop. Load, and step on. Add. Take one from the count, and set the flags. Not zero? Back. And return."
+ ],
+ [
+  "e04",
+  "Watch it run for two rounds. The pointer stands on the seven, and the count says five. Load, and the seven comes. In the same line, the pointer has moved on to the three. Add. The total is seven."
+ ],
+ [
+  "e05",
+  "Take one from the count. Four. And because there's an S, the flags are set. Is it nought? No. So, back."
+ ],
+ [
+  "e06",
+  "Load. Three, and the pointer goes on. Total, ten. Count, three. Not nought. Back. You could read that without anybody's help."
+ ],
+ [
+  "e07",
+  "Open one of them. B eight, four zero, four five, zero A. The five wires on the far right say, register ten. That's where the seven goes. The next five, register eight. That's the pointer. Then two that say, step on afterwards. And nine wires with a four in them. The step."
+ ],
+ [
+  "e08",
+  "Fields, like ours. Other places, other widths, but the same idea. If you can read one, you can learn the other in an afternoon."
+ ],
+ [
+  "e09",
+  "And the big number that didn't fit? Same trouble, same cure. Four bytes is four bytes. A million takes two lines there too. That's what you pay for clean cuts, on both sheets."
+ ],
+ [
+  "e10",
+  "It's a cousin. Thirty-one registers, and a name that always reads zero. Only loads and stores touch memory. All instructions the same length. The two things it does differently, we've already met. A load that steps the pointer, and flags, when you ask for them."
+ ],
+ [
+  "e11",
+  "And our loop has five lines, theirs has four, because their load does two sums. That's the whole difference. It isn't a slow sheet and a fast sheet."
+ ],
+ [
+  "e12",
+  "So is that why phones use it? Partly. Simple cuts mean smaller circuits, and in a phone, every circuit is paid for with battery. But there's another reason, and it isn't a wire at all. Most chips for x eighty-six come from two companies. The company behind ARM sells the plan, and others build."
+ ],
+ [
+  "e13",
+  "So a phone maker could take the plan, put its own camera circuits next to it, and make a single chip for its own phone. That's how it got into nearly every pocket."
+ ],
+ [
+  "e14",
+  "And ours goes one step further. The sheet itself is open, as film thirteen said. Anybody may build a machine that keeps it, and ask nobody. We did."
+ ],
+ [
+  "f01",
+  "All three sheets have a wide form. We've met ours in film thirteen. Sixty-four wires in a register, so an address can name more than four gigabytes. And seven and three aren't added any sooner, because all the wires of an adder work at once."
+ ],
+ [
+  "f02",
+  "So what does change for a program? Take the ordinary number in C, the int. It still has four bytes. A letter is still one. The instructions didn't grow. What grew is every address."
+ ],
+ [
+  "f03",
+  "And programs are full of addresses. Say you keep a hundred thousand names, and a list of pointers to them. Four hundred thousand bytes for the list. In the wide form, eight hundred thousand. The names haven't changed. Only the fingers pointing at them."
+ ],
+ [
+  "f04",
+  "The same with every note on the stack. A way back is an address. Eight bytes, where it had been four. And every register you must give back as you found it, eight more."
+ ],
+ [
+  "f05",
+  "And that costs time. Count it on our cache from film twenty, rows of sixteen bytes. We walk along that list of pointers. First the short ones. Four of them fit in a row, so four come with each trip."
+ ],
+ [
+  "f06",
+  "The first pointer. Not there, so off to memory. It comes back with three neighbours. Second, there. Third, there. Fourth, there. The fifth, off again."
+ ],
+ [
+  "f07",
+  "Now the wide ones. The first, off to memory. It brings one neighbour. The second, there. The third, off again. Every other step is a trip."
+ ],
+ [
+  "f08",
+  "For a hundred pointers, that's twenty-five trips, or fifty. The same walk, the same names, twice the waiting."
+ ],
+ [
+  "f09",
+  "That's more to fetch, and fewer fit into a cache. So the wide form can even be a bit slower, for a job that never needed it. It pays when your numbers or your memory were too big before. And sometimes it wins outright. Remember our four lines, for one long add? In the wide form, it's one."
+ ],
+ [
+  "g01",
+  "Now back to our own column. There's still a hole in it. We can't multiply. Seven times three. And that's on purpose. The sheet we took is only the smallest one. Everything else comes as an add-on."
+ ],
+ [
+  "g02",
+  "M is for multiplying and dividing. F and D, for numbers with a point, the short and the long. C is for short forms. The instructions you need most, spelled with two bytes, not four."
+ ],
+ [
+  "g03",
+  "How can an order fit into two bytes? Take the line that steps our pointer. Register five becomes register five, plus four. The long form names register five twice. Once to read, once to write. And it keeps twelve wires for the four."
+ ],
+ [
+  "g04",
+  "The short form names it once, and has six wires for the number. That's enough for a four. So the whole thing has sixteen wires. A line that adds a thousand can't be made short. It stays long."
+ ],
+ [
+  "g05",
+  "So isn't that x eighty-six again? A little. About half of a program's lines can be made short, and the whole gets smaller by a quarter or so. But there are only two lengths, and the first two wires say which. You never have to guess far."
+ ],
+ [
+  "g06",
+  "And one is called A, for atomic. Orders that can't be cut in half, even if somebody else reaches for the same shelf. We'll need that when there are two processors. Film thirty-seven."
+ ],
+ [
+  "g07",
+  "Now a question. A program was written for a chip with M. It says, multiply. And it meets a chip without. What happens? We know that. No row in the table. Exception. Hex eight thousand."
+ ],
+ [
+  "g08",
+  "And who says the visitor has to give up? It can do the multiply on foot. Seven times three. The lowest wire of the three is a one. So take the seven. Push the seven to the left, fourteen. Push the three to the right. Again a one. So add the fourteen. Twenty-one. Nothing is left of the three."
+ ],
+ [
+  "g09",
+  "Now it mustn't just return. Came from holds the guilty line, and the multiply would come round again. So add four to it. Then return. The program goes on behind the line, and finds twenty-one in register ten."
+ ],
+ [
+  "g10",
+  "We ran a small one, made for this one line, so it already knew which registers. Twenty-seven instructions, in place of one."
+ ],
+ [
+  "g11",
+  "One that serves every multiply must first load the guilty line, and cut out its fields. And then it needs a register by its number. So it puts all of them on shelves first, where a number is a place. That takes a good many more. But it works for any program."
+ ],
+ [
+  "g12",
+  "The program never noticed. Only the clock did. So a promise can be kept by wires, or by a program standing behind the wires."
+ ],
+ [
+  "h01",
+  "The sheet says what, not how. So nothing forces us to keep film fourteen's machine. And there was something about it we never liked. A tick of a thousand trillionths of a second. Long enough for a load, which goes through every part. An add has finished after seven hundred and fifty, and then waits."
+ ],
+ [
+  "h02",
+  "Why not a short tick, and let every instruction take as many as it needs? Cut the road where the parts are. Fetch the instruction. Open the registers. Work. Go to memory. Put the answer back. The longest of these takes two hundred and fifty. So that's our new tick."
+ ],
+ [
+  "h03",
+  "Work, two hundred and fifty? Yes, film sixteen's adder is quicker than that. But two hundred and fifty is what the lid promises for the whole part, and we go by the lids."
+ ],
+ [
+  "h04",
+  "But between two ticks, everything on the wires is gone. So each cut needs something that holds. Registers. Not for the program, it never sees them."
+ ],
+ [
+  "h05",
+  "One of them we have already. In film twenty, we gave the instruction a register of its own, so that the same memory could be asked again, for the number. Now every cut gets one."
+ ],
+ [
+  "h06",
+  "Two behind the bank, for the two numbers that come out of it. One behind the adder, for its result. One behind memory, for what it said. Just loose ones, between the parts."
+ ],
+ [
+  "h07",
+  "And now something nice happens. In film fourteen, we had one large adder, and two small ones at the counter. All three had to work in the same tick. But now, there are several ticks. So one adder can do it all, one job after another. The two small ones can go."
+ ],
+ [
+  "h08",
+  "The same with memory. It had two readers. One for the instruction, one for the load. That's what the kept instruction was for. Now those are different ticks. One reader is enough, with a chooser in front of its address. The counter, or the result."
+ ],
+ [
+  "h09",
+  "Let's walk one load through it. The first one in SUM. Load x twenty-eight, from the shelf that x five names. The counter says hex C."
+ ],
+ [
+  "h10",
+  "First tick. Fetch. The counter goes to memory, and the instruction comes out, and shuts into its register. The adder is free, so it already works out the next line. Counter plus four. Hex ten waits in result."
+ ],
+ [
+  "h11",
+  "Second tick. Open the registers. Hex forty comes out of x five, and shuts into the first operand. The hex ten moves from result into the counter. And the adder? We don't know yet what kind of line this is. So it makes a guess at what might be useful. Counter, plus the constant. For a branch, that would be the place to go. For a load it's nonsense, and nobody will look at it."
+ ],
+ [
+  "h12",
+  "Third tick. Work. The adder takes the first operand, hex forty, and the constant, zero. Hex forty, the address. It shuts into result, and the nonsense is gone."
+ ],
+ [
+  "h13",
+  "Fourth tick. The result goes to memory's address wires, and read is high. The shelf answers. Seven. It shuts into, from memory."
+ ],
+ [
+  "h14",
+  "Fifth. The seven goes into x twenty-eight. Done. Five ticks. And there was never a moment when two parts both needed the adder, or the memory."
+ ],
+ [
+  "h15",
+  "Now a branch. Not zero, back to the loop. The counter says hex one C. Four numbers are left. First tick, just the same. Fetch, and counter plus four. Hex twenty."
+ ],
+ [
+  "h16",
+  "Second tick. Hex twenty goes into the counter. The four comes out of x six, and a zero from register zero. And the adder does its little extra. The old counter, minus sixteen. Hex C. And this time, it isn't nonsense."
+ ],
+ [
+  "h17",
+  "How can it use the old counter, while the counter is changing? Because it's made of flip-flops. Until the tick, everyone sees the old one. After it, the new one. That's film ten, and it saves us a register here."
+ ],
+ [
+  "h18",
+  "Third tick. The adder takes the second operand from the first. Four. Not nought. So the address that was waiting in result goes into the counter. Hex C. Back to the loop. Three ticks, and nothing had to be thrown away."
+ ],
+ [
+  "h19",
+  "And the last time round? Zero, take away zero. Nought. So the counter doesn't take the address. It already says hex twenty. It simply stays."
+ ],
+ [
+  "h20",
+  "Did you count what the adder did there? Counter plus four. Counter plus the constant. The comparison. Three jobs, that were three circuits."
+ ],
+ [
+  "h21",
+  "Now an add, a little quicker. Fetch. Hex ten. Zero one, C three. Open. The total, zero, and the seven that just came. Work. Seven, in result. And then one more tick, to carry it from result into x seven. Four."
+ ],
+ [
+  "h22",
+  "Why that last tick? Couldn't the adder's answer go straight into the bank? It takes a hundred to get in there. By the lids, that's two hundred and fifty, and a hundred. Too long for one tick. With our quick adder, you could squeeze it in. But then the tick hangs on that one road again. So we let it wait in result."
+ ],
+ [
+  "h23",
+  "An add takes four. Fetch, open, add, put back. A store takes four too. Fetch, open, the address, and write. The jump at the end, four."
+ ],
+ [
+  "h24",
+  "So let all of SUM run. Three lines to get ready, twelve ticks. Then one round. Load, five. Three adds, four each. The branch, three. That's twenty."
+ ],
+ [
+  "h25",
+  "Five rounds, a hundred. Store and jump, eight. A hundred and twenty ticks. And on the shelf, twenty-five."
+ ],
+ [
+  "h26",
+  "Each of two hundred and fifty. Thirty billionths of a second. And the old machine? Thirty ticks of a thousand. Thirty billionths."
+ ],
+ [
+  "h27",
+  "Exactly the same! All that work for nothing. How can that be? An add should have won. But an add uses fetch, open, work and back. It really needed seven hundred and fifty. Cut into four ticks, it takes a thousand again. Because opening the registers needs only a hundred and fifty, and gets two hundred and fifty. A tick is as long as the longest part, for everybody."
+ ],
+ [
+  "h28",
+  "Then cut finer! Half the tick. A hundred and twenty-five. Now opening takes two of those, and writing back only one. Less waste. An add takes seven. A branch, six. A load, nine. The whole of SUM, two hundred and sixteen of these. Twenty-seven billionths. We've won something!"
+ ],
+ [
+  "h29",
+  "And we haven't been honest yet. A register isn't free. It needs twenty to show its number, and fifteen of stillness before the tick. We saw that in film ten. In the old machine, that was paid once in a thousand. Now it's paid in every tick."
+ ],
+ [
+  "h30",
+  "Two hundred and eighty-five, times a hundred and twenty. Thirty-four point two. We've made it slower."
+ ],
+ [
+  "h31",
+  "And our finer cuts? They pay it even more often. A hundred and sixty, for each of two hundred and sixteen ticks. Thirty-four and a half. All the winnings gone, and more. The thinner you slice, the more of it is knife."
+ ],
+ [
+  "h32",
+  "So was it stupid? No. Look at what we got for it. One reader at the memory, not two. One adder, not three. It costs five loose registers. That's over three thousand transistors, and the two small adders had only eighteen hundred. So the adders alone wouldn't pay for it. The second reader does, because that one has to reach into every cell of a large memory."
+ ],
+ [
+  "h33",
+  "And suppose an instruction needs something really long. A division, thirty-two rounds of it. In the old machine, the tick for everybody would have to stretch to that. Here, it takes its many ticks, and an add still takes four."
+ ],
+ [
+  "h34",
+  "And there's another thing. Once the machine is cut, you notice how dark it is. While the load is at memory, nobody uses the bank. Nobody fetches. Couldn't the next instruction already come in? Hold on to that. It's film thirty-four."
+ ],
+ [
+  "i01",
+  "I've been doing something behind your back. In every tick, I moved the choosers for you. Fetch now. Counter now, result now. Who does that, when we're gone?"
+ ],
+ [
+  "i02",
+  "In film fourteen, it was a table. The kind of instruction goes in, the settings come out. But now the settings change from tick to tick, and the instruction stays the same. So the table has to know one thing more. Which tick is it?"
+ ],
+ [
+  "i03",
+  "We know what that is. A machine with states. Film fifteen. So draw the circles. All instructions begin alike. Fetch. Open. And then the roads part."
+ ],
+ [
+  "i04",
+  "From address, a load goes on to memory, and then to, keep what memory said. A store goes to, write. An add goes to, keep. A branch is finished after its comparison. And from every end, back to fetch."
+ ],
+ [
+  "i05",
+  "Now each circle needs its settings. Count the wires that somebody has to hold. Two at the counter. Take a new number. Or, take it only if the answer isn't nought."
+ ],
+ [
+  "i06",
+  "Three at memory. Whose address, the counter's or the result's? Read. And write. One more lets the instruction in. Two at the bank. Write, and from where."
+ ],
+ [
+  "i07",
+  "And four at the adder. Which first number. Two wires for the second one, because there are four to choose from. And, take away. Twelve."
+ ],
+ [
+  "i08",
+  "So each circle is a row of twelve zeros and ones. That's called a control word."
+ ],
+ [
+  "i09",
+  "Twelve are enough for SUM. For the whole sheet, a few more would come from film fourteen's second table, as before."
+ ],
+ [
+  "i10",
+  "Fetch. Read, one. Take the instruction in, one. Second input of the adder, four. All the rest, zero."
+ ],
+ [
+  "i11",
+  "Now run our load again. But this time, look at the words. Fetch. Open. Address. Load. Keep load. Five words, one a tick. And the machine does what they say."
+ ],
+ [
+  "i12",
+  "And the branch. Fetch. Open. The same two. And then, compare. First operand, second operand, take away. And the counter, only if not nought. One word where the load needed three."
+ ],
+ [
+  "i13",
+  "And how does it know where to go, after open? Seven wires of the instruction say what kind it is. So one more small table. This kind, row two. That kind, row six. It's a chooser for rows. The same picture as at the large counter. Go on to the next, or go where somebody points."
+ ],
+ [
+  "i14",
+  "How do we build that? With gates, by film fifteen's method. That works. But look at the thing. Eleven rows of zeros and ones. Each with a number. And something that says which row is on. Doesn't that remind you of anything?"
+ ],
+ [
+  "i15",
+  "It's memory. A program, and a counter. Put the eleven words on shelves, and let a small counter walk down them."
+ ],
+ [
+  "i16",
+  "After each word stands where to go next. The next row. Or a row with its number written there. Add says, go to eight. Many say, go to zero. Or, look at the kind of instruction."
+ ],
+ [
+  "i17",
+  "Our load. Zero, one, then by kind, two. By kind again, three. Next row, four. And there it says, zero. Our add. Zero, one, six, eight, zero."
+ ],
+ [
+  "i18",
+  "A machine inside the machine. The large counter points at instructions. For each one, the small counter runs through a few lines of its own. These lines are called microcode."
+ ],
+ [
+  "i19",
+  "Don't mix up the two programs. Ours has words like load and add. These lines have no words. Every one of their bits is a wire. Nobody reads them. They only hold the choosers."
+ ],
+ [
+  "i20",
+  "And where may a key come in, in this machine? Not in the middle of a load. The counter has already moved on, and x twenty-eight isn't written yet. But there's one row where everything is finished, and nothing has begun. Fetch. So look at the keyboard's wire only there. All, or nothing. It holds here too."
+ ],
+ [
+  "i21",
+  "What does it buy? First, patience. Our memory answered at once, always. The last three films were about how it doesn't. Now the row that reads gets one more rule. No answer yet? Stay in this row. Say every read comes three ticks late."
+ ],
+ [
+  "i22",
+  "We ran that. And the total was a hundred and forty-seven million. What went wrong?"
+ ],
+ [
+  "i23",
+  "Look at result. It holds the address, hex forty. But it takes in something new at every tick. And while we wait, the adder goes on adding. Counter plus nought. After one tick, result says hex ten. Now memory is asked for the wrong shelf."
+ ],
+ [
+  "i24",
+  "So while we wait, all the loose registers must keep what they have. One more wire, no answer yet. Who raises it? The cache from film twenty. It knows whether it's found the row. And the wire holds them all, and the small counter too."
+ ],
+ [
+  "i25",
+  "Again. Thirty-five reads, each three ticks late. A hundred and five more. SUM takes two hundred and twenty-five ticks. And it says twenty-five."
+ ],
+ [
+  "i26",
+  "And second, you can change your mind. Suppose somebody made a mistake. In the row for store, one bit is wrong. The address should come from the result. The bit says, from the counter. Everything runs. The loop, the adds. Then comes the store. And the twenty-five lands on hex twenty-four. On the last line of our own program, just before we get there."
+ ],
+ [
+  "i27",
+  "If that row were made of gates, the chip would be scrap. Millions of them. But if it's on shelves that can be written, send everybody a new row. One bit. And the store works. Not one wire has moved."
+ ],
+ [
+  "i28",
+  "That's a microcode update. Your laptop may have had one. The system loads it, when the machine starts. And at every start again, because these shelves forget, when the power goes. It doesn't mend everything. Only what the lines decide. The copper stays as it is."
+ ],
+ [
+  "i29",
+  "Could we even teach it a new order? Look at open. In that tick, the adder makes counter plus constant, every time, and mostly nobody wants it. Let's want it. A new kind of instruction. Put counter plus constant into a register. It tells a program where its own list lies, wherever it was loaded."
+ ],
+ [
+  "i30",
+  "What do we need for that? No new road. Not even a new row. Two entries in tables. This kind, go to row eight, keep. And for the constant box, this kind is laid out like a jump."
+ ],
+ [
+  "i31",
+  "Fetch, open, keep. Three ticks. And from hex one hundred, with a constant of sixty-four, register ten says hex one hundred and forty."
+ ],
+ [
+  "i32",
+  "It works. But it isn't on the sheet. A program that uses it runs on our machine, and nowhere else. The real sheet has an order much like it, for that very reason. So the rows make it easy to add something. The promise makes it hard to take it back."
+ ],
+ [
+  "i33",
+  "Then why does anyone still build it with gates? Because reading a shelf takes time, in every single tick. A few gates are quicker. So many chips do both. The simple, frequent orders go through gates. The long and rare ones come out of the rack."
+ ],
+ [
+  "j01",
+  "Now we can say what people once argued about, very loudly. If an instruction is only a few lines of microcode, why not have powerful ones? One order for a whole piece of work. Just write more lines."
+ ],
+ [
+  "j02",
+  "Say, one order called, add up a list. That would be SUM in a single line! But then you want the largest, and not the total. Or every second number. Or stop at the first zero. The grand order can't do it. So you write the loop after all, out of small ones."
+ ],
+ [
+  "j03",
+  "Others said, look at what programs really use. Load, store, add, branch. Film thirteen counted it, for our own SUM. Thirty instructions. Eighteen are adds, five load, five branch. One store, one jump."
+ ],
+ [
+  "j04",
+  "The grand orders hardly ever come. So have few, simple ones. All the same length. And spend the room on making them fast."
+ ],
+ [
+  "j05",
+  "The two sides got names. Complex, and reduced. CISC, and RISC. That's the RISC in RISC-V."
+ ],
+ [
+  "j06",
+  "Who won? Both moved. A modern chip for x eighty-six takes its long orders, and cuts them into small, simple steps inside. And the simple sheets have grown. ARM's load, that steps its pointer, isn't so very simple. Those steps, we'll see at work in film thirty-six."
+ ],
+ [
+  "k01",
+  "And now back to that Mac. A program full of x eighty-six bytes. A chip that only knows ARM. To this chip, those bytes are just noise."
+ ],
+ [
+  "k02",
+  "But we've seen both columns. They want the same things done. First, we need a table for the places. Where the old sheet says e a x, the new program says w eight. Sixteen registers there, thirty-one here. There's room."
+ ],
+ [
+  "k03",
+  "Now take our eighteen bytes, and go through them once, line by line. Copy a register. ARM can do that. Clear one. Yes. Add from memory. That needs two lines. Load, then add."
+ ],
+ [
+  "k04",
+  "One more. Compare. Jump, if not equal. Put the answer where the other side expects it. Return. Eight lines have become ten."
+ ],
+ [
+  "k05",
+  "And the jump? It said, eleven bytes back, counted from behind itself, because the counter has already moved on. But the lines have other lengths now. So the translator notes where every old line has gone, and works out the distance again. Four lines back, sixteen bytes, because ARM counts from the jump itself. It's the assembler's table of labels once more."
+ ],
+ [
+  "k06",
+  "It's not quite as easy as it looks. Remember the flags. On the old chip, nearly every sum leaves something there. On the new one, only when asked. So for each line the translator has to know, will anybody look at those flags later? If yes, it must ask for them. If no, it can save the work."
+ ],
+ [
+  "k07",
+  "And it has to keep even the mistakes. If the old program had that harmless line in the wrong place, and said seven, then the new one must say seven. A translator that says twenty-five has changed the program."
+ ],
+ [
+  "k08",
+  "We ran both on the same Mac. The old one, through Apple's translator. And ours, translated by hand. Twenty-five. Twenty-five."
+ ],
+ [
+  "k09",
+  "But isn't that what Python does, in film eighteen? It reads a line, does it, reads the next. No. Python turns your text into small steps once. But it reads those steps again, each time they come by. In a loop of a million rounds, a million times. Here we read each line once, and write down real instructions. After that, the old text isn't needed any more."
+ ],
+ [
+  "k10",
+  "A program that does this is called a translator. Apple's is called Rosetta, we've met it in film thirteen. It works on the instructions themselves. It never sees the C they came from. And Windows does the same, on laptops with an ARM chip. There, it translates pieces while they run, and keeps them for the next time."
+ ],
+ [
+  "k11",
+  "And who calls the translator? The loader. It reads the first bytes of the file, as in film eighteen. After the mark, there's a number that says which sheet this was written for. Seven, x eighty-six. Twelve, ARM. If it's a seven, the translator goes first."
+ ],
+ [
+  "k11b",
+  "The whole business is called binary translation. It works, because both sheets promise the same kinds of steps."
+ ],
+ [
+  "k12",
+  "So the sum is right. Now the program wants to show its twenty-five. How does it do that? It doesn't write to the screen's shelves itself. It asks something around it. And it asks in the way of its old home."
+ ],
+ [
+  "k12b",
+  "Adding is the same everywhere. Asking isn't. That was the other half, in film thirteen. The Mac could keep its old programs, because the new Mac was still a Mac, and answered the old questions. A Windows program would ask questions that nobody here has ever heard."
+ ],
+ [
+  "k13",
+  "Who is it, that a program asks? We've met nobody like that yet. It's the next film. And how you can act out a whole foreign machine, with everything around it, that's film forty-eight."
+ ],
+ [
+  "l01",
+  "Look at the table once more. Three columns, all filled. We've compared how many, how long, and where the answer goes. And we've missed what's the same in all three."
+ ],
+ [
+  "l02",
+  "Here's our sheet. You have thirty-two registers. You have all of memory. You have the counter. Who's meant by, you?"
+ ],
+ [
+  "l03",
+  "Go through it line by line. Thirty-two registers. It doesn't say, unless somebody else needs them. All of memory. It doesn't say, except the part with the other list. The counter. It doesn't say, sometimes. It's written as if there were one program in the world."
+ ],
+ [
+  "l04",
+  "SUM believed it. It wrote into x seven whenever it liked, and it never asked if anyone else was using it. The function in film eighteen, the visitor in film nineteen, they all had to be careful. But the sheet itself has never heard of anyone else."
+ ],
+ [
+  "l05",
+  "Now print a second copy. Word for word the same. And give it to a second program."
+ ],
+ [
+  "l06",
+  "Both start. Both have been promised thirty-two registers, and all of memory, and the counter. Both reach for x seven. There's one x seven."
+ ],
+ [
+  "l07",
+  "Two programs hold the same promise. Who gets the machine?"
+ ]
+]
