@@ -1,0 +1,846 @@
+[
+ [
+  "a01",
+  "Sixty-four million numbers in a square table. We want them all added up."
+ ],
+ [
+  "a02",
+  "One program walks along the first line, then the second, then the third. The way you read a page."
+ ],
+ [
+  "a03",
+  "The other one walks down the first column, then the second, then the third. The same numbers. The same additions. The same total."
+ ],
+ [
+  "a04",
+  "On the laptop we measured, the first walk takes twenty-four thousandths of a second. The second one, a hundred and ninety-three."
+ ],
+ [
+  "a05",
+  "Eight times as long. Nobody did more work. So what was the machine doing all that time?"
+ ],
+ [
+  "a06",
+  "It was waiting. And to see what for, we have to go back to a promise that nobody paid for."
+ ],
+ [
+  "a07",
+  "Here is our processor, and here is SUM. Seven, three, nine, four, two. Twenty-five."
+ ],
+ [
+  "a08",
+  "When we built it, we gave every part a time. The adder box, two hundred and fifty trillionths of a second. And the memory, two hundred and fifty as well. That made one long tick a billionth of a second, and SUM took thirty of them."
+ ],
+ [
+  "a09",
+  "But who says that memory answers in two hundred and fifty? We did. A small one can. A few thousand shelves, right beside the adder."
+ ],
+ [
+  "a10",
+  "Now take a laptop with eight gibibytes of memory. That's over eight billion shelves. Our own processor, with its thirty-two address wires, could only name half of them. But here we're asking how big a memory is, and how far away. These shelves don't even fit on the processor's chip. They stand outside, on chips of their own, and by the time an answer is back, it's about a hundred billionths of a second."
+ ],
+ [
+  "a11",
+  "So let's be honest, and put the real thing in. How often does SUM go there? Once for every instruction. That's thirty. Five times for a number. And once, to put the total away."
+ ],
+ [
+  "a12",
+  "Make those thirty-six visits one after another, a hundred billionths each. The waiting for memory alone comes to three thousand six hundred billionths of a second. That's a hundred and twenty times what we'd promised for the whole program."
+ ],
+ [
+  "a13",
+  "Look at it from the adder's side. It adds, once. And then the whole machine stands still, while one address goes out along the road, and one number comes back."
+ ],
+ [
+  "a14",
+  "What takes so long? Follow that one address. First it has to leave the chip, over a wire many thousands of times longer than the ones inside. All that metal has to fill."
+ ],
+ [
+  "a15",
+  "Then it may have to wait. The screen reads from that memory, and so does the drive. One after the other."
+ ],
+ [
+  "a16",
+  "Then a row is opened, and we know that from film eleven. The lines settle in the middle. A thousand little stores tip out. A ring at the foot of each line decides, high or low. And then the answer has to go the whole way back."
+ ],
+ [
+  "a17",
+  "None of that is adding. It's filling wires, and queueing, and deciding, and travelling. How it splits up exactly, film twenty-two will show."
+ ],
+ [
+  "a18",
+  "Nobody can feel a billionth of a second. So let's stretch time. From here on, whenever we count ticks, let's imagine a processor that makes four billion of them a second. So one tick is a quarter of a billionth. Now let that one tick last a whole second."
+ ],
+ [
+  "a19",
+  "Our own tick was four times as long as that, wasn't it? Yes. Four of these quick ticks make one of our old ones."
+ ],
+ [
+  "a20",
+  "So. Adding two numbers takes one second. Fetching one of them from memory takes four hundred. That's nearly seven minutes."
+ ],
+ [
+  "a21",
+  "You ask for a seven, and you wait for seven minutes. Then you add, for one second. Then you ask for the three."
+ ],
+ [
+  "a22",
+  "Do the whole of SUM like that. With the memory we had promised, it takes two minutes. With the real one, thirty-six visits of four hundred seconds, and that's only the waiting. Four hours. For five numbers."
+ ],
+ [
+  "a23",
+  "Couldn't we keep everything in the registers, then, and never go out at all? There are thirty-two of them. Our list has five numbers, so it would just fit. A photo has millions. And the program itself has to come from somewhere, too."
+ ],
+ [
+  "a24",
+  "If your computer really worked like that, it would be hundreds of times slower than its own adder. It isn't. So somewhere in there, something is cheating."
+ ],
+ [
+  "b01",
+  "The first idea anybody has: if memory is slow, buy a faster one."
+ ],
+ [
+  "b02",
+  "We know a faster cell. Two inverters in a ring, holding each other, with two doors. Six transistors. And the cheap one: a single door, and one tiny store of charge behind it."
+ ],
+ [
+  "b03",
+  "Why is the ring faster? Because it holds its line up, or down, by its own strength. The little store only has a puff of charge to give, and the line hardly moves. So a circuit has to stand at the end of the line, and wait until it can tell which way it went."
+ ],
+ [
+  "b04",
+  "So take the rings. Six transistors for every bit, in place of one. It costs a lot more, and it takes a lot more room."
+ ],
+ [
+  "b05",
+  "How much? Eight billion shelves are sixty-nine billion bits. Times six, that's four hundred billion transistors. About fifteen laptop chips, only to remember."
+ ],
+ [
+  "b06",
+  "But say that money is no matter. Eight billion shelves, all of them in the fast kind. Is it fast now?"
+ ],
+ [
+  "b07",
+  "Let's build it up and time it. Here is a grid of eight by eight. A row line goes high, and it has to fill, before the doors at its far end notice anything. Eight cells along it, with two doors each. That's quick."
+ ],
+ [
+  "b08",
+  "Now a thousand cells along the same line. It's more than a hundred times as long, and there's more than a hundred times as much hanging on it. And the transistor that fills it is still the same one."
+ ],
+ [
+  "b09",
+  "Then don't let the lines get so long! Cut the memory into many small grids. That's what real chips do. But now you have a thousand small grids, and they need room. So the far ones are far away, and there has to be a road to every one of them."
+ ],
+ [
+  "b10",
+  "And at the end stands a chooser, that brings one answer home out of many. Twice as many shelves, one more round."
+ ],
+ [
+  "b11",
+  "You can move the slowness around. You can't get rid of it. Whatever cells you buy, eight billion of anything takes room. And room is distance, and distance is time."
+ ],
+ [
+  "b12",
+  "And there's a floor under all of it. Nothing travels faster than light. And in one quick tick, light gets seven and a half centimetres far, we said in film ten. There and back, that's less than four. A signal in a wire is slower still."
+ ],
+ [
+  "b13",
+  "So even with perfect cells and perfect wires, a shelf at the other end of the board could never answer within one tick. It's simply too far away."
+ ],
+ [
+  "b14",
+  "So there's a pattern here, and it's worth remembering, because the rest of this course leans on it. Small, near and quick go together. Large, far and slow go together."
+ ],
+ [
+  "b15",
+  "We even have the extreme case already. The registers. Only thirty-two places, right inside the road, and they answer in less than one quick tick. Why not a million registers, then? Because a million of them would be a big memory. And we've just seen where a big memory ends up."
+ ],
+ [
+  "b16",
+  "But shops do sell fast memory! It's printed on the box. Yes. And it means something else. It means how much pours out in a second, once it's pouring. Not how soon the first drop comes. Film twenty-two takes that label apart."
+ ],
+ [
+  "c01",
+  "So we can have a small quick memory, or a large slow one. What if we take both? A small rack here, next to the adder. And in it, a little of what's out there."
+ ],
+ [
+  "c02",
+  "A little of what, though? There are eight billion shelves out there, and room for sixty-four in here."
+ ],
+ [
+  "c03",
+  "Say the program asks for any shelf at all, like throwing dice. We'd have the right one about once in a hundred and thirty million tries."
+ ],
+ [
+  "c04",
+  "And on a smaller field? Say the dice only ever pick from two hundred and fifty-six shelves. Then a quarter of them are in our rack, and one visit in four is quick. Better. But still three out of four go the long way."
+ ],
+ [
+  "c05",
+  "With dice, the rack is as good as useless. So everything depends on one question, and it isn't about circuits at all. What do programs ask for?"
+ ],
+ [
+  "c06",
+  "We needn't guess. We have a program. Let's stand beside the address wires, and write down everything that comes past."
+ ],
+ [
+  "c07",
+  "For this, we put SUM back where it first lay, at zero, with its list at hex forty. Zero. Four. Eight. Hex C. That's the load, and it asks for the list. Forty. Then the rest of the loop. Ten, fourteen, eighteen, one C."
+ ],
+ [
+  "c08",
+  "And back to C. This time it asks for forty-four. Then ten, fourteen, eighteen, one C. And back to C again."
+ ],
+ [
+  "c09",
+  "Now step back, and look at what it has drawn."
+ ],
+ [
+  "c10",
+  "Down here, the same five shelves, over and over. That's the first habit. What I used a moment ago, I'll probably use again."
+ ],
+ [
+  "c11",
+  "Up here, every shelf only once. But each one stands right beside the last. That's the second habit. Next to what I used, there's what I'll want next."
+ ],
+ [
+  "c12",
+  "Count them. Thirty-six visits. Twenty of them go to a shelf we've already been to. And fourteen more go to the next instruction, or the next number. That's four shelves further on, because each of them takes four bytes."
+ ],
+ [
+  "c13",
+  "And how many come out of nowhere? Two. The very first line of the program, and the first number of the list. Thirty-four out of thirty-six could have been guessed."
+ ],
+ [
+  "c14",
+  "Is that luck? Did we pick a friendly example?"
+ ],
+ [
+  "c15",
+  "Think of a program that runs for one second. That's billions of instructions. Did anybody write billions of lines? No. So it has to be going round, in the same few."
+ ],
+ [
+  "c16",
+  "That's where the first habit comes from. Loops."
+ ],
+ [
+  "c17",
+  "And it isn't only the lines. Remember the note for the way back? When a function has to save it, before it makes another call, it goes on top of the stack. A little later it's taken off again. So it's always the same few shelves, up and down."
+ ],
+ [
+  "c18",
+  "And why next door? Because the counter goes up by four, so the lines of a program lie side by side. And because we store things in rows. A list. A text. A picture."
+ ],
+ [
+  "c19",
+  "You do it yourself. The page you're reading is the one you read a second ago. And the next one's right behind it. You hardly ever open a book at any page at all."
+ ],
+ [
+  "c20",
+  "Together, the two habits have a name. Locality. At any moment, a program lives in a small neighbourhood."
+ ],
+ [
+  "c21",
+  "A habit, mind you. Not a law. Nothing stops a program from leaping about."
+ ],
+ [
+  "c22",
+  "We've seen one that does. And we've seen what it paid."
+ ],
+ [
+  "d01",
+  "Then let's build it. The first try is as plain as can be. Sixteen places, each with room for one number of four bytes. Whenever something comes from far away, we keep a copy here."
+ ],
+ [
+  "d02",
+  "And at once we have a problem that memory never had. Out there, shelf hex C is shelf hex C. Its number is its place. In here, there are only sixteen places. The processor says hex C. Where do I look?"
+ ],
+ [
+  "d03",
+  "Everywhere? Then every visit means sixteen looks. Let's make it simpler. Each address gets one place, and only one. And the address itself says which."
+ ],
+ [
+  "d04",
+  "It's like a cloakroom with sixteen hooks. The end of your ticket number says which hook your coat is on."
+ ],
+ [
+  "d05",
+  "We can do that with four wires. Every number takes four bytes, so the last two wires of the address only say which byte. The next four go into a decoder, and it points at one place of sixteen. No looking around."
+ ],
+ [
+  "d06",
+  "So, run SUM. Zero goes to place zero. It's empty. So off to memory, and keep the copy. Four, to place one. Eight, to place two. Hex C, to place three. That's the load."
+ ],
+ [
+  "d07",
+  "And the load wants the first number of the list. Hex forty. Its four wires say: place zero. There's something there already. We have it! Here you are."
+ ],
+ [
+  "d08",
+  "And the processor adds it. Not seven. Sixty-seven million, one hundred and nine thousand, five hundred and twenty-three."
+ ],
+ [
+  "d09",
+  "What's that? It's the first line of the program. Somebody else's coat was on our hook."
+ ],
+ [
+  "d10",
+  "And it goes on like that. Every number in the list finds a line of the program in its place. SUM has no idea. It runs to the end, adds up its own first five instructions, and puts that away as the total."
+ ],
+ [
+  "d11",
+  "No alarm. No crash. Only a wrong answer, which is worse. So the place has to say whose copy it's holding."
+ ],
+ [
+  "d12",
+  "Put a label on every place. What should be on it? Not the whole address. The last wires we don't need, because the place already tells us those. So the label holds the rest."
+ ],
+ [
+  "d13",
+  "Now, again. Hex forty arrives. It points at place zero. The label there says zero. Our address says one. Not the same. So that's not mine, and off we go to memory. The seven comes in, with its own label, and the old copy is gone."
+ ],
+ [
+  "d14",
+  "Gone? Isn't something lost, then? No. It was only a copy. The real one still lies out there on its shelf. All we've lost is the short way to it."
+ ],
+ [
+  "d15",
+  "And when the two are the same, one wire goes high. It's yours. Take it. That's film seven's comparator, and it's the heart of the whole thing."
+ ],
+ [
+  "d16",
+  "One hole is left. I kept saying, this place is empty. How would it know? The power has just come on. The cells woke up as anything. So there's rubbish in every place, and rubbish on every label. And one of those labels may fit, by accident."
+ ],
+ [
+  "d17",
+  "So one more bit for every place. Filled. Reset puts them all to zero, and as long as it's zero, the label doesn't count."
+ ],
+ [
+  "d18",
+  "Now run SUM again. Its first round goes out for every single thing. But the second time round, all five lines of the loop are here. The third time, too. Then watch the end. The four has pushed out the load. And the two pushes out the add. Those have to be fetched again. The total is twenty-five, and of thirty-six visits, eighteen never left the chip."
+ ],
+ [
+  "d19",
+  "There was a write at the end, too. For now, we give it this rule. Find the place, as for a read. If it isn't here, fetch it. Then change the number in here. Where the change goes after that, we'll follow later."
+ ],
+ [
+  "d20",
+  "Now it's right. And now it can have its name. A cache. From the French word for hiding something. Because it is hidden. The program says an address, and gets what belongs to that address. It never learns where it came from."
+ ],
+ [
+  "d21",
+  "If it's there, that's called a hit. If it isn't, a miss. A hit takes about four ticks. A miss takes those four, to look, and then four hundred more."
+ ],
+ [
+  "d22",
+  "Four? Film fourteen had memory answer in one of those. Yes. Pointing, reading, comparing, choosing. Even here, it takes a moment. How a processor gets on with other things during those four ticks is a story for film thirty-four."
+ ],
+ [
+  "d23",
+  "And you may wonder: why doesn't the program do this itself? The one who wrote it knows best what's needed next. It could say, keep these sixty-four bytes close."
+ ],
+ [
+  "d24",
+  "But then the number sixty-four is in the program. Next year's chip has room for a thousand times as much, and the old program still asks for sixty-four. To make good use of the bigger one, somebody would have to go back and change every program."
+ ],
+ [
+  "d25",
+  "This way, nothing's written anywhere. The contract still says: an address goes in, and what's on that shelf comes out. Put a better cache behind it, and every old program gets faster, by itself."
+ ],
+ [
+  "e01",
+  "Let's try it on the list alone. The seven. A miss, and we fetch it. The three. A miss. The nine. A miss. The four, the two."
+ ],
+ [
+  "e02",
+  "Five numbers, five misses. It hasn't helped at all!"
+ ],
+ [
+  "e03",
+  "Of course not. We only gave it the first habit. It keeps what was used. But nobody asks for the seven twice. What the list has is the other habit. Next door."
+ ],
+ [
+  "e04",
+  "So if we go out there anyway, for seven minutes, why come home with one number? Bring the neighbours along."
+ ],
+ [
+  "e05",
+  "Doesn't that take four times as long? No. Remember what's slow out there. The lines have to fill, a whole row of little stores tips out, and the rings at the foot decide. Then the complete row is lying there. Taking four numbers from it, instead of one, is hardly any more work."
+ ],
+ [
+  "e06",
+  "So one place in our cache now holds sixteen bytes. Four numbers. We'll call that a row."
+ ],
+ [
+  "e07",
+  "And they always travel in fixed groups. Forty up to four F. Fifty up to five F. Wherever in the group you ask, the whole group comes."
+ ],
+ [
+  "e08",
+  "Once more, the list. Seven. A miss, and four numbers come. Three, a hit. Nine, a hit. Four, a hit. Two. That's in the next group. A miss."
+ ],
+ [
+  "e09",
+  "How did it know that I'd want the three? It didn't know. It made a bet. Very often, you want the neighbour. And if you don't, you've carried three numbers home for nothing."
+ ],
+ [
+  "e10",
+  "Now set the whole thing up properly, because we're going to run it. Four rows. Sixteen bytes in each. Sixty-four bytes, as before, only arranged another way."
+ ],
+ [
+  "e11",
+  "And an address comes in. Thirty-two wires. Take hex four C, where the four of the list is kept. Its last eight wires say zero, one, zero, zero. One, one, zero, zero."
+ ],
+ [
+  "e12",
+  "There are sixteen bytes in a row. To point at one of them, you need four wires. So the last four say, where inside. One, one, zero, zero. Twelve bytes in."
+ ],
+ [
+  "e13",
+  "There are four rows. That takes two wires. The next two say, which row. Zero, zero. Row zero."
+ ],
+ [
+  "e14",
+  "And all the rest is the label. Twenty-six wires. Here, they make one."
+ ],
+ [
+  "e15",
+  "Why cut it like that? Why don't the top wires choose the row? Try it. Zero, ten, forty, fifty. Up there, they all have nothing but zeros. So all of them would crowd into row zero, and three rows would stay empty."
+ ],
+ [
+  "e16",
+  "With the wires just above \"inside\", neighbours go to different rows. Zero, one, two, three, and round again. What lies side by side out there doesn't fight in here."
+ ],
+ [
+  "e17",
+  "And the labels aren't free. A hundred and twenty-eight bits in a row are numbers. Twenty-six are label, and one is filled. If every number had its own label, they'd take nearly as much room as the numbers."
+ ],
+ [
+  "e18",
+  "Now one visit, slowly. The decoder opens row zero, and everything in it comes out at once. Filled. The label. Sixteen bytes."
+ ],
+ [
+  "e19",
+  "On the left, the comparator holds the two labels against each other. On the right, at the same moment, a chooser has already picked number four of four. So when the comparator says yes, the answer's standing at the door."
+ ],
+ [
+  "e20",
+  "And if it says no? Then the processor has to stand still. And the same wire sees to that. It's low, so the counter's enable stays low, and the registers' too. But that isn't enough. Say the instruction is a load. It came through this cache a moment ago. And now it's asking for a number, through the same cache, and the number may take the very place the instruction came from."
+ ],
+ [
+  "e21",
+  "So we give the instruction a small register of its own. When it arrives, we keep it there. Now the cache can be used a second time, for the number, and until all of it is done, the counter stays where it is."
+ ],
+ [
+  "e22",
+  "Who does the asking, and the waiting? A small state machine, as in film fifteen. Look. Ask. Wait. And four hundred ticks later, the row comes back. Fill. We keep it, write its label, and hand the number that was asked for to the processor straight away."
+ ],
+ [
+  "e23",
+  "The program notices nothing. For SUM, no time has passed at all."
+ ],
+ [
+  "f01",
+  "Here's the board. Thirty-six visits, thirty-six boxes. The cache is empty. Everything goes through it, the lines of the program, and the numbers."
+ ],
+ [
+  "f02",
+  "Address zero. A miss. And four lines of the program come home together. So four is a hit. Eight is a hit. Hex C is a hit. That's the neighbours."
+ ],
+ [
+  "f03",
+  "Hex C is the load, and it wants shelf forty. Which row? Zero. That's where the program is. The label says no. So the program goes out, and the list comes in."
+ ],
+ [
+  "f04",
+  "The add. Hex ten. A miss, into row one. Then hit, hit, hit. That's the first round done."
+ ],
+ [
+  "f05",
+  "And back to hex C. Row zero. But that's where the list is now! Miss. The list goes out, the program comes in. And the first thing it does is to ask for forty-four. Row zero. Miss! The program goes out, and the list comes in."
+ ],
+ [
+  "f06",
+  "Do you see it? They both want the same row. And each time one of them arrives, it throws out the very thing that's needed next."
+ ],
+ [
+  "f07",
+  "Next round, the same again. And the next. And all that time, look down here. Rows two and three. Nobody's ever been in them."
+ ],
+ [
+  "f08",
+  "In the last round it even gets worse. The two is on shelf fifty. That's row one. So now the end of the loop gets thrown out, too, one visit before it's needed."
+ ],
+ [
+  "f09",
+  "Then line twenty, a miss. It takes row two. Shelf fifty-four, for the total. A miss, because fifty was thrown out a moment ago. And line twenty-four, a hit."
+ ],
+ [
+  "f10",
+  "Count. Twenty-two hits. Fourteen misses. Is that good?"
+ ],
+ [
+  "f11",
+  "Every visit pays four ticks to look. That's a hundred and forty-four. And every miss pays four hundred more. Five thousand six hundred. Together, five thousand, seven hundred and forty-four ticks of waiting."
+ ],
+ [
+  "f12",
+  "Without a cache, it was fourteen thousand four hundred. So we've got rid of more than half."
+ ],
+ [
+  "f13",
+  "But look at what's left in the bar. It's nearly all misses. If you want this faster, don't make the hits any faster. Get rid of the misses."
+ ],
+ [
+  "f14",
+  "And of the fourteen, only five were first meetings. SUM uses five groups in all, and each has to come once. The other nine, we'd already had in our hands."
+ ],
+ [
+  "f15",
+  "Now a strange thing. Move the list. Put it thirty-two shelves further on, at hex sixty. The same program, the same numbers, the same cache. And there are only five misses."
+ ],
+ [
+  "f16",
+  "Nothing about the job has changed. Only an address. So must the person who writes SUM know where a list should lie, so that it doesn't bump into the program? Nobody could work like that. The cure has to be in the cache."
+ ],
+ [
+  "g01",
+  "Nine times we threw away something that we needed. So is the cache too small? No! Half of it stood empty, nearly to the end."
+ ],
+ [
+  "g02",
+  "Make it twice as big, then. Eight rows. Now zero goes to row zero, and forty to row four. No fight. But hex eighty goes to row zero as well. We've only moved the accident to another pair."
+ ],
+ [
+  "g03",
+  "The trouble isn't the size. The trouble is the cloakroom. Every coat has one hook, and on every hook there's room for one coat. So give it a choice."
+ ],
+ [
+  "g04",
+  "Take the same four places, and stand them in pairs. Two hooks now, and room for two rows on each. The address still says which hook. But there, a row may take either place."
+ ],
+ [
+  "g05",
+  "What does that cost? When we look, we have to look in both. Two labels come out. So, two comparators, side by side. And a chooser behind them, that takes the one that said yes."
+ ],
+ [
+  "g06",
+  "Isn't that slower? A little. There's one more chooser on the way out. And both sides are read, though only one is wanted, so it takes more energy, at every single visit. Remember that price. It's why nobody puts a thousand places on one hook."
+ ],
+ [
+  "g07",
+  "And there are only two hooks now, so one wire points, instead of two. So the label gets one more."
+ ],
+ [
+  "g08",
+  "Run it. Zero, a miss. It takes the left place. Forty. The same hook, a miss. But the right place is free. Now they both live here."
+ ],
+ [
+  "g09",
+  "Ten, a miss. And from here on, watch. Hex C, a hit. Forty-four, a hit. The whole round, hits. And the next one. And the next."
+ ],
+ [
+  "g10",
+  "Fifty, a miss. It moves in beside ten, and nobody's hurt. Then line twenty. Hook zero. And now, for the first time, both places are taken. Somebody has to go."
+ ],
+ [
+  "g11",
+  "Who? The best would be the one we won't need for the longest time. But nobody knows the future. So turn the first habit round. What was used lately will be used again. So what hasn't been used for longest is probably finished with."
+ ],
+ [
+  "g12",
+  "That's the list. Its four numbers have all been read. Out it goes, and we're right. Nobody asks for it again."
+ ],
+ [
+  "g13",
+  "With two places, that takes one single bit for each hook. It says which side was used last. And who sets it? The comparator that said yes, at every hit."
+ ],
+ [
+  "g14",
+  "And now count. Thirty-one hits. Five misses. Only the five first meetings are left. Two thousand, one hundred and forty-four ticks."
+ ],
+ [
+  "g15",
+  "Could it be fewer than five? Not like this. Every group has to come once, before we can have it. Unless somebody went to get it before we asked. Keep that thought for film twenty-one."
+ ],
+ [
+  "g16",
+  "Not one byte more. We only stopped tying each row to one single place."
+ ],
+ [
+  "g17",
+  "So is that rule always right? Longest unused goes out? Watch it fail. Here are four places, and any group may take any of them. And here's a program that goes round and round through five groups. A, B, C, D, E."
+ ],
+ [
+  "g18",
+  "A, B, C and D come in. Now E. Who's been unused for longest? A. Out. And who's next in the circle? A."
+ ],
+ [
+  "g19",
+  "A comes back, and throws out B. And who's next? B. Every time, it throws out exactly the one that's coming."
+ ],
+ [
+  "g20",
+  "Ten times round, fifty visits, fifty misses. With one group less, everything fits, and it's four misses in all. One more, and you fall off a cliff."
+ ],
+ [
+  "g21",
+  "So it's a guess, and a good one, most of the time. What other rules there are, and how many places a hook should have, that's film twenty-one."
+ ],
+ [
+  "g22",
+  "There's another cure for our fight, though, and you've already seen it. Why did the program and the list meet at all? Give each of them its own cache."
+ ],
+ [
+  "g23",
+  "Think of our processor's drawing. There, memory stood in two places. Once at the front, where the instruction is read. And once further back, where the number is read. We said, it's one memory with two readers."
+ ],
+ [
+  "g24",
+  "And it still is. One memory, far away. But at those two places, real chips put two small caches. One for instructions, and one for numbers."
+ ],
+ [
+  "h01",
+  "So far we've read. But the last thing SUM does is to write. It puts twenty-five on shelf fifty-four. We'd wiped that shelf before we started, so there's a zero on it. Where does the twenty-five go?"
+ ],
+ [
+  "h02",
+  "Into the cache, of course. The group is here, it's a hit. The zero turns into twenty-five. And the real shelf, out there?"
+ ],
+ [
+  "h03",
+  "It still says zero. Now there are two answers for one address. That never happened while we only read."
+ ],
+ [
+  "h04",
+  "The straight way: write to both. Every time. Then they never differ. But then every store walks the whole road."
+ ],
+ [
+  "h05",
+  "Think of a loop that adds up a thousand numbers, and puts the total away after every one. The row is in the cache already. Say the trip may start at the same moment as the look. Even then, a thousand stores are a thousand trips. Four hundred thousand ticks."
+ ],
+ [
+  "h06",
+  "And nine hundred and ninety-nine of those trips carried a number that was out of date by the next one."
+ ],
+ [
+  "h07",
+  "So don't go. Write it here, and make a note. One more bit for each row: changed."
+ ],
+ [
+  "h08",
+  "And when does it get home? When the row has to leave. Then our small state machine looks at the bit. Zero? Then the shelf out there is still right, and we can throw our copy away. One? Then carry it home first."
+ ],
+ [
+  "h09",
+  "So the bit saves us work in both directions. No trip for a store. And no trip for a row that was only read. Without the bit, we'd have to carry every row home, to be safe."
+ ],
+ [
+  "h10",
+  "Now count again. A thousand stores into the row, four ticks each. Four thousand. And at the very end, one trip home, with the last total. Four hundred. Four thousand, four hundred ticks, in place of four hundred thousand."
+ ],
+ [
+  "h11",
+  "That last trip has to be on the bill. In SUM, we left it out. It ends by going round on the spot, nobody ever pushes that row out, and so the twenty-five hasn't gone home yet."
+ ],
+ [
+  "h12",
+  "The program is finished. The answer is right. And out there, on shelf fifty-four, is a zero."
+ ],
+ [
+  "h13",
+  "Does that matter? As long as only this processor asks, no. It always looks in the cache first. But who else reads memory? The devices. In film nineteen, we let the drive fetch its bytes by itself."
+ ],
+ [
+  "h14",
+  "So the program says: save shelf fifty-four. The drive goes to the shelf. And it takes the zero."
+ ],
+ [
+  "h15",
+  "And it goes wrong in the other direction, too. The drive brings something new, and puts it on a shelf. But we have an old copy of that shelf in here. So we go on reading the old one. A hit, every time. And wrong, every time. And it gets worse. Our copy is marked as changed. One day its row goes home, and wipes out what the drive has brought."
+ ],
+ [
+  "h16",
+  "Nothing is broken. Every part has done its job. It's only that the shelf was old. A copy, or an original, that has been overtaken like that, is called stale."
+ ],
+ [
+  "h17",
+  "Somebody has to take care of that. Before the drive reads, it has to be shown our changes. And when it writes, our old copy has to go. Film thirty-one builds both."
+ ],
+ [
+  "h18",
+  "And if there are several processors, each with copies of its own, it becomes the main question. That's films thirty-nine and forty."
+ ],
+ [
+  "i01",
+  "Now, how big should it be? Small, and it's quick, but it misses more often. Large, and it misses less, but every single hit gets slower."
+ ],
+ [
+  "i02",
+  "So which one? Well. If the trick worked once, use it twice. A small quick one here. Behind it, a larger one, a bit slower. And behind that, memory."
+ ],
+ [
+  "i03",
+  "These are called levels. Level one is the nearest. L one, L two. Some machines have an L three."
+ ],
+ [
+  "i04",
+  "Let's give it something to do. Remember the circle, five groups in four places, where every single visit missed. Put a second rack behind it, with room for sixteen. Say it takes twenty ticks more to ask that one."
+ ],
+ [
+  "i05",
+  "First time round, nobody has anything. Five trips, all the way. And on the way home, each group leaves a copy in both."
+ ],
+ [
+  "i06",
+  "Second time round. A. Not in the first one, it was just thrown out. But it's in the second. Twenty ticks, not four hundred. And so it goes, forty-five times."
+ ],
+ [
+  "i07",
+  "Add it up. Without the second rack, fifty visits cost twenty thousand two hundred ticks. With it, three thousand two hundred. And the first rack still missed fifty times out of fifty."
+ ],
+ [
+  "i08",
+  "How much does a miss really hurt, then, on an ordinary walk? Take one cache, and a long list. And for this sum, give the cache a longer row. Sixty-four bytes. That's sixteen of our numbers. So of sixteen visits, one is a miss and fifteen are hits."
+ ],
+ [
+  "i09",
+  "Everybody pays four ticks. And one of them pays four hundred more. Share that among the sixteen, and it's twenty-five each. Twenty-five and four. Twenty-nine ticks, on average."
+ ],
+ [
+  "i10",
+  "Fifteen out of sixteen are hits, and the average is still seven times as slow as a hit? Yes. One miss, that seldom comes, eats nearly everything."
+ ],
+ [
+  "i11",
+  "So that's what the second one is for. It didn't make misses in the first one any rarer. It makes them cheaper."
+ ],
+ [
+  "i12",
+  "Why not simply make the first one that big? Because the first one is asked every time, and all the hits would pay for it. The second is only asked now and then. It can take its time, and hold a lot."
+ ],
+ [
+  "i13",
+  "Now a real machine. The laptop we measured, an Apple M one, from twenty twenty."
+ ],
+ [
+  "i14",
+  "It has several processors on one chip. Each of those is called a core. And beside each fast core, there are two caches. A hundred and ninety-two thousand bytes for instructions. A hundred and twenty-eight thousand for numbers. Two of them, as in our drawing."
+ ],
+ [
+  "i15",
+  "Behind those, one of twelve million bytes, that the four fast cores share. Then the memory, with its eight billion."
+ ],
+ [
+  "i16",
+  "We asked for numbers scattered so wildly that no bet could help. And we timed each. If they all fit in the first cache, about one billionth of a second. In the second, about seven. Out in memory, a hundred and fifteen."
+ ],
+ [
+  "i17",
+  "So let's do our sixteen visits on that one. Fifteen at one billionth, and one that goes all the way. About eight billionths, on average. And if the second cache catches it? Less than one and a half."
+ ],
+ [
+  "j01",
+  "And now the two walks are ours. Memory isn't a square. It's one long row of shelves. So the lines of the table are laid end to end."
+ ],
+ [
+  "j02",
+  "To the right, the next number is four bytes on. Down, it's a whole line on. Thirty-two thousand bytes."
+ ],
+ [
+  "j03",
+  "Rows on this machine are a hundred and twenty-eight bytes. Thirty-two numbers. Walk along the line, and one trip brings thirty-two, and we use them all."
+ ],
+ [
+  "j04",
+  "Walk down, and every leap lands in a new row. Thirty-two come, and we use one. The other thirty-one are for the columns to the right. We'll need them soon."
+ ],
+ [
+  "j05",
+  "Will they still be there? For one column, we need one row out of each line. Eight thousand rows. In the table, that's a narrow strip, thirty-two numbers wide and as tall as the whole sheet."
+ ],
+ [
+  "j06",
+  "How much is that? Eight thousand times a hundred and twenty-eight. About a million bytes. The first cache holds a hundred and twenty-eight of memory's thousands. Those have a thousand and twenty-four each, so it's a hundred and thirty-one thousand bytes. So when we come back to the top, the first rows are long gone."
+ ],
+ [
+  "j07",
+  "Do we have to go all the way to memory, then? If every number took a hundred and fifteen billionths, one after another, this walk would last seven seconds. It lasted a fifth of one. The strip would fit easily into the second cache, with its twelve million. So let's try that explanation on a drawing of the machine."
+ ],
+ [
+  "j08",
+  "With the hooks we've given our drawing, every visit misses the first cache. And of thirty-two that go on, the second one catches thirty-one."
+ ],
+ [
+  "j09",
+  "But an answer from the second cache takes seven billionths. And the walk took only three for each number. How can that be? Several questions can be on their way at the same time. We'll come back to that, in the next two films."
+ ],
+ [
+  "j10",
+  "Now try a smaller table. A thousand by a thousand. The whole table is four million bytes, far too big for the first cache. But for one column, we only need a thousand cache rows. A hundred and twenty-eight thousand bytes. Just small enough."
+ ],
+ [
+  "j11",
+  "And both walks take practically the same time."
+ ],
+ [
+  "j12",
+  "So going down isn't slow. It's slow when the piece you keep coming back to is bigger than the rack beside you."
+ ],
+ [
+  "j13",
+  "Then store the table the other way, column after column? You can. And then down is the quick way, and along is the slow one. There's no good side to a table. There's only walking the way it was laid."
+ ],
+ [
+  "j14",
+  "Two more things are hidden in those eight times. The machine sees you walking straight on, and fetches ahead. That's film twenty-one. And every address gets translated on the way. That's film twenty-five."
+ ],
+ [
+  "k01",
+  "Now take the circuit away. What's left? Something is far away. Keep a small copy close. And bet that you'll want it again, or the thing beside it."
+ ],
+ [
+  "k02",
+  "It isn't only for processors. Your browser keeps the pictures of a page on your own drive, because the original is on a machine far away. That's called a cache, too. It's the same idea on another floor."
+ ],
+ [
+  "k03",
+  "Is that the one with the button, clear cache? Yes. That button throws away files on your drive. The racks beside the adder have no button. They fill and empty all by themselves."
+ ],
+ [
+  "k04",
+  "Wherever it turns up, it asks for the same three payments. It isn't there. Then you've waited to look, and you wait again. The miss."
+ ],
+ [
+  "k05",
+  "It's there, but it's old. The stale copy."
+ ],
+ [
+  "k06",
+  "And to make room, you threw something out, and it was the one you needed next."
+ ],
+ [
+  "k07",
+  "Don't mix it up with what else keeps numbers. A register has a name, and the program uses it. Memory is what an address means. Storage keeps, when the power is gone. A cache has no name at all. No instruction says, get it from there."
+ ],
+ [
+  "k08",
+  "So can a program find out that it's there? Ask for the same shelf twice. Seven. Seven. The answers never give it away. But hold a clock beside it. The first time, four hundred and four. The second time, four."
+ ],
+ [
+  "k09",
+  "Something in here remembers where you've been. And a clock can give it away. In film thirty-six, we'll see how much trouble that makes."
+ ],
+ [
+  "k10",
+  "With a list of a thousand numbers, SUM makes six thousand and six visits. Two hundred and fifty-four of them go the whole way. So that's who was cheating. A few bytes in the right place."
+ ],
+ [
+  "k11",
+  "One small cache. And at every turn, we picked something. How many places. How long a row. Who leaves. When to write."
+ ],
+ [
+  "k12",
+  "What are all the choices, and who decides?"
+ ]
+]
