@@ -1,930 +1,706 @@
 [
-[
-"ch_q",
-"Join a battery to a lamp with two copper wires, and the lamp glows. Something is happening inside this wire. What?"
-],
-[
-"ch_five",
-"People call it electricity. But that one word gets used for five different things, and most of the confusion starts there. So we'll take them one at a time, from the bottom."
-],
-[
-"ch_dive",
-"Go into the copper. Make it a million times bigger, and it isn't smooth any more. It's made of pieces, packed side by side."
-],
-[
-"ch_row",
-"In one millimetre, there's a row of about four million of them. If each one were a grain of sand, one millimetre wide, that row would be four kilometres long."
-],
-[
-"ch_atom",
-"Each piece is an atom. It's the smallest piece of copper that is still copper. And it has parts. A tiny centre, called the nucleus. And around it, electrons."
-],
-[
-"ch_marble",
-"How tiny is the centre? Make the nucleus a marble, one centimetre wide. Then the whole atom is about two hundred and seventy metres wide. That's two and a half football pitches, end to end."
-],
-[
-"ch_heavy",
-"And yet nearly all the weight is in the nucleus. It's built from protons and neutrons, and one single proton weighs as much as eighteen hundred electrons."
-],
-[
-"ch_cloud",
-"One warning about the drawing. We show electrons as dots on rings. A real electron is spread out, more like a cloud, and it has no path you could draw. The rings only tell you which ones stay close in, and which stay far out."
-],
-[
-"ch_hold",
-"But look, nothing is tied to anything here. So what keeps the electrons from just floating away? There has to be a pull."
-],
-[
-"ch_tape",
-"You can see that pull at home. Stick two strips of tape on a table, and rip them off. Hang them side by side, and they push each other away."
-],
-[
-"ch_tapeb",
-"Now stick one strip onto the back of another, and peel the two apart. This time, they pull together."
-],
-[
-"ch_kinds",
-"So there's a push, and there's a pull. Two kinds of something are enough to explain it. The same kind pushes apart. Different kinds pull together. In almost three hundred years, nobody has needed a third kind."
-],
-[
-"ch_names",
-"The two kinds got their names around seventeen fifty, from Benjamin Franklin. Plus, and minus. He could just as well have swapped them. But plus and minus are good names, because equal amounts cancel. Three plus and three minus act like nothing at all."
-],
-[
-"ch_charge",
-"This something is called charge. It's a property, like weight. We can't say what it's made of. We know it by what it does, it pushes and pulls on other charge. And why does an electron have it? Nobody knows. That's the bottom of our ladder."
-],
-[
-"ch_same",
-"Every electron has the same amount of minus. Every proton has exactly as much plus. And a neutron has none."
-],
-[
-"ch_versus",
-"So keep two words apart. An electron is a thing. Charge is something it has. A proton has charge too, and it isn't an electron."
-],
-[
-"ch_fall",
-"Then why doesn't the electron just drop into the nucleus? Because it behaves like a wave, and a wave that's squeezed small gets more and more restless. The pull draws it in, the restlessness drives it out, and where they balance, that's the size of the atom."
-],
-[
-"ch_nuc",
-"And don't the protons in there push each other apart? They do. But at that tiny distance, a second force is stronger, and it glues them together."
-],
-[
-"ch_dist",
-"The pull gets weaker with distance. Say this is the pull at one step. At two steps, it's a quarter. At three steps, it's a ninth."
-],
-[
-"ch_square",
-"Why a quarter, and not a half? Think of the pull spreading out evenly from the charge. At twice the distance, it has to cover twice the width, and twice the height. That's four times the area, so each part gets a quarter."
-],
-[
-"ch_neutral",
-"Then why don't we feel these pulls all day long? Because in most things, there's as much plus as minus. A copper atom has twenty-nine protons, and twenty-nine electrons. From outside, it all cancels. We call that neutral."
-],
-[
-"ch_coin",
-"And it's very hard to be anything else. Take two small copper coins, one metre apart. From each one, remove one electron in every million. Now they push each other with the weight of sixteen thousand tonnes. That's more than the Eiffel Tower."
-],
-[
-"ch_rule",
-"So wherever charge gets out of balance, something pulls hard to put it back. Remember that one. It explains nearly everything that follows."
-],
-[
-"ch_shell",
-"Back to copper, and its twenty-nine electrons. Two are closest in. Then eight. Then eighteen. And then one, alone, on the outside. Why those numbers? That comes from quantum physics, and we'll leave it there."
-],
-[
-"ch_weak",
-"That last one is held only weakly. It's far out. And the twenty-eight electrons inside push it away, so they hide most of the pull of the nucleus."
-],
-[
-"ch_near",
-"Still, one atom on its own would keep it. But in a piece of copper, the next atom is right there, and it pulls just as hard. And so does the next. So whose electron is it? Nobody's. It can wander through the whole piece."
-],
-[
-"ch_sea",
-"Every atom gives one away like that. The other twenty-eight stay at home. So this is what a metal is. Atoms, fixed in place, each one short of an electron, and so each one plus. And between them, a crowd of loose electrons."
-],
-[
-"ch_billion",
-"How big is the crowd? First, a billion. Count one number every second, without sleeping, and a billion takes you almost thirty-two years."
-],
-[
-"ch_crowd",
-"One cubic millimetre of copper has eighty-five billion billion loose electrons. Not eighty-five billion. Eighty-five billion, a billion times over."
-],
-[
-"ch_cond",
-"That's why copper is a conductor. A conductor is a material with charge inside that's free to move. And here's the cause. The outer electron is held weakly, and the atoms stand so close that it belongs to no single one."
-],
-[
-"ch_notfull",
-"But a conductor isn't filled up with extra electricity. This piece of wire is lying on a table, and it's neutral. For every loose minus, there's a fixed plus. The plus can't move, and the loose minus can. That's the only difference."
-],
-[
-"ch_nomake",
-"And it doesn't push anything by itself, either. It only lets charge move. Something else has to do the pushing."
-],
-[
-"ch_glass",
-"Now glass. It's full of electrons too. But here, the outer ones hold the atoms together. Each pair is shared between two neighbours, or kept close to one. None is left over."
-],
-[
-"ch_energy",
-"How hard is it to set one free? For that, we need energy. Energy is the price of moving something against a force. Lift an apple by one metre, and you've paid about one joule. Pull an electron away from an atom, and you pay too, just far, far less."
-],
-[
-"ch_steps",
-"And here's the cause underneath. Inside a solid, an electron can't have just any energy. Only certain steps are allowed, and each step has room for only so many electrons."
-],
-[
-"ch_ramp",
-"In copper, the steps lie so close together that they're almost a ramp, and the crowd fills it only partway. Moving faster takes energy, so an electron needs a free step above it. And right above the top electrons, there's free room. The tiniest push can get them moving."
-],
-[
-"ch_gap",
-"In glass, every step is full, up to an edge. Then comes a wide gap, with no steps at all. A battery's gentle push can't lift an electron over that. So nothing moves."
-],
-[
-"ch_insul",
-"A material like this is an insulator. Its electrons are all there, but almost none of them is free to travel. Plastic is one. So is dry air, and rubber."
-],
-[
-"ch_scale",
-"But these aren't two boxes. It's a long scale. Let's mark how strongly each material holds a current back, and make every mark ten times the one before."
-],
-[
-"ch_marks",
-"Silver is the best metal there is. Copper is only six percent behind. Then, a long way up, silicon. And glass, more than ten million billion times copper."
-],
-[
-"ch_silver",
-"Why does silver win? It actually has fewer loose electrons. But each one gets further before something knocks it off its way. We still use copper, because silver costs far more."
-],
-[
-"ch_runout",
-"Here's a doubt. If the electrons are loose, why don't they run out of the end of a cut wire? Because they're loose inside the metal, not free of it. When one steps out, it leaves a plus behind. And that plus pulls it straight back."
-],
-[
-"ch_race",
-"So the wire is full of loose electrons, and they never rest. They race about at more than a thousand kilometres a second. But they race in every direction at once, so the crowd as a whole goes nowhere."
-],
-[
-"ch_slide",
-"Now give them all a small push, the same way. They still race about. But now the whole crowd also slides along, a little. That slide is what we want."
-],
-[
-"ch_current",
-"It's called a current. A current is how much charge goes past one spot, each second. Counting single electrons is hopeless, so we count in bags. One bag is called a coulomb, and holds about six billion billion electrons. One bag every second, is one amp."
-],
-[
-"ch_lampamp",
-"Our little lamp needs point three amps. So about a third of a bag goes past, every second."
-],
-[
-"ch_slow",
-"How fast do they slide? Take a copper wire, one square millimetre thick, with one whole amp in it. In one second, the crowd moves less than a tenth of a millimetre. In a whole hour, about the length of your foot."
-],
-[
-"ch_instant",
-"But a lamp lights up at once, even ten metres away. How can that be? Because the wire was never empty. It's full, from end to end. Push the ones here, they push the next ones, and the push runs down the wire at more than half the speed of light."
-],
-[
-"ch_speeds",
-"So there are two speeds. The push reaches the lamp in less than a tenth of a millionth of a second. An electron, starting out beside it, would need more than a day."
-],
-[
-"ch_havemove",
-"And two more words to keep apart. Charge is how much there is. Current is how much goes past. A wire on a table has a huge amount of loose charge, and no current."
-],
-[
-"ch_who",
-"But who gives the push? A crowd left alone goes nowhere. So let's make a push."
-],
-[
-"ch_drag",
-"Here are two pieces of metal, both neutral. Take electrons out of this one, and carry them over to that one. Every step costs energy, because the plus behind pulls them back, and the crowd ahead pushes them away."
-],
-[
-"ch_stored",
-"Now this side has too many, and that side has too few. And the energy we paid isn't lost. Give them a way home, and they give it back."
-],
-[
-"ch_volt",
-"So here's the question that matters. How much energy does each bag of charge give up, on its way from here to there? That is the voltage. One joule for each coulomb, is one volt."
-],
-[
-"ch_divide",
-"Say two coulombs go across, and together they give up three joules. Three, shared by two. One and a half joules each. So one and a half volts."
-],
-[
-"ch_between",
-"Notice the words, from here to there. A voltage always sits between two points. Asking for the voltage of one point is like asking for the distance of one town. The distance to where?"
-],
-[
-"ch_height",
-"Height makes a useful picture. A ball on a shelf gives up energy when it falls. Two balls give up twice as much, but the shelf is no higher. The shelf is like the voltage. The balls are like the charge."
-],
-[
-"ch_fails",
-"Just don't trust that picture too far. A wire that climbs to the ceiling doesn't gain any voltage. And balls only ever fall down. But plus and minus are pushed in opposite directions, by the same voltage."
-],
-[
-"ch_drawer",
-"And voltage isn't current. A battery lying in a drawer has one and a half volts between its ends. And nothing flows. The push is there. The way round is missing."
-],
-[
-"ch_batt",
-"So here's the thing that keeps the voltage up. First, the whole battery, from outside. A metal can. A bump on one end, marked plus. A flat plate on the other end, marked minus. These two ends are the terminals, bare metal, where a wire can be fastened."
-],
-[
-"ch_open",
-"Now cut it open. In the middle, zinc powder, joined to the minus end. Around it, a black powder, called manganese dioxide, joined to the plus end. And between them, a thin wet layer. Charged atoms can creep through it. Loose electrons can't."
-],
-[
-"ch_chem",
-"Zinc atoms hold their outer two electrons weakly. The black powder pulls on electrons strongly. So a zinc atom goes off into the wet layer, and leaves its two electrons behind. The minus end fills up with them."
-],
-[
-"ch_stops",
-"Does it go on for ever? No. The crowd at the minus end grows, and pushes back. When it pushes back as hard as the chemistry pushes, everything stops. For these two chemicals, that's at about one and a half volts."
-],
-[
-"ch_pump",
-"So a battery is not a box full of electrons. It's a pump. For each electron that leaves the minus end, one comes back in at the plus end. The chemistry gives it energy, and sends it round again."
-],
-[
-"ch_flat",
-"Then why does a battery go flat? It hasn't run out of electrons. It has as many as on the first day. But every two electrons it pumps cost one zinc atom. When the chemicals are used up, the pump stops."
-],
-[
-"ch_seta",
-"Now we can build the whole thing, and join every part. The battery. Minus end here, plus end there."
-],
-[
-"ch_setb",
-"The lamp. Inside the glass is one very thin wire, the filament. Each end of it goes to a metal contact, on the outside."
-],
-[
-"ch_setc",
-"Now a copper wire, from the minus end, to this contact. At both ends, bare metal is pressed on bare metal. In between, there's plastic around it, so nothing can leak out."
-],
-[
-"ch_onew",
-"One wire is on. Does the lamp light? No. A few electrons crowd in, and the crowd pushes back. In a blink, it's over."
-],
-[
-"ch_setd",
-"So here's the second wire, from the other contact, to the plus end."
-],
-[
-"ch_go",
-"And now it runs. Everywhere in the loop, at almost the same moment."
-],
-[
-"ch_round",
-"Now follow it round. Minus end, wire, filament, wire, plus end, and through the battery, back to where we started. A closed loop."
-],
-[
-"ch_used",
-"Does the lamp use up electrons? Count them. Three go in, and three come out. If fewer came out, the rest would pile up inside, and a pile pushes back. So the current is the same, all the way round."
-],
-[
-"ch_gives",
-"What the lamp takes is energy. Each coulomb gives up one and a half joules on the way round, and the battery pays it back in."
-],
-[
-"ch_whyhot",
-"But the same current runs through the copper, and through the filament. So why does only the filament glow?"
-],
-[
-"ch_bump",
-"Look inside. The push speeds an electron up. Then an atom that happens to be shaking, or a flaw in the pattern, throws it off course. The speed it had gained goes into the atom, and the atom shakes harder. Shaking atoms, that's all that hot means."
-],
-[
-"ch_wave",
-"It isn't that the atoms simply stand in the way. An electron is also a wave, and it can slip through a perfect, still pattern. In copper, it gets past about a hundred and fifty atoms before one throws it off."
-],
-[
-"ch_resist",
-"This holding back is called resistance. It says how many volts you need, to drive one amp through. More things to bump into, more resistance."
-],
-[
-"ch_shape",
-"So make a wire twice as long, and it has twice the resistance. Put two such wires side by side, and there are two ways through. Half the resistance. The filament is thinner than a hair, so it has about a thousandth of the room that our copper wire has."
-],
-[
-"ch_glow",
-"So that's where the electrons give up nearly all their energy. The filament gets hotter than two thousand degrees, and anything that hot gives off light."
-],
-[
-"ch_meas",
-"How much does a wire hold back? Let's measure it. Take a piece of wire that we keep cool. Join it to one battery, and put a meter in the loop, to count the amps. One and a half volts. Point three amps."
-],
-[
-"ch_measb",
-"Now two batteries, end to end. Each one adds its own push. Three volts. Point six amps. And three of them. Four and a half volts. Point nine amps."
-],
-[
-"ch_plot",
-"Let's draw it. The volts go along the bottom, and the amps go up the side. One battery. Two. Three. And with no battery, nothing. They all lie on one straight line."
-],
-[
-"ch_ratio",
-"So divide the volts by the amps. One and a half, by point three. That's five. Three, by point six. Five again. Four and a half, by point nine. Five. The wire has a number of its own."
-],
-[
-"ch_ohm",
-"That number is its resistance. Five volts for every amp. We say, five ohms. Volts divided by amps gives ohms. Or turn it round. Volts are amps times ohms. V equals I times R."
-],
-[
-"ch_letter",
-"Why I, for current? Because Ampère, who studied it, called it intensity."
-],
-[
-"ch_breaks",
-"It's called Ohm's law, but not everything obeys it. A lamp doesn't. When its filament heats up, the atoms shake more, so they throw off more electrons, and the resistance climbs. Double the volts, and you get less than double the amps. The line bends over."
-],
-[
-"ch_share",
-"Now we can answer the question about the glow. In the lamp, about five ohms. In two metres of copper wire, about one thirtieth of an ohm. The same current goes through both. So more than ninety-nine percent of the energy is given up in the lamp."
-],
-[
-"ch_power",
-"Last word. How bright is the lamp? That depends on how much energy it gets every second. And that's power. One joule each second, is one watt."
-],
-[
-"ch_pvi",
-"We have all the pieces. Volts are joules for each coulomb. Amps are coulombs for each second. Multiply them, the coulombs cancel, and joules for each second are left. One point five, times point three. Point four five watts."
-],
-[
-"ch_table",
-"So now, all five words, on one lamp, for ten seconds. Charge, three coulombs went past. Current, point three of them each second. Voltage, one and a half joules for each one. Energy, four and a half joules in all. And power, point four five joules, every second. Five words, five different questions."
-],
-[
-"ch_dir",
-"Now a trap. The electrons leave the minus end, and go round to the plus end. But in every circuit drawing, the arrow for the current points the other way. From plus, to minus."
-],
-[
-"ch_dirwhy",
-"That's because of Franklin's choice. People agreed that current means plus charge, moving. The electron was found about a hundred and fifty years later, and it turned out to be minus."
-],
-[
-"ch_either",
-"Does it matter? Move one minus to the left, and this side is left with one plus more. Move one plus to the right, and you get the same. So the arrow stayed. The electrons just run against it."
-],
-[
-"ch_ground",
-"One more thing. A voltage needs two points, and naming both gets tiring. So we choose one point in the circuit, and measure all the others from there. That point is called ground, and we say it's at zero volts. The name comes from machines whose metal case is joined to the earth by a wire."
-],
-[
-"ch_choose",
-"Take two batteries, and call this end zero. Then the middle is at one and a half, and the other end is at three. Now call the middle zero instead. One end is plus one and a half, the other is minus one and a half. And the lamp? It didn't notice. We only moved the labels."
-],
-[
-"ch_zero",
-"So zero volts doesn't mean no electricity. This wire is at zero volts, and it's as full of electrons as the other one. And it carries exactly the same current."
-],
-[
-"ch_bird",
-"That's why a bird can sit on a power line. The wire may be a hundred thousand volts away from the ground. But the bird doesn't touch the ground. It touches the wire twice, a few centimetres apart. Between its feet is only a short bit of thick metal, with hardly any resistance, so there's only about a thousandth of a volt."
-],
-[
-"ch_birdb",
-"So almost nothing flows through it. But the steel tower is joined to the ground. If the bird touched the wire and the tower at once, it would have the whole voltage across it. And that would kill it."
-],
-[
-"ch_high",
-"Now you can read a wire in a computer. There's a supply, say one volt, and there's ground, at zero. Join a wire to the supply, and we call it high. Join it to ground, and we call it low."
-],
-[
-"ch_low",
-"Low isn't empty, and it isn't off. It's a wire that is held at zero. And a wire joined to neither one? That's not low. It's just left hanging. Two levels, high and low. That's enough to say yes, and no."
-],
-[
-"ch_end",
-"Now look back at our lamp. It's been on this whole time, and it'll stay on until the battery is flat. The loop is closed, and nothing here can say stop. So how do we stop it, and start it again, on command?"
-],
-[
-"off",
-"Now turn it off. The battery can't help. It never stops pushing. So cut the loop."
-],
-[
-"air",
-"One small gap, and the lamp is dark. But it's only a bit of air. Why can't they cross?"
-],
-[
-"step",
-"Air is an insulator, so it has no loose electrons to send. And one that steps out of the copper leaves a plus behind, which pulls it straight back."
-],
-[
-"work",
-"To beat that pull, an electron needs the energy that about four and a half volts would give it. The warmth of the room gives it about one fortieth of a volt. So in a cold wire, almost none get away."
-],
-[
-"nvolt",
-"Then why doesn't a nine volt battery do it? Because those nine volts are spread over the whole gap. The metal pulls back in the first few atoms' width. And over that tiny step, the battery gives almost nothing."
-],
-[
-"both",
-"So on this side, they pile up. On that side, the first ones leave, and nobody comes to take their place. In a blink, the drift stops all the way round, on both sides of the gap."
-],
-[
-"spark",
-"Can a push ever be strong enough? Yes. It takes about three thousand volts, for every millimetre of air."
-],
-[
-"aval",
-"There are always a few loose electrons in air. Now one of them is pulled so hard, that it knocks an electron out of the next molecule. Two become four. Four become eight. For a moment, the air conducts. That's a spark. Lightning is a very big one."
-],
-[
-"def",
-"So here is a switch. One wire, with one gap in it. And one piece of metal that fits the gap. Drop the piece in, and the switch is closed. Lift it out, and the switch is open. That's all a switch is."
-],
-[
-"def2",
-"Closed, it's metal all the way, so charge can move. Open, there's an insulator in the way, so it can't. The box on your wall has exactly this inside it."
-],
-[
-"small",
-"And notice who does the work. Moving the piece takes one small push. The battery does all the rest."
-],
-[
-"diode",
-"There's another part that can stop a current. A rectifier, or diode. It's easy to mix up with a switch. So run them side by side. Each one has its own battery, and its own lamp."
-],
-[
-"dfwd",
-"Send the current this way. The diode lets it through. So does the closed switch. Both lamps are on."
-],
-[
-"drev",
-"Now turn both batteries round. The diode is a one-way door, so its lamp goes dark. The switch doesn't care. Closed, it's just a piece of copper, and copper carries both ways."
-],
-[
-"dord",
-"Now lift the piece. The switch turns its lamp off, whenever you say so. You can't tell the diode anything. It only looks at the direction. What's inside it comes in the next film."
-],
-[
-"qs",
-"There are twenty-eight billion switches in one laptop chip. Not wires. Switches."
-],
-[
-"bil",
-"Count them, one every second, day and night, and you'd need nearly nine hundred years."
-],
-[
-"qq",
-"But there are no lights to turn on in there. So what does a computer want with a switch?"
-],
-[
-"school",
-"Try a sum from school. Twenty-three, plus thirty-five."
-],
-[
-"sone",
-"Three and five make eight. Two and three make five. Fifty-eight."
-],
-[
-"stwo",
-"Now change one digit. Twenty-seven, plus thirty-five. Seven and five make twelve. Write two, carry one. And now, two and three make six."
-],
-[
-"samed",
-"The same two. The same three. A different answer. Because one message came from the column next door. Did you carry, yes or no?"
-],
-[
-"msg",
-"A yes or a no fits on one wire. High for yes. Low for no."
-],
-[
-"lvl",
-"High means joined to plus, so one volt above ground. Low means joined to ground, so there's nothing between them. And with a lamp in between, the electrons run from ground, towards the high wire."
-],
-[
-"job",
-"And when it arrives, this column has to do one thing, or the other. Light the five, or light the six."
-],
-[
-"col",
-"So give each answer its own lamp. Here's the five, and here's the six. Each one has a wire back to ground."
-],
-[
-"try",
-"Can a plain wire do that? Let's try. Join the message straight to the six."
-],
-[
-"yes",
-"High. There's one volt across the lamp, and the loop is complete. The six lights up. Good."
-],
-[
-"no",
-"Low. Now both ends of the lamp are at ground, so nothing pushes. The six goes dark. Good again. But now the five should light, and nothing is pushing it."
-],
-[
-"only",
-"A wire only passes on the push it gets. It can't turn a low into a light. And it can't stop anything else."
-],
-[
-"swsix",
-"So use a switch. Give the six its own loop. From ground, through the lamp, along this wire, and into plus. In the wire, one gap, and the piece that fits it. A spring holds the piece up, so the switch rests open."
-],
-[
-"hand",
-"Who moves the piece? So far, nothing on a wire can. So for now, a hand does. It watches the message. High. It presses the piece in, and the six lights. Low. It lets go, and the spring lifts the piece out."
-],
-[
-"swfive",
-"The five needs the opposite. It has to be lit while the message is low. So give it its own loop as well. The same gap, and the same piece. Only the spring has changed. This one pushes down, so the piece rests in the wire. This switch rests closed."
-],
-[
-"lift",
-"Now the message has to lift it. High. The piece comes out, and the five goes dark. Low. The spring puts it back, and the five is lit again."
-],
-[
-"nc",
-"A switch that rests closed, and opens on the order. It's called normally closed. The first kind is normally open. Same gap, same piece. The order does the opposite thing. Remember it as the backwards switch. We'll need it again and again."
-],
-[
-"runlow",
-"Now both together, with one message. Low. The six rests open. The five rests closed. So the five is lit."
-],
-[
-"runhigh",
-"High. The six closes. The five opens. Now the six is lit."
-],
-[
-"runback",
-"Low again. Everything goes back."
-],
-[
-"two",
-"Each lamp has its own loop, and both are pushed by the battery. The message only moves the pieces."
-],
-[
-"chooses",
-"And look at what the switches did. They didn't add anything. Both answers were there already. They chose which one to show."
-],
-[
-"point",
-"And that's what a computer wants with a switch. With one, a wire can change what another wire does. One result can choose what happens next."
-],
-[
-"press",
-"But a hand was doing the work. You watch the wire, and when it goes high, you press."
-],
-[
-"fives",
-"It works. But say you manage five presses a second."
-],
-[
-"years",
-"In that one second, a laptop chip takes about four billion steps. To press once for each of them, you'd need twenty-five years."
-],
-[
-"nano",
-"One of those steps takes a quarter of a nanosecond. A nanosecond is one second, cut into a billion parts. In that time, even light gets only about thirty centimetres."
-],
-[
-"inout",
-"And even a perfect finger has a worse problem. Look at what goes in, and what comes out."
-],
-[
-"broken",
-"A press goes in. A wire comes out, high or low. But the next switch is waiting for a press. So the chain ends after one link."
-],
-[
-"chain",
-"Now let a wire work the switch. A wire goes in, and a wire comes out. So this one can work the next. And that one, the next."
-],
-[
-"rowof",
-"Nobody stands in between. Change the first wire, and the change runs down the whole row by itself."
-],
-[
-"why",
-"But some of those switches only pass the message on. They don't choose anything. So why not take them out, and use one long wire?"
-],
-[
-"fade",
-"Because messages fade. Copper is a good conductor, but not a perfect one. As the electrons drift, they keep bumping into the atoms, and each bump turns a little energy into heat. That's resistance."
-],
-[
-"drop",
-"So every metre of wire uses up some of the push. Measure from the wire to ground, here, and here, and here. The voltage gets lower and lower."
-],
-[
-"leak",
-"That only happens while a current flows. But on a long telegraph line, one always does. A little leaks through every pole, between the wire and the ground. And the far end needs some, to work its machine."
-],
-[
-"chipw",
-"Inside a chip, there's another trouble. A wire has to fill with charge, before its voltage can rise. And all that charge has to squeeze in through the thin wire itself."
-],
-[
-"chipl",
-"Make the wire twice as long. Twice as much charge has to come in, through twice the resistance. So it takes four times as long. Now cut it in half, with a switch in between. Each half takes a quarter. Together, half the time."
-],
-[
-"axes",
-"Let's draw the fading. Along here, the steps down the wire. Up here, the voltage that's left, measured to ground."
-],
-[
-"nine",
-"Say each step keeps nine tenths. One volt goes in. Then point nine. Then point eight one. Then point seven three."
-],
-[
-"half",
-"After seven steps, it's under half a volt. Is that high, or low? There's no telling."
-],
-[
-"big",
-"Then why not push harder at the start? For seventy steps, you'd need about sixteen hundred volts at this end, to get one volt out at that end."
-],
-[
-"fill",
-"And what would that cost? To raise the voltage of a wire, the battery has to push charge onto it. Twice the voltage takes twice the charge."
-],
-[
-"sq",
-"And each bit of that charge costs twice the energy, because that's what twice the voltage means. Twice as much, at twice the price. Four times the energy."
-],
-[
-"sqq",
-"For three times the voltage, three times three. Nine. So the energy grows with the voltage, times itself. The square."
-],
-[
-"cost",
-"And sixteen hundred times the voltage? More than two and a half million times the energy. For one message."
-],
-[
-"fresh",
-"So try a switch after every step. This one closes for anything above half a volt. Point nine arrives. It closes. And behind it is a new supply, at one full volt."
-],
-[
-"again",
-"So one volt goes out. Point nine arrives at the next. One volt goes out. After seven steps, or seven million, it's still one volt."
-],
-[
-"noise",
-"It cleans up the wobbles too. Point eight comes in, or one point one. The switch just closes, and out goes one volt. Only a wobble of about half a volt could fool it."
-],
-[
-"floating",
-"And a low? Then the switch stays open, and the next wire is joined to nothing. Not to plus, and not to ground. So its voltage could be anything. It needs a second switch, one that joins it to ground. A backwards one. That comes in a later film."
-],
-[
-"free",
-"Isn't that something for nothing? No. The old push doesn't grow. It ends here. The new one comes from the battery, and the battery pays."
-],
-[
-"need",
-"So we need a switch that a wire can work. But a wire just lies there. How can it move anything?"
-],
-[
-"oer",
-"In eighteen twenty, Hans Christian Oersted had a compass lying near a wire. A compass needle is a small magnet, free to turn. He switched on the current, and the needle turned."
-],
-[
-"mag",
-"So a wire with a current in it acts like a magnet. A weak one."
-],
-[
-"deep",
-"Why does it? Moving charges pull and push each other in a way that still ones don't. The next level down is Einstein's relativity. We'll stop here, and use it."
-],
-[
-"coil",
-"One wire is weak. So wrap it round and round. In the middle, every turn pushes the same way, and it all adds up."
-],
-[
-"varn",
-"The wire wears a thin coat of varnish, which is an insulator. Without it, the current would jump straight from turn to turn, and never go round."
-],
-[
-"iron",
-"Then slide in a bar of iron. Iron is full of tiny regions, and each one is a magnet already. But they point every way at once, so they cancel out."
-],
-[
-"dom",
-"Such a region is called a domain. Inside one, the atoms are all tiny magnets, because of the electrons in them, and they all point the same way. Why iron atoms line each other up is quantum mechanics again. We'll use it, and go on."
-],
-[
-"line",
-"Switch on, and the coil turns them all the same way. Now the iron is a magnet too, and far stronger than the coil alone."
-],
-[
-"emag",
-"A coil, round a piece of iron. That's an electromagnet. It's a magnet with an off button."
-],
-[
-"rwhole",
-"Now use it to move our piece. Here's the whole machine, standing still. Take it one part at a time."
-],
-[
-"rcoil",
-"Here's the electromagnet. Its two ends go to a battery of its own, and in that loop is a small button. This is where the message comes in."
-],
-[
-"rarm",
-"Above it, an arm made of iron, so a magnet can pull it. It turns on this hinge. And a spring holds it up."
-],
-[
-"rgap",
-"Here's the other loop. Its own battery, its own lamp, and a gap. And this is the piece that fits the gap. It hangs from the arm, on a rod that doesn't conduct."
-],
-[
-"run",
-"Now press the button. Current in the coil. The iron pulls. The arm comes down, and the piece drops into the gap. The lamp is on."
-],
-[
-"let",
-"Current off. Soft iron loses its magnetism almost at once, and the spring lifts the arm again."
-],
-[
-"sep",
-"Look at the two loops. They never touch. Only the magnet reaches across. A weak current on this side can open and close a strong one on that side."
-],
-[
-"relay",
-"It's called a relay. That's an old word for fresh horses, waiting along the road to take over from tired ones."
-],
-[
-"tele",
-"And that was its job. On long telegraph lines, messages faded. So a relay sent them on, with a fresh push from its own battery."
-],
-[
-"seesaw",
-"Can it do the backwards switch too? Yes. Let the arm reach out past its hinge, like a seesaw. When this end goes down, that end goes up. So hang a second piece there, one that rests in its gap."
-],
-[
-"seerun",
-"Now send the carry. Low. The five is lit. High. This side drops in, and that side lifts out. The six is lit. It's our two switches again, and the hand is gone."
-],
-[
-"zuse",
-"And since a relay can work another relay, you can build a computer out of them. In nineteen forty-one, in Berlin, Konrad Zuse did. It had two thousand relays or more, and took roughly five steps a second."
-],
-[
-"slowarm",
-"Why only five? The arm is a lump of iron. It has to be pulled into motion, and stopped, and pulled back. When it lands, it even bounces."
-],
-[
-"ms",
-"And one step takes several flips, one after another. Even a quick little relay, made today, needs about two thousandths of a second. In that time, our laptop chip takes eight million steps."
-],
-[
-"wear",
-"And it wears out. The contacts hit each other, and small sparks eat the metal. Say it's good for ten million flips. At a billion flips a second, that's one hundredth of a second."
-],
-[
-"moth",
-"Things get into the gap, too. In nineteen forty-seven, a relay computer at Harvard went wrong. In one of the relays, they found a moth. They taped it into the logbook."
-],
-[
-"cube",
-"And they're big. Shrink each relay to a cube, one centimetre wide. Twenty-eight billion of them make a block as tall as a ten-storey building, and just as wide, and just as deep."
-],
-[
-"root",
-"Slow, and worn, and jammed, all for one reason. To close the gap, we move a piece of metal."
-],
-[
-"light",
-"So don't. Leave the gap open. An electron is almost two thousand times lighter than the lightest atom. Send the electrons across, on their own."
-],
-[
-"but",
-"But we said they can't leave the metal. In a cold wire, they can't."
-],
-[
-"hot",
-"So heat it, until it glows. Hot means that atoms and electrons are moving faster. Now some of the electrons have enough energy to beat the pull, and break away."
-],
-[
-"vac",
-"But in air, they wouldn't get far. An electron hits a molecule before it has gone a thousandth of a millimetre. So put everything in a glass bulb, and pump the air out. Empty space, a vacuum. Now nothing is in the way, and the hot metal can't burn."
-],
-[
-"tset",
-"Here's the whole device, standing still. Again, one part at a time."
-],
-[
-"theat",
-"This thin wire is the heater. It has a battery of its own, and it glows, just like the lamp."
-],
-[
-"tcath",
-"Round the heater sits a metal sleeve. It gets hot too, and electrons break out of it. It's called the cathode."
-],
-[
-"tplate",
-"Across the empty space, a sheet of cold metal. That's the plate."
-],
-[
-"tsup",
-"Now the second battery. Its minus goes to the cathode, so there are always new electrons to send. Its plus goes through the lamp, to the plate. So the plate attracts them."
-],
-[
-"fly",
-"Follow it round. Minus, cathode, across nothing at all, plate, lamp, and plus. It's a current through empty space. But it isn't a switch yet. We can't stop it."
-],
-[
-"grid",
-"So put a wire mesh in between, close to the cathode. That's called the grid. The electrons fly through its holes."
-],
-[
-"gsup",
-"The grid needs a supply too, so here's a third battery. Its plus is joined to the cathode. So its minus has even more electrons crowded on it than the cathode does."
-],
-[
-"neg",
-"Join the grid to the cathode, and the electrons fly through. Now join it to that minus instead. Extra electrons crowd onto the mesh. Electrons push electrons away. So the ones behind it are held back, and the current stops."
-],
-[
-"nearg",
-"But the plate is still pulling. How does a thin mesh win? It's closer. It sits right beside the place where they start."
-],
-[
-"take",
-"And because it pushes them away, almost none of them land on it. So the wire that works the grid loses hardly anything."
-],
-[
-"tube",
-"This is a vacuum tube. A gap that a wire can open and close, and nothing in it moves but electrons. The piece of metal is gone. Lee de Forest added the grid around nineteen oh six. He wanted it for radio."
-],
-[
-"eniac",
-"About forty years later, it was a computer. ENIAC. About eighteen thousand tubes, and five thousand additions a second. Harvard's first big machine, with moving parts, managed three."
-],
-[
-"heat",
-"But every tube has a heater. And it has to glow all the time, even while the tube does nothing."
-],
-[
-"kw",
-"A kilowatt is a thousand watts. So it's a thousand joules, every single second. That's like lifting a thousand apples by one metre, once a second."
-],
-[
-"kettle",
-"Together, ENIAC took a hundred and fifty kilowatts. That's seventy-five kettles, boiling day and night."
-],
-[
-"burn",
-"And heating and cooling wears a tube out. Even when the engineers had learned to look after them, one failed about every two days."
-],
-[
-"good",
-"Bad tubes? Do the sum. Eighteen thousand of them, and one lost every two days. That's almost a hundred years for each tube. The tubes were good. There were just so many."
-],
-[
-"now",
-"Now build our laptop chip out of them. Nine tubes would fail every second. And it would need more than two hundred large power stations."
-],
-[
-"list",
-"So let's write down what we want. A wire must work it, and lose almost nothing. And it must send out a full, fresh push."
-],
-[
-"listb",
-"Nothing heavy may move. Nothing may need to glow. And it must be tiny, and cheap enough to make by the billion."
-],
-[
-"solid",
-"No moving arm. No heater. No empty space. So what's left? A solid lump, that just sits there."
-],
-[
-"lil",
-"That idea is older than ENIAC. In the nineteen twenties, Julius Lilienfeld applied for a patent on it. A metal plate, held close to a thin solid, would control the current inside, without touching it. As far as we know, he never got one to work."
-],
-[
-"shock",
-"In nineteen forty-five, William Shockley tried something similar at Bell Labs. It failed. John Bardeen worked out a reason. At the very surface, a silicon atom has no neighbour on one side, and electrons get stuck there. They blocked the push from getting in."
-],
-[
-"gold",
-"Chasing that problem, Bardeen and Walter Brattain found another way. In December nineteen forty-seven, they pressed two gold contacts onto a lump of germanium, which is a close cousin of silicon. One could control the current through the other. It was named the transistor."
-],
-[
-"mos",
-"But the plate wasn't finished. At the same lab, Mohamed Atalla found that a thin layer of glass, grown on silicon, ties up most of those places where electrons got stuck. And around nineteen fifty-nine, he and Dawon Kahng made the plate work."
-],
-[
-"shrug",
-"Bell Labs didn't want it. It was slow, and the telephones didn't need it. But it was easy to make, and you could put many on one piece."
-],
-[
-"count",
-"By twenty eighteen, the world had made about thirteen sextillion transistors. That's thirteen, with twenty-one zeros behind it, and nearly all of them were this kind. More than a trillion, for every person alive."
-],
-[
-"lump",
-"So here it is. A piece of silicon, a thin layer of glass, and a plate on top. No arm. No glow. Nothing you could see move."
-],
-[
-"how",
-"But think about what we're asking. Copper always lets electrons through. Glass never does. This one piece has to do both, and change over when a wire tells it to. How can it?"
-]
+ [
+  "a01",
+  "A battery, two wires, and a lamp. It glows."
+ ],
+ [
+  "a02",
+  "Take one wire off, and it's dark. Put it back, and it glows again."
+ ],
+ [
+  "a03",
+  "A computer is made of nothing but this. Something lets a current through, or stops it. But in a computer, there's no hand to lift the wire. Another wire gives the order."
+ ],
+ [
+  "a04",
+  "How can one wire tell another wire what to do? For that, we have to know what flows in here, what pushes it, and what can stop it. So go inside."
+ ],
+ [
+  "b01",
+  "Make the copper a million times bigger, and it isn't smooth any more. It's made of pieces, packed side by side. In one millimetre, there's a row of about four million of them."
+ ],
+ [
+  "b02",
+  "Each piece is an atom. It has a tiny centre, called the nucleus. And around it, electrons."
+ ],
+ [
+  "b03",
+  "How tiny is that centre? Make the nucleus a marble, one centimetre wide. Then the whole atom is about two hundred and seventy metres wide."
+ ],
+ [
+  "b04",
+  "And yet nearly all the weight is in there. It's built from protons and neutrons, and one single proton weighs as much as eighteen hundred electrons."
+ ],
+ [
+  "b05",
+  "We draw the electrons as dots on rings. A real electron is spread out, more like a cloud. The rings only tell you who stays close in, and who stays far out."
+ ],
+ [
+  "b06",
+  "But nothing here is tied to anything. So what keeps the electrons from floating away?"
+ ],
+ [
+  "c01",
+  "You can see the answer at home. Stick two strips of tape on a table, and rip them off. Hang them side by side, and they push each other away."
+ ],
+ [
+  "c02",
+  "Now stick one strip onto the back of another, and peel the two apart. This time, they pull together."
+ ],
+ [
+  "c03",
+  "So there's a push, and there's a pull. Two kinds of something are enough to explain it. The same kind pushes apart. Different kinds pull together."
+ ],
+ [
+  "c04",
+  "The two kinds are called plus and minus. Those are good names, because equal amounts cancel. Three plus and three minus act like nothing at all."
+ ],
+ [
+  "c05",
+  "And the something itself is called charge."
+ ],
+ [
+  "c06",
+  "An electron is a thing. Charge is something it has. Every electron has the same amount of minus. Every proton has exactly as much plus."
+ ],
+ [
+  "c07",
+  "So that's what holds the electrons. The nucleus is plus, the electrons are minus, and they pull together."
+ ],
+ [
+  "c08",
+  "Then why don't they fall right in? An electron behaves like a wave, and a wave that's squeezed small gets more and more restless. The pull draws it in, the restlessness drives it out. Where the two balance, that's the size of the atom."
+ ],
+ [
+  "c09",
+  "The pull gets weaker with distance. At twice the distance, it has to spread over twice the width, and twice the height. So each part gets a quarter."
+ ],
+ [
+  "c10",
+  "A copper atom has twenty-nine protons, and twenty-nine electrons. From outside, it all cancels. We call that neutral."
+ ],
+ [
+  "c11",
+  "And it's very hard to be anything else. Whenever charge gets out of balance, something pulls hard to put it back. Remember that one. It explains nearly everything that follows."
+ ],
+ [
+  "d01",
+  "Look at copper's twenty-nine electrons. Twenty-eight sit close in. One is alone, on the outside."
+ ],
+ [
+  "d02",
+  "That last one is held only weakly. It's far out, and the twenty-eight inside push it away. So they hide most of the pull of the nucleus."
+ ],
+ [
+  "d03",
+  "One atom alone would still keep it. But in a piece of copper, the next atom is right there, and it pulls just as hard. And so does the next. So whose electron is it? Nobody's. It can wander through the whole piece."
+ ],
+ [
+  "d04",
+  "Every atom gives one away like that. So this is a metal. Atoms fixed in place, each one short of an electron, so each one plus. And between them, a crowd of loose electrons."
+ ],
+ [
+  "d05",
+  "How big is the crowd? In one cubic millimetre of copper, there are eighty-five billion billion loose electrons."
+ ],
+ [
+  "d06",
+  "A single billion is already hard to feel. Count one every second, day and night, and one billion takes you almost thirty-two years."
+ ],
+ [
+  "d07",
+  "But the wire isn't filled up with anything extra. For every loose minus, there's a fixed plus. It's neutral. And it doesn't push. It only lets charge move."
+ ],
+ [
+  "d08",
+  "Then why don't they run out of the end of a cut wire? Because they're loose inside the metal, not free of it. One that steps out leaves a plus behind. And that plus pulls it straight back."
+ ],
+ [
+  "d09",
+  "So there's plenty of charge in here, ready to move. But a crowd left alone goes nowhere."
+ ],
+ [
+  "e01",
+  "They never rest. They race about at more than a thousand kilometres a second. But they race in every direction at once."
+ ],
+ [
+  "e02",
+  "Now push them all the same way, only a little. They still race. But the whole crowd also slides along."
+ ],
+ [
+  "e03",
+  "That slide is a current."
+ ],
+ [
+  "e04",
+  "Counting single electrons is hopeless, so we count in bags. One bag is called a coulomb, and holds about six billion billion electrons. One bag every second, is one amp."
+ ],
+ [
+  "e05",
+  "Our little lamp takes point three amps. So about a third of a bag goes past, every second."
+ ],
+ [
+  "e06",
+  "How fast do they slide? In a copper wire one millimetre square, with one whole amp in it, less than a tenth of a millimetre a second. In an hour, about the length of your foot."
+ ],
+ [
+  "e07",
+  "But a lamp lights up at once, even ten metres away. Because the wire was never empty. Push the ones here, they push the next ones, and the push runs down the wire at more than half the speed of light."
+ ],
+ [
+  "e08",
+  "So there are two speeds. The push arrives at once. The electron itself would need more than a day."
+ ],
+ [
+  "f01",
+  "But who gives that push? Let's make one. Here are two pieces of metal, both neutral. Carry electrons out of this one, and over to that one."
+ ],
+ [
+  "f02",
+  "Every one costs something. The plus behind pulls it back, and the crowd ahead pushes it away. Moving something against a force like that costs energy."
+ ],
+ [
+  "f03",
+  "And the energy isn't lost. Give the electrons a way home, and they pay it back."
+ ],
+ [
+  "f04",
+  "So here's the question that matters. How much energy does each bag of charge pay back, on its way from here to there? That is the voltage."
+ ],
+ [
+  "f05",
+  "Say two bags go across, and together they give up three joules. Three, shared by two. One and a half volts."
+ ],
+ [
+  "f06",
+  "So voltage isn't inside an electron. An electron has charge, always the same amount. Voltage belongs to two places, A and B. It's the difference between them."
+ ],
+ [
+  "f07",
+  "Asking for the voltage of one place is like asking for the distance of one town. The distance to where?"
+ ],
+ [
+  "f08",
+  "A battery lying in a drawer has one and a half volts between its ends. And nothing flows. The push is there. The way round is missing."
+ ],
+ [
+  "g01",
+  "Now take glass. It's full of electrons too. So why does nothing move?"
+ ],
+ [
+  "g02",
+  "In glass, the outer electrons hold the atoms together. Each one has its place, and every place is taken."
+ ],
+ [
+  "g03",
+  "To travel, one would have to be torn out of its place. That costs energy, and it has to come all in one go. How much?"
+ ],
+ [
+  "g04",
+  "A joule is far too big for one electron. We need a small unit. So let one electron cross one volt. The energy it gets on the way, we call one electron volt."
+ ],
+ [
+  "g05",
+  "So keep the two apart. A volt says how much each electron would get, between two places. An electron volt is what one electron really got, or has to pay."
+ ],
+ [
+  "g06",
+  "Now the prices. To drift along inside copper, almost nothing. To be torn loose in glass, about nine electron volts. That price belongs to the material."
+ ],
+ [
+  "g07",
+  "Why is glass so much dearer? Inside a solid, an electron can't have just any energy. Only certain steps are allowed, and each step has room for only so many."
+ ],
+ [
+  "g08",
+  "In copper, the steps are like a ramp, filled only partway. Right above the top electrons, there's free room. So the smallest push gets them moving."
+ ],
+ [
+  "g09",
+  "In glass, every step is full. Then comes a wide gap with no steps at all. Nine electron volts wide."
+ ],
+ [
+  "g10",
+  "And who could pay that? The warmth of a room hands out about one fortieth of an electron volt. A battery's push is shared out over millions of atoms, so from one to the next, there's hardly any left."
+ ],
+ [
+  "g11",
+  "And leaving copper altogether, out into the air? That has a price too. The plus left behind pulls you back. About four and a half electron volts."
+ ],
+ [
+  "g12",
+  "So the loose electrons in a wire are at home there. Drifting is nearly free. Leaving is dear. That's why a current stays in its wire."
+ ],
+ [
+  "h01",
+  "Now the thing that keeps up the push. A battery. A bump on one end, marked plus. A flat plate on the other end, marked minus."
+ ],
+ [
+  "h02",
+  "Cut it open. In the middle is zinc, a metal. It's joined to the minus end. Around it, a black powder, called manganese dioxide. That's joined to the plus end. And between them, a thin wet layer."
+ ],
+ [
+  "h03",
+  "The two ends never touch. And through the wet layer, whole charged atoms can creep. Loose electrons can't."
+ ],
+ [
+  "h04",
+  "Zinc holds its outer two electrons weakly. The black powder holds electrons strongly. So electrons would pay back energy, if they could get from the zinc to the powder. That's the whole secret of a battery."
+ ],
+ [
+  "h05",
+  "Watch one zinc atom. It leaves its two outer electrons in the metal, and goes off into the wet layer, as a charged atom."
+ ],
+ [
+  "h06",
+  "So we don't lose the atom. It isn't gone. It's only no longer metal. It has changed places, and it has lost two electrons."
+ ],
+ [
+  "h07",
+  "But won't those two electrons pull it back? Yes. With no wire outside, they crowd together in the metal, and pull harder and harder. Soon, for each atom that leaves, another one comes back. It stops."
+ ],
+ [
+  "h08",
+  "It stops at about one and a half volts, for these two chemicals. That's why the drawer battery can lie there for years."
+ ],
+ [
+  "h09",
+  "Now join a wire from end to end, through the lamp. The crowd has a way out. The electrons leave through the wire, so they aren't there any more to pull the zinc back. And the next atom goes."
+ ],
+ [
+  "h10",
+  "And at the other end? The electrons arrive in the black powder. And there they stay. The powder holds on to them."
+ ],
+ [
+  "h11",
+  "So they never go back to the zinc. It isn't the same electron, going round and round. Zinc gives it, the wire carries it, the powder keeps it."
+ ],
+ [
+  "h12",
+  "Then why doesn't the powder fill up with minus? Each time the powder takes an electron, a little water beside it breaks apart, and a small group of atoms with one extra minus is left in the wet layer. Those groups creep over to the zinc's side. So nothing piles up, and the loop is closed."
+ ],
+ [
+  "h13",
+  "For every two electrons, one zinc atom. When the zinc is used up, or the powder is full, the battery is flat. Not one electron is missing. What's missing is zinc to give them, or room to take them."
+ ],
+ [
+  "h14",
+  "And a battery you can charge? There, a stronger push from outside drives the electrons back onto the metal, and the atoms come home. The same road, uphill."
+ ],
+ [
+  "i01",
+  "Now the whole thing again, with every part known. Minus end, wire, lamp, wire, plus end, and through the wet layer back."
+ ],
+ [
+  "i02",
+  "Fasten only one wire, and a few electrons crowd in, and push back. In a blink, it's over. That's why one wire lights nothing."
+ ],
+ [
+  "i03",
+  "Does the lamp use up electrons? Count them. Three go in, and three come out. If fewer came out, the rest would pile up, and a pile pushes back. So the current is the same, all the way round."
+ ],
+ [
+  "i04",
+  "What the lamp takes is energy. Each electron starts out with one and a half electron volts to spend, and it arrives with nothing left."
+ ],
+ [
+  "i05",
+  "But the copper carries the same current. So why does only the lamp glow?"
+ ],
+ [
+  "i06",
+  "The push speeds an electron up. Then a shaking atom, or a flaw in the pattern, throws it off course. The speed it had gained goes into the atom, and the atom shakes harder. Shaking atoms, that's all that hot means."
+ ],
+ [
+  "i07",
+  "This holding back is called resistance."
+ ],
+ [
+  "i08",
+  "Make a wire twice as long, and it has twice the resistance. Put two side by side, and it's half. The thread in the lamp, the filament, is long, and thinner than a hair."
+ ],
+ [
+  "i09",
+  "So nearly all the energy is given up in there. It gets hotter than two thousand degrees, and anything that hot gives off light."
+ ],
+ [
+  "j01",
+  "How much does a wire hold back? Take one that we keep cool, and put a meter in the loop. One battery. One and a half volts, point three amps."
+ ],
+ [
+  "j02",
+  "Two batteries, end to end. Each one adds its own push. Three volts, point six amps. And three. Four and a half volts, point nine amps."
+ ],
+ [
+  "j03",
+  "Volts go along the bottom, amps go up the side. The dots lie on one straight line."
+ ],
+ [
+  "j04",
+  "Divide the volts by the amps. One and a half, by point three. Five. Three, by point six. Five again. The wire has a number of its own."
+ ],
+ [
+  "j05",
+  "That number is its resistance. Five volts for every amp. We say, five ohms. Volts are amps times ohms. V equals I times R."
+ ],
+ [
+  "j06",
+  "A lamp doesn't obey this quite so nicely. When its filament heats up, the atoms shake more, and the resistance climbs. The line bends over."
+ ],
+ [
+  "j07",
+  "Last word. How bright is the lamp? That depends on how much energy it gets every second. That's power, and one joule a second is one watt."
+ ],
+ [
+  "j08",
+  "One point five volts, times point three amps. Point four five watts."
+ ],
+ [
+  "k01",
+  "One trap first. The electrons leave the minus end. But every circuit drawing has an arrow for the current, and it points the other way, from plus to minus."
+ ],
+ [
+  "k02",
+  "Plus and minus were named about a hundred and fifty years before anyone found the electron. People agreed that current means plus, moving. The electron turned out to be minus. The arrow stayed, because minus going left leaves the same charges behind as plus going right."
+ ],
+ [
+  "k03",
+  "A voltage needs two places. Naming both gets tiring. So we choose one place in the circuit, and measure everything from there. That place is called ground, and we say it's at zero volts."
+ ],
+ [
+  "k04",
+  "Zero volts doesn't mean empty. This wire is at zero, and it's as full of electrons as the other one, with the same current in it."
+ ],
+ [
+  "k05",
+  "Now you can read a wire in a computer. There's a supply, say at one volt. Join a wire to the supply, and we call it high. Join it to ground, and we call it low."
+ ],
+ [
+  "k06",
+  "And a wire joined to neither? That's not low. It's just left hanging. Low is a wire that's held at zero."
+ ],
+ [
+  "k07",
+  "High and low. That's enough to say yes, and no."
+ ],
+ [
+  "l01",
+  "Our lamp is still on. How do we stop it?"
+ ],
+ [
+  "l02",
+  "Could we stop the battery? It's possible. Lift the zinc out of the wet layer, and the push is gone. But a battery feeds everything at once. Stop it, and all the lamps go dark together."
+ ],
+ [
+  "l03",
+  "Then give each lamp its own battery? Every switch would need a pool of chemicals, and whole atoms have to creep through it. They're more than a hundred thousand times heavier than an electron. It would work, but slowly. Your nerves do something like it, with charged atoms, in about a thousandth of a second."
+ ],
+ [
+  "l04",
+  "And one thing it doesn't solve at all. Something would still have to lift the zinc. So leave the battery alone. It always pushes. Cut the loop."
+ ],
+ [
+  "l05",
+  "One small gap, and the lamp is dark. The electrons can't cross, and we know why. Leaving copper costs four and a half electron volts."
+ ],
+ [
+  "l06",
+  "So on this side, they pile up. On that side, nobody comes to take the place of the ones that left. In a blink, it stops all the way round."
+ ],
+ [
+  "l07",
+  "Then why doesn't a nine volt battery do it? Nine is more than four and a half. But the nine volts are spread over the whole gap. The metal pulls back within the first few atoms, and over that tiny step, the battery gives almost nothing."
+ ],
+ [
+  "l08",
+  "Can a push ever be strong enough? Yes. About three thousand volts, for every millimetre of air. Then one stray electron is thrown so hard, that it knocks another one loose. Two become four. Four become eight. That's a spark."
+ ],
+ [
+  "l09",
+  "So here is a switch. One wire with a gap in it. And one piece of metal that fits."
+ ],
+ [
+  "l10",
+  "And notice who does the work. Moving the piece takes one small push. The battery does all the rest."
+ ],
+ [
+  "m01",
+  "In one laptop chip, there are twenty-eight billion of these. Not wires. Switches. But there are no lamps to turn on in there. So what are they for?"
+ ],
+ [
+  "m02",
+  "Try a sum from school. Twenty-three, plus thirty-five. Three and five make eight. Two and three make five. Fifty-eight."
+ ],
+ [
+  "m03",
+  "Now change one digit. Twenty-seven, plus thirty-five. Seven and five make twelve. Write two, carry one. And now, two and three make six."
+ ],
+ [
+  "m04",
+  "The same two. The same three. A different answer. Because one message came from the column next door. Did you carry, yes or no?"
+ ],
+ [
+  "m05",
+  "A yes or a no fits on one wire. High for yes. Low for no. And when it arrives, this column must light the five, or light the six."
+ ],
+ [
+  "m06",
+  "Can a plain wire do that? Join it straight to the six. High, and the six lights. Low, and the six goes dark. But now the five should light, and nothing is pushing it."
+ ],
+ [
+  "m07",
+  "A wire only passes on the push it gets. It can't turn a low into a light. So it needs something that chooses."
+ ],
+ [
+  "n01",
+  "Give the six a loop of its own, from the supply. In that loop, one gap, and a piece on a spring. The spring holds it up. So this switch rests open."
+ ],
+ [
+  "n02",
+  "The five needs the opposite. It has to be lit while the message is low. The same gap, the same piece, but this spring pushes down. So this switch rests closed. And the message has to lift it."
+ ],
+ [
+  "n03",
+  "Now run them together, with one message. Low. The five is lit. High. One closes, the other opens. The six is lit. Low again, and everything goes back."
+ ],
+ [
+  "n04",
+  "Look at what they did. Both answers were there already. The switches chose which one to show. That's what a computer wants with a switch. One result can choose what happens next."
+ ],
+ [
+  "n05",
+  "There's a thing you can buy that does both. One piece, between two contacts. Slide it over, and one side opens as the other closes. It would light our five and six very well."
+ ],
+ [
+  "n06",
+  "But look closely at all three. What moved the piece?"
+ ],
+ [
+  "o01",
+  "So far, only a finger can move it. And a finger is fine, once. That's where a computer's signals begin. You press a key. The key is a plain switch. The piece goes down, and a wire is joined to the supply. High."
+ ],
+ [
+  "o02",
+  "Or a voice moves a thin sheet in a microphone. The sheet squeezes grains of carbon together, and they carry better. Or light falls on a sensor, and knocks electrons loose. Something outside the machine always gives the first push."
+ ],
+ [
+  "o03",
+  "But then it has to go on without you. A laptop chip takes about four billion steps in one second. Press five times a second, and one second of its work would take you twenty-five years."
+ ],
+ [
+  "o04",
+  "Each of those steps takes a quarter of a nanosecond."
+ ],
+ [
+  "o05",
+  "And even a perfect finger has a worse problem. Look at what goes in, and what comes out. A press goes in. A wire comes out, high or low. But the next switch is waiting for a press. So the chain ends after one link."
+ ],
+ [
+  "o06",
+  "Now suppose a wire could work the switch. A wire goes in, and a wire comes out. So this one can work the next. And that one, the next."
+ ],
+ [
+  "o07",
+  "So who switches the switch? The one before it. And before that, another one. It isn't a circle. It's a chain, and it starts at a key."
+ ],
+ [
+  "o08",
+  "And two things come into every link. The order, on this wire. And the power, from the battery, which is there all the time. The order doesn't carry the power. It only says which way."
+ ],
+ [
+  "o09",
+  "Later in this course, we bend such a chain round into a ring. Then it can keep a beat, and it can remember. But first, we need the link."
+ ],
+ [
+  "p01",
+  "Some links in a computer only pass the message on. They don't choose anything. So why not leave them out, and use one long wire?"
+ ],
+ [
+  "p02",
+  "Because messages fade. Each knock turns a little of the push into heat. That's resistance. So a wire that carries current loses some of its voltage with every metre."
+ ],
+ [
+  "p03",
+  "Say each step keeps nine tenths. One volt goes in. Then point nine. Then point eight one. Then point seven three. After seven steps, it's under half a volt. Is that high, or low? There's no telling."
+ ],
+ [
+  "p04",
+  "Then why not push harder at the start? For seventy steps, you'd need about sixteen hundred volts at this end, to get one volt out at that end."
+ ],
+ [
+  "p05",
+  "And what would that cost? Twice the voltage pushes twice the charge onto the wire. Why a wire holds charge at all, film three shows. And each bit of that charge costs twice the energy, because that's what twice the voltage means. So four times the energy. It grows with the voltage, times itself."
+ ],
+ [
+  "p06",
+  "Sixteen hundred times the voltage? More than two and a half million times the energy. For one message."
+ ],
+ [
+  "p07",
+  "So put a switch after every step. This one closes for anything above half a volt. Point nine arrives. It closes. And behind it is the supply, at one full volt. So one volt goes on."
+ ],
+ [
+  "p08",
+  "After seven steps, or seven million, it's still one volt. It cleans up wobbles too. Point eight comes in, or one point one. The switch closes, and out goes one volt."
+ ],
+ [
+  "p09",
+  "Isn't that something for nothing? No. The old push doesn't grow. It ends here. The new one comes from the battery, and the battery pays."
+ ],
+ [
+  "p10",
+  "And a low? Then this switch stays open, and the next wire is left hanging. It needs a second switch, a backwards one, that joins it to ground. That comes in film three."
+ ],
+ [
+  "q01",
+  "So we need a switch that a wire can work. But a wire just lies there. How can it move anything?"
+ ],
+ [
+  "q02",
+  "In eighteen twenty, Hans Christian Oersted had a compass lying near a wire. He switched on the current, and the needle turned."
+ ],
+ [
+  "q03",
+  "So a wire with a current in it acts like a magnet. A weak one. Why? Moving charges pull and push each other in a way that still ones don't. The next level down is Einstein's relativity. We'll stop here, and use it."
+ ],
+ [
+  "q04",
+  "One wire is weak. So wrap it round and round, and all the turns add up. Then slide in a bar of iron."
+ ],
+ [
+  "q05",
+  "Iron is full of tiny regions that are magnets already. But they point every way at once, and cancel out. Switch on, and the coil turns them all the same way. Now the iron is a magnet too, and far stronger than the coil alone."
+ ],
+ [
+  "r01",
+  "Now use it to move our piece. Here's the whole machine, standing still. One part at a time."
+ ],
+ [
+  "r02",
+  "Here's the electromagnet. The order comes in on this wire, runs through the coil, and goes to ground."
+ ],
+ [
+  "r03",
+  "Above it, an arm made of iron, so a magnet can pull it. It turns on this hinge. And a spring holds it up."
+ ],
+ [
+  "r04",
+  "And here's the other loop. The supply, a lamp, and a gap. The piece that fits it hangs from the arm, on a rod that doesn't conduct."
+ ],
+ [
+  "r05",
+  "Order high. Current in the coil. The iron pulls. The arm comes down, the piece drops in, and the lamp is on. Order low. The iron lets go, and the spring lifts the arm."
+ ],
+ [
+  "r06",
+  "Now, if the order came from a button right here, you'd be right to ask why. A button could close the lamp's loop by itself. No relay needed."
+ ],
+ [
+  "r07",
+  "So look at who else can give the order. Take the lamp out. The wire behind this gap goes high, and low. That's an order too. Let it work a second relay."
+ ],
+ [
+  "r08",
+  "The first one drops. And that drops the second. No finger in between. That's the link we were missing. A wire goes in, and a wire comes out."
+ ],
+ [
+  "r09",
+  "That was its first job. On long telegraph lines, messages faded. So every so often, a relay sent them on, with a fresh push from its own battery."
+ ],
+ [
+  "r10",
+  "And can it do the backwards switch? Yes. Let the arm reach out past its hinge, like a seesaw. When this end goes down, that end goes up. So hang a second piece there, one that rests in its gap."
+ ],
+ [
+  "r11",
+  "Now go back to our sum. The column next door sends its carry, through a relay of its own. How it works that carry out comes later. Low, the five is lit. High, the six is lit. And nobody touched it."
+ ],
+ [
+  "s01",
+  "And if relays can work relays, you can build a computer from them. In nineteen forty-one, in Berlin, Konrad Zuse did. Two thousand relays or more, and roughly five steps a second."
+ ],
+ [
+  "s02",
+  "Why only five? The arm is a lump of iron. It has to be pulled into motion, and stopped, and pulled back. Even a quick little relay, made today, needs about two thousandths of a second."
+ ],
+ [
+  "s03",
+  "And it wears out. Say it's good for ten million flips. At a billion flips a second, that's one hundredth of a second."
+ ],
+ [
+  "s04",
+  "In nineteen forty-seven, a relay computer at Harvard went wrong. In one of the relays, they found a moth. They taped it into the logbook."
+ ],
+ [
+  "s05",
+  "And they're big. Shrink each relay to a cube, one centimetre wide. Twenty-eight billion of them make a block as tall as a ten-storey building, and just as wide, and just as deep."
+ ],
+ [
+  "s06",
+  "All of it for one reason. To close the gap, we move a piece of metal. So don't. Leave the gap open, and send the electrons across on their own. They're almost two thousand times lighter than the lightest atom."
+ ],
+ [
+  "t01",
+  "But we said that leaving the metal costs four and a half electron volts. And the warmth of a room hands out one fortieth. So heat the metal, until it glows. Then a few of them do have enough."
+ ],
+ [
+  "t02",
+  "In air, they wouldn't get a thousandth of a millimetre before they hit something. So put everything in a glass bulb, and pump the air out. Now nothing is in the way."
+ ],
+ [
+  "t03",
+  "Here's the whole device. This thin wire is the heater, with a battery of its own. Round it sits a metal sleeve, the cathode. It gets hot, and electrons break out of it. And across the empty space, a cold sheet of metal, the plate."
+ ],
+ [
+  "t04",
+  "Now the supply. Its minus goes to the cathode. Its plus goes through the lamp, to the plate. Follow it round. Minus, cathode, across nothing at all, plate, lamp, and plus."
+ ],
+ [
+  "t05",
+  "It's a current through empty space. But we can't stop it yet. So put a wire mesh in between, close to the cathode. That's called the grid. The electrons fly through its holes."
+ ],
+ [
+  "t06",
+  "The mesh has a wire of its own. That's where the order comes in. Join it to a place even more crowded than the cathode, the minus end of another battery, and extra electrons crowd onto the mesh. Electrons push electrons away. So the ones behind it are held back, and the current stops."
+ ],
+ [
+  "t07",
+  "And the plate is still pulling. How does a thin mesh win? It's closer. It sits right beside the place where they start."
+ ],
+ [
+  "t08",
+  "And because it pushes them away, almost none of them land on it. So the wire that gives the order loses hardly anything. Take that extra crowd away, and the current runs again."
+ ],
+ [
+  "t09",
+  "About nineteen forty-five, that was a computer. ENIAC. About eighteen thousand tubes, and five thousand additions a second. Harvard's first big machine, with moving parts, managed three."
+ ],
+ [
+  "t10",
+  "But every tube has a heater, and it glows all the time, even while the tube does nothing. A kilowatt is a thousand watts, and ENIAC took a hundred and fifty of them. That's seventy-five kettles, boiling day and night."
+ ],
+ [
+  "t11",
+  "And one failed about every two days. They weren't bad tubes. Do the sum. That's almost a hundred years for each one. There were just so many."
+ ],
+ [
+  "t12",
+  "Build our laptop chip out of them, and nine tubes would fail every second. And it would need more than two hundred large power stations."
+ ],
+ [
+  "u01",
+  "So let's write down what we want. A wire must work it, and lose almost nothing. It must send out a full, fresh push, so that it can work the next one."
+ ],
+ [
+  "u02",
+  "Nothing heavy may move. Nothing may have to glow. And it must be tiny, and cheap enough to make by the billion."
+ ],
+ [
+  "u03",
+  "No moving arm. No heater. No empty space. So what's left? A solid lump, that just sits there. And a wire that ends on top of it."
+ ],
+ [
+  "u04",
+  "But think about what we're asking. Copper always lets electrons through. Glass never does. This one piece has to do both, and change over when a wire tells it to. How can it?"
+ ]
 ]

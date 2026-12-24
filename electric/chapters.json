@@ -1,122 +1,86 @@
 [
-[
-"ch_q",
-"Inside a wire: atoms"
-],
-[
-"ch_tape",
-"Charge"
-],
-[
-"ch_shell",
-"Loose electrons: conductor and insulator"
-],
-[
-"ch_race",
-"Current"
-],
-[
-"ch_who",
-"Voltage"
-],
-[
-"ch_batt",
-"The battery"
-],
-[
-"ch_seta",
-"The closed loop"
-],
-[
-"ch_whyhot",
-"Resistance"
-],
-[
-"ch_power",
-"Power, and the five words together"
-],
-[
-"ch_dir",
-"Which way does it go?"
-],
-[
-"ch_ground",
-"Zero volts, a bird, high and low"
-],
-[
-"off",
-"Cut the loop"
-],
-[
-"def",
-"What a switch is"
-],
-[
-"diode",
-"A switch is not a diode"
-],
-[
-"qs",
-"28,000,000,000 of them"
-],
-[
-"school",
-"A sum with two answers"
-],
-[
-"swsix",
-"Two switches: one rests open, one rests closed"
-],
-[
-"press",
-"Why a wire must work the switch"
-],
-[
-"fade",
-"Where the push gets lost"
-],
-[
-"axes",
-"Fading, and the price of pushing harder"
-],
-[
-"fresh",
-"A switch starts the push again"
-],
-[
-"need",
-"A wire that pulls: the electromagnet"
-],
-[
-"rwhole",
-"The relay"
-],
-[
-"zuse",
-"What relays built, and what was wrong"
-],
-[
-"but",
-"Hot metal and empty space"
-],
-[
-"tset",
-"The vacuum tube"
-],
-[
-"eniac",
-"The price of heat"
-],
-[
-"list",
-"The shopping list"
-],
-[
-"lil",
-"A solid switch"
-],
-[
-"lump",
-"One lump of silicon"
-]
+ [
+  "a01",
+  "A lamp that can't be told"
+ ],
+ [
+  "b01",
+  "What a wire is made of"
+ ],
+ [
+  "c01",
+  "Charge"
+ ],
+ [
+  "d01",
+  "Why copper carries"
+ ],
+ [
+  "e01",
+  "Current"
+ ],
+ [
+  "f01",
+  "Voltage"
+ ],
+ [
+  "g01",
+  "What stops a current"
+ ],
+ [
+  "h01",
+  "The battery"
+ ],
+ [
+  "i01",
+  "The loop, and what the lamp takes"
+ ],
+ [
+  "j01",
+  "Measuring it"
+ ],
+ [
+  "k01",
+  "High and low"
+ ],
+ [
+  "l01",
+  "The gap"
+ ],
+ [
+  "m01",
+  "What a computer wants with it"
+ ],
+ [
+  "n01",
+  "Two switches, opposite ways"
+ ],
+ [
+  "o01",
+  "Where the first signal comes from"
+ ],
+ [
+  "p01",
+  "Why not one long wire?"
+ ],
+ [
+  "q01",
+  "A wire that pulls"
+ ],
+ [
+  "r01",
+  "The relay"
+ ],
+ [
+  "s01",
+  "What was wrong with relays"
+ ],
+ [
+  "t01",
+  "Across empty space"
+ ],
+ [
+  "u01",
+  "What we're looking for"
+ ]
 ]
