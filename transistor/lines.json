@@ -25,19 +25,7 @@
  ],
  [
   "found",
-  "First, the words we need. Two electrons push each other away, without touching. An electron and the core of an atom pull each other together."
- ],
- [
-  "chg",
-  "Whatever does this pushing and pulling is called charge. There are two kinds, named plus and minus. The same kind pushes apart. Unlike kinds pull together. An electron is minus, and an atom's core is plus. Nobody has found a cause below that one."
- ],
- [
-  "zeroq",
-  "A whole atom has as much minus as plus. So from outside, it counts as zero."
- ],
- [
-  "curr",
-  "When charge moves along a wire, that's a current. We count how much goes past one place in a second. The unit is the amp. One amp is about six billion billion electrons, every second."
+  "The words we need come from film one. Charge is what makes two electrons push each other away. When charge moves along a wire, that's a current."
  ],
  [
   "volt",
@@ -45,11 +33,7 @@
  ],
  [
   "vterm",
-  "How strongly, is the voltage. It's the energy that each bit of charge gives up between two places, and it's measured in volts. Always two places, like the height between two floors. One place alone has no voltage. So we'll always say where we measure from."
- ],
- [
-  "loop0",
-  "And it needs a closed loop. Fasten only one end, and nothing keeps flowing. Fasten both, and it runs all the way round."
+  "How strongly, is the voltage. It's always between two places, so we'll always say where we measure from."
  ],
  [
   "need",
@@ -57,19 +41,7 @@
  ],
  [
   "cuatom",
-  "Take copper. A copper atom has twenty-nine electrons. Twenty-eight of them sit close in, held tight. The last one is alone, on the outside."
- ],
- [
-  "cupack",
-  "Now pack copper atoms side by side, as they are in a wire. The last electron is pulled by its own atom. But the next atom is just as near, and pulls just as hard. And so does the one after that."
- ],
- [
-  "cusea",
-  "So it belongs to no atom in particular. It belongs to the whole piece. Every atom gives about one, and they all wander through the metal together."
- ],
- [
-  "cond",
-  "A material like that is called a conductor. It's full of charge that is free to move, and copper is one of the best there is. The cause is that last electron. Nothing ties it to one place, so even the smallest push sets it drifting."
+  "Take copper. The last electron of each atom sits alone, on the outside. In a wire, the next atom is just as near, and pulls just as hard. So it belongs to no atom in particular. It wanders through the whole piece."
  ],
  [
   "cucount",
@@ -81,27 +53,11 @@
  ],
  [
   "glat",
-  "Now glass. It's made of silicon and oxygen. Here, the outer electrons are busy. Most of them hold two atoms together. The rest stay close to one atom. Each one has its place, and every place is taken."
- ],
- [
-  "gljump",
-  "So before an electron can travel, it has to be torn out of its place. That takes energy. And it has to come all in one go. A big jump."
- ],
- [
-  "ev",
-  "How big? We need a unit. Let one volt pull one electron across. The energy it picks up on the way is called one electron volt. Two volts, two electron volts. That's all the word means. One electron, times one volt."
+  "Now glass. Its outer electrons hold the atoms together. Each one has its place, and every place is taken. So before one can travel, it has to be torn out, and that takes a big jump."
  ],
  [
   "glnum",
-  "In glass, the jump is about nine electron volts. And the warmth of a room hands out about one fortieth of one. So in glass, as good as nothing ever gets loose."
- ],
- [
-  "insul",
-  "So glass is an insulator. The word comes from island. Its charge can't travel. Connect a battery, and every electron leans a little towards the plus. But it stays in its place. The cause is the size of that jump."
- ],
- [
-  "glbig",
-  "And a stronger battery? Its push is shared out along millions of atoms. From one atom to the next, hardly any of it is left. Nowhere near nine. So you can't tell glass to start."
+  "It costs about nine electron volts. One electron volt is what one electron picks up from one volt. And the warmth of a room hands out about one fortieth of that. So as good as nothing gets loose, and you can't tell glass to start."
  ],
  [
   "want",
@@ -261,7 +217,7 @@
  ],
  [
   "hall",
-  "In n type, that side turns negative. In p type, it turns positive. So we'll treat a hole as a thing that moves, even though it's a gap that electrons take turns filling."
+  "The magnet pushes both kinds to the same side, because plus and minus run opposite ways. In n type, that side turns negative. In p type, it turns positive. So a hole really does act like a plus that moves, even though it's a gap that electrons take turns filling."
  ],
  [
   "poor",
@@ -329,7 +285,7 @@
  ],
  [
   "careful",
-  "Careful. We used to draw a higher voltage higher up. This drawing is the electron's side of it. Plus attracts an electron, so for an electron, plus is downhill."
+  "Careful. Higher up in this drawing doesn't mean a higher voltage. It's the electron's side of it. Plus attracts an electron, so for an electron, plus is downhill."
  ],
  [
   "fall",
@@ -593,11 +549,7 @@
  ],
  [
   "arrow",
-  "Now something that confuses almost everyone. The electrons go this way. But engineers draw the current going that way."
- ],
- [
-  "older",
-  "That arrow is older than the electron. It shows which way plus would go. Minus moving right, or plus moving left. The two ends finish with the same charge. So the arrow stayed. In our pictures, dots are electrons. The arrow is the current."
+  "And here is film one's arrow again. The electrons go this way. The current is drawn going that way. It was chosen before anyone knew about electrons, and it shows which way plus would go. In our pictures, dots are electrons, and the arrow is the current."
  ],
  [
   "close",
