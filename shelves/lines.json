@@ -1,0 +1,902 @@
+[
+ [
+  "a01",
+  "Read the side of a laptop's box. Eight gigabytes of memory. Two hundred and fifty-six gigabytes of storage."
+ ],
+ [
+  "a02",
+  "Both of them keep things. So why two? Why not one big one?"
+ ],
+ [
+  "a03",
+  "And why does the small one lose everything when the power goes, while the big one keeps your photographs in a drawer for a year?"
+ ],
+ [
+  "a04",
+  "And there's a third kind, that isn't on the box. The one we've just built."
+ ],
+ [
+  "a05",
+  "It sits inside the processor. A row of flip-flops, one clock, one enable. A register. It holds one number, and it's full."
+ ],
+ [
+  "a06",
+  "We want millions. So let's begin with eight, and see where it goes wrong."
+ ],
+ [
+  "a07",
+  "Eight registers, one above the other. Each is eight wires wide. Beside each one stands its number, zero to seven."
+ ],
+ [
+  "a08",
+  "Here comes a twenty-five. It should go into register five, and nowhere else. Now, how do eight wires get to eight different places?"
+ ],
+ [
+  "a09",
+  "Do the plainest thing. Join them to all of them. Every register sees the twenty-five."
+ ],
+ [
+  "a10",
+  "Is that allowed? In film seven, joining wires made a fight. But that was two outputs on one wire. This is one output, and eight listeners. A plate only listens. It takes no side."
+ ],
+ [
+  "a11",
+  "So all eight could take it. Who should? That's what the enable is for. Only one of the eight enables may go high."
+ ],
+ [
+  "a12",
+  "And we own a block that takes a number, and lifts exactly one wire. The decoder. Three wires in. Five. High, low, high."
+ ],
+ [
+  "a13",
+  "Now the tick. Register five takes the twenty-five. The other seven saw it too, and kept what they had."
+ ],
+ [
+  "a14",
+  "There was one more wire on that decoder. The one that says, now I mean it. Without it, some register would be overwritten at every single tick, because low, low, low, is a number too."
+ ],
+ [
+  "a15",
+  "So we call that wire, write. High, and what stands at the entrance is kept, at the next tick. Low, and nothing in here changes."
+ ],
+ [
+  "a16",
+  "Now the other direction. All eight registers say what they hold, all the time. We want to hear only one of them."
+ ],
+ [
+  "a17",
+  "That's a chooser, with eight inputs. Three wires tell it whose answer gets through. Five. And out comes twenty-five."
+ ],
+ [
+  "a18",
+  "And look what we haven't done. Nothing left register five. The chooser listened to it, and made a new copy from the supply. You can read a register a million times. It's still there."
+ ],
+ [
+  "a19",
+  "What if we need two numbers at once, to add them? Then build a second chooser beside the first. Same registers, two readers. One set to four. One set to six."
+ ],
+ [
+  "a20",
+  "And what if somebody reads register four, and writes register four, in the same tick? Does the new number run round and round, like that latch of ours?"
+ ],
+ [
+  "a21",
+  "No. These are flip-flops. Until the tick, everyone sees the old seven. At the tick, the eight goes in. From then on, everyone sees the eight. Once for each tick, however short the road is."
+ ],
+ [
+  "a22",
+  "So here's the whole block. A decoder in front, that points at who should write. Choosers behind, that pick who is heard. That is what a processor keeps its few working numbers in."
+ ],
+ [
+  "b01",
+  "Then why not go on like that, up to billions? Let's count what one bit costs."
+ ],
+ [
+  "b02",
+  "In film ten, a latch was a chooser, whose output comes round again. The chooser takes six transistors. The two inverters that make the loop hold take four. Ten."
+ ],
+ [
+  "b03",
+  "A flip-flop is two latches, one behind the other. Twenty. And the enable is one more chooser in front, to keep the old or take the new. Twenty-six."
+ ],
+ [
+  "b04",
+  "Twenty-six transistors, to remember one bit. And there's a trap in the word giga on that box. For memory, they've counted in doublings. I'll show you why before we're done. Their eight comes to just under sixty-nine billion bits."
+ ],
+ [
+  "b05",
+  "That makes about one point eight trillion transistors. The laptop chip from our first film has twenty-eight billion. We'd need sixty-four of those chips, only to remember."
+ ],
+ [
+  "b06",
+  "And we haven't paid for the choosers yet. To read one register out of eight took seven small choosers on every wire. Out of a billion, it would take a billion of them on every wire."
+ ],
+ [
+  "b07",
+  "So we need two things. A cheaper way to keep one bit. And a cheaper way to find it. Start with the first."
+ ],
+ [
+  "c01",
+  "What's really needed to hold a bit? Not twenty-six transistors. Only this. Two inverters, each feeding the other."
+ ],
+ [
+  "c02",
+  "We saw why it stays. If this side is high, that side is made low. And because that side is low, this side is made high. Every push is fresh from the supply. Four transistors."
+ ],
+ [
+  "c03",
+  "But it's a closed little world. How do we get anything in? Everything else in the flip-flop was there for that. Doors."
+ ],
+ [
+  "c04",
+  "So give it the smallest door there is. One transistor on each side, straight in the wire. And one wire that works them both."
+ ],
+ [
+  "c05",
+  "The wire above is called the row line. The two wires at the sides are the column lines. The left one will carry our bit, and the right one always carries its opposite."
+ ],
+ [
+  "c06",
+  "Row line low. Both doors are shut. The loop doesn't know that the rest of the world exists."
+ ],
+ [
+  "c07",
+  "Now write. Say it holds a zero, and we want a one. Somebody outside holds the left line high, and the right line low. Then the row line goes up, and both doors open."
+ ],
+ [
+  "c08",
+  "Stop. In there, an inverter is holding that right side high. Out here, we're pulling it low. Isn't that the fight from film seven?"
+ ],
+ [
+  "c09",
+  "It is. For about as long as it takes a gate to turn over. And this time, we've decided beforehand who wins. The transistor inside is made weak. The door is made stronger."
+ ],
+ [
+  "c10",
+  "So draw the three kinds as roads. The upper one inside is narrow. Twenty thousand ohms. The door is wider. Five thousand. And the lower one inside is the widest. Two and a half thousand."
+ ],
+ [
+  "c11",
+  "On the right, it's the narrow one against the door. The same current has to go through both. The narrow road has four times the resistance. So it takes four times as much of the voltage."
+ ],
+ [
+  "c12",
+  "Divide the volt into five equal pieces. Four go here, and one goes here. Our wire stands one piece above ground. A fifth of a volt. For the next inverter, that's a clear zero."
+ ],
+ [
+  "c13",
+  "And on the left? There, our door pushes up, against that strong lower transistor. It can't win. It doesn't have to. Watch the right side fall. That shuts the strong transistor on the left, and opens the way up to the supply. The loop finishes the job for us."
+ ],
+ [
+  "c14",
+  "Row line down. Doors shut. And the loop holds a one. Nobody has to stay and hold it."
+ ],
+ [
+  "c15",
+  "Now read. First, bring both column lines up to one volt, and let them go. Nobody holds them now. They're filled, and they wait. Then open the doors."
+ ],
+ [
+  "c16",
+  "On the left, there's a one inside, and a one outside. Nothing happens. On the right, there's a zero inside. So that line begins to drain through the door, and down to ground."
+ ],
+ [
+  "c17",
+  "And we don't wait until it's empty. At the bottom of the column sits a circuit that compares the two lines. The right one is a little lower. So the bit was a one."
+ ],
+ [
+  "c18",
+  "Couldn't that full line tip the loop over? It tries. Now it's the door against the lower transistor. Five thousand against two and a half thousand. Two pieces here, one here. A third of a volt above ground."
+ ],
+ [
+  "c19",
+  "But up to four tenths, the inverter still reads a zero. So the loop holds, and pulls it back down."
+ ],
+ [
+  "c20",
+  "When you write, the door beats the upper one. When you read, the lower one beats the door. The same door, in the middle. That's why the three can't be equal."
+ ],
+ [
+  "c21",
+  "So reading doesn't hurt it. Six transistors, where the flip-flop took twenty-six. In film seven, eight memory cells took forty-eight. Now you know why."
+ ],
+ [
+  "c22",
+  "It has a name. Static random access memory. S-RAM."
+ ],
+ [
+  "c23",
+  "Static, because it stands still by itself. Random access isn't about chance. It means, you can ask for any place, without passing all the places before it. A tape is different. There, you have to wind."
+ ],
+ [
+  "c24",
+  "And pull the plug? The loop lives from the supply. No supply, no fresh push. Both sides sink to zero, and nobody can say which one was high."
+ ],
+ [
+  "d01",
+  "That's keeping. Now, finding. Put sixty-four of these cells in one long row, and we'd need a decoder with sixty-four wires. For a billion cells, a billion wires. Too many."
+ ],
+ [
+  "d02",
+  "We've had the cure. Split the number in two. Fold the row into a square, eight by eight."
+ ],
+ [
+  "d03",
+  "Every cell in one row shares the same row line. Every cell in one column shares the same pair of column lines."
+ ],
+ [
+  "d04",
+  "Say we want place twenty-nine. In twos, zero, one, one. One, zero, one. Cut it in the middle. The front half says three. The back half says five."
+ ],
+ [
+  "d05",
+  "The front half goes to a decoder. It lifts row line three, and no other. And now every door in row three is open. All eight cells speak, each on its own column."
+ ],
+ [
+  "d06",
+  "So eight answers arrive at the bottom. The back half goes to a chooser down there. Five. One bit comes out. A one."
+ ],
+ [
+  "d07",
+  "Can you write to one cell, when the whole row is open? Yes. Hold only its own two lines, one high, one low. The other seven pairs are filled and let go, as for a read. So those seven loops keep what they have."
+ ],
+ [
+  "d08",
+  "Look at one column by itself. Eight cells hang on one wire. That's exactly what we said nobody may do. Why don't they fight?"
+ ],
+ [
+  "d09",
+  "Because seven of them are behind shut doors. A shut door isn't a zero. It's nothing at all."
+ ],
+ [
+  "d10",
+  "But could the decoder open two rows at once? Once its three wires have settled, no. It picks exactly one. While they change, it may stumble, like any circuit of gates. So we shut the old row first, change the number, wait for the decoder, and only then let it open the new one."
+ ],
+ [
+  "d11",
+  "Many on one wire, and only one may speak. You'll meet that rule again and again."
+ ],
+ [
+  "d12",
+  "And what did we save? For sixty-four places, eight row lines, and eight pairs of column lines. For a little over a million, a thousand and twenty-four rows, and a thousand and twenty-four pairs."
+ ],
+ [
+  "d13",
+  "And the grid gives us a present. When one row is open, all its cells are at the bottom already. So if you want the neighbours too, you only move the chooser. Remember that. Neighbours are cheap."
+ ],
+ [
+  "d14",
+  "What do you do with whole numbers? Take eight grids side by side, one for each wire. Give them all the same address. Eight bits come out together."
+ ],
+ [
+  "e01",
+  "Six transistors for each bit. Eight gigabytes would still be about fifteen laptop chips. Can it be done with fewer?"
+ ],
+ [
+  "e02",
+  "We've seen it done with one. In the second film, inside a phone. One transistor, and a small store for charge."
+ ],
+ [
+  "e03",
+  "A store is two pieces of metal, very close, with an insulator between them. Pull electrons off one of them, and it's left plus. Shut the door, and they can't get back. That's a one. Leave them on, and it's a zero."
+ ],
+ [
+  "e04",
+  "There's no loop here. Nobody gives a fresh push. The bit is only some charge that was left behind. On a modern chip, sixty thousand electrons' worth, at the most."
+ ],
+ [
+  "e05",
+  "And I owe you something from that film. The door is an n-MOS. And we've learned since, that an n-MOS can't pass a full one. It stops at six tenths of a volt."
+ ],
+ [
+  "e06",
+  "That's true, as long as its plate gets one volt. So the chip gives this one wire more. Say, one and a half. Now the plate stays ahead, right to the end. And the store is filled to one volt."
+ ],
+ [
+  "e07",
+  "Writing is easy, then. Row line up. Column line high, or low. The store follows. Row line down."
+ ],
+ [
+  "e08",
+  "Now read it. And here it becomes strange. The column line is long. Hundreds of cells hang on it. So it holds much more charge than one little store. Say, ten times as much."
+ ],
+ [
+  "e09",
+  "First, bring the line to exactly half a volt, and let it go. Now open the door. The store has one volt, the line has half. So charge runs from one to the other, until both are the same."
+ ],
+ [
+  "e10",
+  "Where do they meet? Ten parts at a half, and one part at one. Together, eleven parts. That's zero point five four five. The line has moved by less than a twentieth of a volt."
+ ],
+ [
+  "e11",
+  "And look at the store. It had one volt. Now it has zero point five four five as well. We asked the cell what it holds, and that wiped it out."
+ ],
+ [
+  "e12",
+  "Why couldn't we listen without touching, as in the register? Because there, a gate answered for it, with charge from the supply. Here, there's no gate. The only thing that can move the wire, is the charge itself. The message is the thing we kept."
+ ],
+ [
+  "e13",
+  "So all we have is a tiny push. How does it become a clear one? What do we know, that takes a little more than a half, and makes it a whole one?"
+ ],
+ [
+  "e14",
+  "The loop. In film ten, we laid it at fifty-two hundredths, and it fell to one side. At forty-nine, it fell to the other. So put a loop at the bottom of every column."
+ ],
+ [
+  "e15",
+  "One side is joined to our line. The other side is joined to a second line, that was also set to a half, and that nobody has touched."
+ ],
+ [
+  "e16",
+  "Until now, the loop has had no way up to the supply, or down to ground. Now give it both."
+ ],
+ [
+  "e17",
+  "Point five four five is above a half. So the other side is made lower. And because that's lower, this side is made higher. Zero point two seven. And then, one. It has fallen."
+ ],
+ [
+  "e18",
+  "And if there was a zero in the store? Then the line drops to four hundred and fifty-five thousandths. The loop falls the other way."
+ ],
+ [
+  "e19",
+  "This is called a sense amplifier. And now the best part. Go back to our one. The loop has pulled the whole line up to one volt. And the door is still open."
+ ],
+ [
+  "e20",
+  "So the store is filled up again, all the way, by the very thing that read it. Then the door shuts. Reading breaks the bit, and mends it in the same movement."
+ ],
+ [
+  "e21",
+  "Remember that a whole row is opened. So every column needs its own loop. A thousand bits are read, and a thousand are written back, even if you wanted one."
+ ],
+ [
+  "e22",
+  "Then how do you write only one cell in here? You can't open only one. So you open the row, and let all the loops fall, as if you were reading. Now one driver, at one column, pushes its loop over to the other side. And the row is written back. Nine hundred and ninety-nine left as they were. And one changed."
+ ],
+ [
+  "e23",
+  "Couldn't you add a transistor that only listens to the store, so that reading doesn't empty it? You could. The first memory chips that sold well did that, around nineteen seventy. Three transistors for each bit."
+ ],
+ [
+  "e24",
+  "But one is smaller than three. And the loops at the bottom are needed only once for each column. So the cell became as poor as it could be, and all the cleverness went to the edge."
+ ],
+ [
+  "e25",
+  "And if nobody reads? Then the charge leaks away. Off isn't quite off. So a counter walks through all the rows, over and over, and opens each one once. Every row, more than fifteen times a second."
+ ],
+ [
+  "e26",
+  "Why so often? Most cells would hold for much longer. But among billions, there are always a few that leak badly, and the counter has to come round in time for the worst one. And heat makes all of them worse. A hot chip is refreshed twice as often."
+ ],
+ [
+  "e27",
+  "That's called refresh. Nothing is asked for, and nothing goes out. The rows are only reminded of themselves."
+ ],
+ [
+  "e28",
+  "And because it has to be kept moving, this is called dynamic memory. D-RAM. When people say a phone has eight gigabytes of memory, this is what they mean."
+ ],
+ [
+  "e29",
+  "What if the plug is pulled in the middle of a refresh? Then that row is lost. But so are all the others. Without the supply, nobody walks the rows any more. Within seconds, they fade."
+ ],
+ [
+  "e30",
+  "You've seen this at home. A sleeping laptop still uses up its battery, slowly. Most of it is dark. But somebody has to go on walking the rows. Otherwise it would wake up with an empty head."
+ ],
+ [
+  "e31",
+  "So here are both, side by side. The loop holds its bit, is quick, and takes six transistors. The store forgets, has to be reminded, and takes one. Big memories are made of the store."
+ ],
+ [
+  "e32",
+  "And notice who does the work here. If you want a second bit from the same row, it's already lying at the bottom, in its loop. So the wait to open the row is the same, whether you want one bit or all of them."
+ ],
+ [
+  "e33",
+  "Getting them out is another matter. Look how narrow the way out is. One after the other. But each of those steps is short. A big memory is slow to start, and quick to pour."
+ ],
+ [
+  "e34",
+  "Now watch it once from beginning to end, on all three cameras. Somebody wants the bit at place twenty-nine."
+ ],
+ [
+  "e35",
+  "The number is cut. Three goes to the rows, five waits for the columns. The lines are let go. Row three opens."
+ ],
+ [
+  "e36",
+  "Eight stores push eight lines, a little up, or a little down. The loops get their supply, and fall. Eight clear bits. And in the same moment, eight stores are full or empty again."
+ ],
+ [
+  "e37",
+  "Now the five. The chooser lets one through. The row shuts. The lines go back to one half, and wait. That was one bit, read."
+ ],
+ [
+  "e38",
+  "And why is a big memory slower than a small one? It's the same electricity."
+ ],
+ [
+  "e39",
+  "Look at the line. A wire has to be filled before it's high. And every door hanging on it wants a little charge too, even a shut one, because its contact sits on the wire."
+ ],
+ [
+  "e40",
+  "A longer row has more plates to lift. A longer column has more to fill, and the cell that must move it stays as tiny as before."
+ ],
+ [
+  "e41",
+  "And the bigger the grid, the further away it is, and the more gates stand in the decoder. Nobody made it slow. It's the price of being many."
+ ],
+ [
+  "e42",
+  "So a small grid of loops, right beside the adder, answers in about a billionth of a second. The big one, on chips of its own, needs some tens of billionths. And by the time the processor has the answer in its hand, it's about a hundred."
+ ],
+ [
+  "e43",
+  "Where does the rest go? On the road, and in a queue. Film twenty-two follows it there. And what a machine does about a memory that's a hundred times too slow, is film twenty."
+ ],
+ [
+  "f01",
+  "Both of these forget. But the photographs in the drawer are still there. So something can keep a bit without any supply at all. What?"
+ ],
+ [
+  "f02",
+  "Think about why the store forgot. Its charge sat behind a door, and the door leaked. So build one without a door. Put the charge where no wire goes."
+ ],
+ [
+  "f03",
+  "Here's a transistor from film two. Body, source, drain. Glass. And a plate on top."
+ ],
+ [
+  "f04",
+  "Now slip a small piece of silicon into the glass, between the plate and the channel. It touches nothing. There's glass above it, below it, and at every side. An island."
+ ],
+ [
+  "f05",
+  "Suppose there are electrons on that island. They can't leave. There's no wire, and no door. Only glass. Take the supply away, put it in a drawer. They're still there."
+ ],
+ [
+  "f06",
+  "But how did they get in, if nothing touches it? We've seen that, too. An electron is spread out like a wave. If the wall is thin enough, sometimes it turns up on the other side. Tunnelling."
+ ],
+ [
+  "f07",
+  "In film two, that was the trouble. Here, we want it. But only when we say so. So this glass is a little thicker. Left alone, almost nothing gets through in years."
+ ],
+ [
+  "f08",
+  "Now put a very strong plus on the upper plate. Not one volt. About twenty. It pulls so hard, that on the electron's side the wall gets thin. And electrons come through, up from the channel, onto the island."
+ ],
+ [
+  "f09",
+  "Take the twenty volts away. The wall is thick again. And they're caught."
+ ],
+ [
+  "f10",
+  "How do you read them? You don't touch them. You ask the transistor. The electrons on the island are minus. They push back against whatever the upper plate wants. So now it takes more voltage to open the channel."
+ ],
+ [
+  "f11",
+  "An empty island, and it opens at four tenths of a volt. A full one, at more than three. So put two volts on the plate, and look. If current flows, the island is empty. If none flows, it's full."
+ ],
+ [
+  "f12",
+  "And reading takes nothing off the island. The current runs underneath. So nothing has to be written back."
+ ],
+ [
+  "f13",
+  "This is called flash. It's what your storage is made of. The two hundred and fifty-six on the box."
+ ],
+ [
+  "f14",
+  "So why not make everything out of it? For that, look at how you get the electrons off again."
+ ],
+ [
+  "f15",
+  "You have to pull the other way. But the pull comes from the silicon underneath, and that piece of silicon is shared by a great many cells. So they're all emptied together. A whole patch, millions of bytes."
+ ],
+ [
+  "f16",
+  "Every time electrons are forced through, they do a little damage to the glass, and some get stuck in it. After some thousands of rounds, full and empty can't be told apart. The patch is worn out."
+ ],
+ [
+  "f17",
+  "And nothing in here is written one cell at a time. The drive writes a whole little group. To change one letter, it can write the changed group somewhere fresh, and remember its new place."
+ ],
+ [
+  "f18",
+  "Later, when it wants the old patch back, it has to rescue everything there that's still wanted. Only then can it wipe the patch. How a drive keeps track of all that is film thirty-two."
+ ],
+ [
+  "f19",
+  "Suppose we kept changing the same letter. Wouldn't we wear out one patch, while all the others were as good as new? We would, if it always went back to the same one. So inside, a small circuit spreads the work. Each time, it picks a patch that has been used less."
+ ],
+ [
+  "f20",
+  "Some thousands sounds like a lot. But a running total may change a billion times a second. Imagine we could change that same patch as often, and had to wipe it every time. Three thousand rounds would be gone in three millionths of a second. In fact, flash couldn't even begin to keep up."
+ ],
+ [
+  "f21",
+  "It's also far slower. Finding and reading takes about a hundred millionths of a second. That's a thousand times longer than the big memory. So flash is for keeping. It isn't for working."
+ ],
+ [
+  "f22",
+  "In return, it's cheap, and that has two reasons. You can put more than two amounts of charge on one island. Eight different amounts, and one cell keeps three bits."
+ ],
+ [
+  "f23",
+  "But eight amounts lie closer together than two. So they're mixed up sooner. More bits for each cell, fewer rounds."
+ ],
+ [
+  "f24",
+  "And you can build upwards. The channel stands on end, like a straw, and the cells sit round it, one above the other. More than three hundred layers, on some chips."
+ ],
+ [
+  "f25",
+  "In those, the island is usually not a piece of silicon any more, but a layer of insulator, that electrons get stuck in. The idea is the same. Charge, where no wire goes."
+ ],
+ [
+  "g01",
+  "There's one more kind, and it's the oldest trick of them all. If the bits will never change, why store them? Build them."
+ ],
+ [
+  "g02",
+  "Where you want a one, put a transistor at the crossing, from the column line down to ground. Where you want a zero, leave it out."
+ ],
+ [
+  "g03",
+  "But a line with no transistor is held by nobody. So we do what we did with the S-RAM. First fill every column line, and let go. Now lift one row. Where there's a transistor, the line empties to ground. Where there's none, it stays high."
+ ],
+ [
+  "g04",
+  "That's the wrong way round. So turn each answer over at the bottom, and a transistor means one."
+ ],
+ [
+  "g05",
+  "You know this already. It's the lookup table from film seven. An address goes in, and out comes what was written there. Only, it was written once, when the chip was made."
+ ],
+ [
+  "g06",
+  "That's a ROM. Read only memory. It needs no supply to remember, because nothing in there is remembered. It's shape."
+ ],
+ [
+  "g07",
+  "What's it good for, if it can never change? For the one moment when everything else is empty. The power comes on, every loop has fallen anyhow, and something must already be there. We'll need that in film nineteen. And in the next one, a small table like this will tell a machine what to do."
+ ],
+ [
+  "g08",
+  "Keep it apart from RAM. The names sound like a pair, but they aren't opposites. You can jump to any place in a ROM too. The difference is, one can be written, and the other can't."
+ ],
+ [
+  "g09",
+  "And some sellers write ROM when they mean a phone's flash storage. That's old habit. Flash can be written. Otherwise you couldn't take a picture."
+ ],
+ [
+  "h01",
+  "Now something uncomfortable. These bits are tiny. A little charge, or a small loop. What if one of them changes by itself?"
+ ],
+ [
+  "h02",
+  "It happens. A fast particle from space, or from the chip's own packaging, runs through the silicon, and leaves a trail of loose electrons. Or a cell is weak, and leaks too fast."
+ ],
+ [
+  "h03",
+  "Google once counted, in its own machines, for two and a half years. In about one machine out of three, memory had to be corrected at least once a year. Mostly, it seemed, from parts going bad, and not from space."
+ ],
+ [
+  "h04",
+  "And nothing in the bit tells you. Twenty-five has become nine. Nine is a perfectly good number."
+ ],
+ [
+  "h05",
+  "So how could you ever notice? By keeping something extra. Count the ones. In twenty-five, there are three. Now add a ninth bit, and choose it so that the count comes out even. It's a one. Four."
+ ],
+ [
+  "h06",
+  "Later, read it, and count again. The sixteen has flipped. Three ones. That's odd. Something is wrong here."
+ ],
+ [
+  "h07",
+  "That's called a parity bit. And its circuit is a row of XORs. It's our chessboard, the one that wouldn't shrink. Any single flip changes the answer."
+ ],
+ [
+  "h08",
+  "But it can't say which one flipped. And if two flip, the count is even again, and nobody notices anything. One spare bit asks one question."
+ ],
+ [
+  "h09",
+  "Could a few more spare bits say which one it was? Yes. Each asks its own question, and together the answers point at the place. Film twenty-two does it. The memory in big machines works like that all day."
+ ],
+ [
+  "i01",
+  "Now put the lid on. Loops, stores, rows, refresh, all of that stays inside. What does somebody outside have to know?"
+ ],
+ [
+  "i02",
+  "Address in. Data in. Data out. One wire that says write. And the clock, that says when. That's all."
+ ],
+ [
+  "i03",
+  "And a box like that can be put together from smaller ones, without anyone outside noticing. Take four boxes, each with a thousand and twenty-four shelves. The lower ten address wires go to all four. The upper two choose a box."
+ ],
+ [
+  "i04",
+  "When we write, only that box gets the write signal."
+ ],
+ [
+  "i05",
+  "When we read, all four answer, and a chooser lets only that box's answer through."
+ ],
+ [
+  "i06",
+  "So one long row of numbers can run through many chips. From outside, it's still one box."
+ ],
+ [
+  "i07",
+  "Read. Put a number on the address wires. A moment later, what's kept there comes out."
+ ],
+ [
+  "i08",
+  "Write. Put a number on the address wires. Put what you want kept on the data wires. Lift write. At the tick, it's kept, and whatever was there is gone."
+ ],
+ [
+  "i09",
+  "Isn't that only a register, then, with a longer name? Not quite. A register shows what it holds, all the time, on wires of its own. A place in memory is silent. You have to ask, and wait, and in the meantime you've asked nobody else."
+ ],
+ [
+  "i10",
+  "From now on, I'll draw it as shelves. Each one has its number outside, in purple. And its contents inside."
+ ],
+ [
+  "i11",
+  "How much fits on one shelf? Eight bits. A byte. We met the word when we learned to count in twos. Now it gets a place to live."
+ ],
+ [
+  "i12",
+  "But the numbers in our machine will be thirty-two wires wide. So one number takes four shelves. We give it the number of the first one. Our list starts on shelf hex forty. So its next number is on hex forty-four."
+ ],
+ [
+  "i13",
+  "Can you ask for just the byte on hex forty-one? You can. It's a shelf like any other. In our machine, we've agreed to put the eight lightest bits on the first shelf. That's where all the ones of seven are."
+ ],
+ [
+  "i14",
+  "The other three shelves hold only zeros. So asking for hex forty-one gives you zero. A number that lies across four shelves is only that number, if you take all four."
+ ],
+ [
+  "i15",
+  "Here's the whole list. Seven, three, nine, four, two. You'll see it for a long time."
+ ],
+ [
+  "i16",
+  "Let two shelves change places. The seven should go where the three is, and the three where the seven is. Copy the seven over there. Now copy the three back."
+ ],
+ [
+  "i17",
+  "What three? It's gone. A shelf holds one thing, and writing doesn't push the old one aside. It wipes it out. So first, put the three somewhere else. Then move the seven. Then bring the three."
+ ],
+ [
+  "i18",
+  "The contents have moved. The numbers on the outside haven't. They never do."
+ ],
+ [
+  "i19",
+  "And what's on a shelf that nobody has ever written? Nothing?"
+ ],
+ [
+  "i20",
+  "There's no nothing. Every cell is high or low. When the power came on, each one fell to some side. So there's a number on that shelf. It only doesn't mean anything."
+ ],
+ [
+  "i21",
+  "So whoever reads a shelf before writing to it gets a number, and no warning. You'll see programs go wrong in exactly this way."
+ ],
+ [
+  "i22",
+  "Leave just one shelf on the screen. How many numbers can you see?"
+ ],
+ [
+  "i23",
+  "Two. Hex forty, and seven. One of them says where. The other one says what."
+ ],
+ [
+  "i24",
+  "A house number tells you which door. It doesn't tell you who lives there. If somebody moves out, the number stays on the door."
+ ],
+ [
+  "i25",
+  "And where is the number of the shelf kept? Look for it. Inside is only the seven."
+ ],
+ [
+  "i26",
+  "It isn't written beside the seven anywhere in the chip. It's in the wiring. Part of that pattern opens the right row. The rest picks the right place along it. The shelf doesn't know its own number."
+ ],
+ [
+  "i27",
+  "Now bring in a register. We'll call it where. We put a number into it. Hex forty."
+ ],
+ [
+  "i28",
+  "First question. What's in this register? Hex forty. As a count, that's sixty-four."
+ ],
+ [
+  "i29",
+  "Second question. What's at the place it names? Go to the shelf. Seven."
+ ],
+ [
+  "i30",
+  "Two questions, two answers. Sixty-four, and seven. And almost every mistake comes from asking the one, and getting the other."
+ ],
+ [
+  "i31",
+  "Now let's add four. Add four to what?"
+ ],
+ [
+  "i32",
+  "Add it to the register. Hex forty becomes hex forty-four. Now look at the shelves. Not one of them has changed. But the register names a different one. Ask what's there. Three."
+ ],
+ [
+  "i33",
+  "Go back, and do the other. Add four to what's on the shelf it names. Seven becomes eleven. Now look at the register. Still hex forty. It names the same place. But something else lives there."
+ ],
+ [
+  "i34",
+  "The same plus four. Once, we took a step along the shelves. Once, we changed what's on one of them."
+ ],
+ [
+  "i35",
+  "Let's use that. Walk along the list, and add it up. The register starts at hex forty. Ask what's at the place. Seven. Step by four. Three. Ten so far. Step. Nine. Four. Two. Twenty-five."
+ ],
+ [
+  "i36",
+  "Now make the famous mistake. Add up what's in the register, and not what's at the place. Sixty-four. Then sixty-eight more. Seventy-two. Seventy-six. Eighty. Three hundred and sixty."
+ ],
+ [
+  "i37",
+  "Nothing broke. No alarm. We've added up five house numbers, and called it the number of people in the street."
+ ],
+ [
+  "i38",
+  "And one step too many? The register says hex fifty-four. That's a shelf too. It isn't on our list, but the memory doesn't know about our list. It hands over whatever is there. And the total is ruined."
+ ],
+ [
+  "i39",
+  "Who does know where the list ends, then? Only whoever is counting. Nothing on the shelves says, last one."
+ ],
+ [
+  "i40",
+  "And now two registers. Copy the hex forty into a second one. Have we got two sevens?"
+ ],
+ [
+  "i41",
+  "No. We have one seven, and two notes that say where it is. Change the shelf through the first note, to twelve. Now ask through the second one. Twelve."
+ ],
+ [
+  "i42",
+  "Copy the contents instead, onto another shelf. Now there really are two sevens. Change one, and the other doesn't care."
+ ],
+ [
+  "i43",
+  "So copying where something is, and copying the thing, aren't the same. When you send somebody a link to a page, you've sent a hex forty. When you send the page, you've sent the seven."
+ ],
+ [
+  "i44",
+  "But how does the machine know that this hex forty is an address, and not the number sixty-four? It doesn't. We had that in film nine. The pattern has no meaning of its own. It could be the at sign."
+ ],
+ [
+  "i45",
+  "It becomes an address, in the moment when somebody puts it on the address wires. That's all it takes."
+ ],
+ [
+  "i46",
+  "So from here on, there's one rule for every picture. Purple says where. This colour says what. And if you're ever lost, ask the two questions. What's in it? And what's at the place it names?"
+ ],
+ [
+  "j01",
+  "How many shelves are there? We need some big words, and they hide a small trap."
+ ],
+ [
+  "j02",
+  "Ten address wires name one thousand and twenty-four shelves. That's nearly a thousand. So people called it a kilobyte."
+ ],
+ [
+  "j03",
+  "Ten more wires. A thousand and twenty-four times as much again. Nearly a thousand. A megabyte. A minute of music, more or less. Ten more. A gigabyte. Ten more. A terabyte."
+ ],
+ [
+  "j04",
+  "So with memory, eight giga means eight times the exact power of two. Eight billion, five hundred and eighty-nine million shelves, and some more."
+ ],
+ [
+  "j05",
+  "But giga is an ordinary word, for a billion. And that's how drives are sold. Two hundred and fifty-six billion bytes, round."
+ ],
+ [
+  "j06",
+  "Divide that by the other giga, and you get two hundred and thirty-eight. So if your computer shows less than you paid for, this is a good part of the reason. Nothing was taken. It's two people counting with one word."
+ ],
+ [
+  "j07",
+  "So careful people have a second word. The larger one is called a gibibyte. G, i, B. When it matters, I'll show it on the screen like that. In the voice, and on most boxes, it stays giga."
+ ],
+ [
+  "k01",
+  "Now we can read the box. Put everything we've built into one table."
+ ],
+ [
+  "k02",
+  "A register. A bit is a loop, and all its doors. Twenty-six transistors. The answer is there within the tick."
+ ],
+ [
+  "k03",
+  "S-RAM. A loop, and two doors. Six. About a billionth of a second, if it's small and near."
+ ],
+ [
+  "k04",
+  "D-RAM. A store, and one door. One. About a hundred billionths, there and back. Has to be reminded."
+ ],
+ [
+  "k05",
+  "Flash. An island. One transistor for two, three or four bits. About a hundred millionths. Keeps for years. Wears out."
+ ],
+ [
+  "k06",
+  "Read it downwards. Every row is cheaper than the one above it, and slower. In December twenty twenty-six, the difference in the traders' prices was enormous. For the same amount of memory, the flash came out much cheaper. These prices go up and down."
+ ],
+ [
+  "k07",
+  "Quick and dear. Slow and cheap. Nobody has built the one that's quick, and cheap, and keeps. If somebody does, half of this film is history."
+ ],
+ [
+  "k08",
+  "So a computer has both. One to work in, and one to keep things in. The words for that are memory, and storage."
+ ],
+ [
+  "k09",
+  "Follow one photograph. It rests on flash. You open it. Its bytes are copied into D-RAM. Now there's room to keep the whole picture handy. But even that memory is a long way from the adder."
+ ],
+ [
+  "k10",
+  "So the piece that's being worked on is copied again, into S-RAM beside the processor. And the few numbers for one dot, into registers."
+ ],
+ [
+  "k11",
+  "You make it brighter. The registers change. The copy in memory changes. And the one on flash? Still the old one."
+ ],
+ [
+  "k12",
+  "Now pull the plug. The register's row goes dark. S-RAM's goes dark. D-RAM's goes dark. All gone. Three of the four, and flash is left. Plug it in. There's your photograph. The dark one."
+ ],
+ [
+  "k13",
+  "So that's what saving is for. It copies from the thing that forgets to the thing that keeps. How that really works, and what happens if the plug goes in the middle of it, has a film of its own."
+ ],
+ [
+  "k14",
+  "Take a real one. A MacBook Air from twenty twenty, with the chip called M one. Its four fast processors share twelve megabytes of S-RAM. Then come eight gigabytes of D-RAM. And two hundred and fifty-six gigabytes of flash, if you chose that size."
+ ],
+ [
+  "k15",
+  "From the first to the second, about seven hundred times more. From the second to the third, thirty times. Your own phone or laptop has other numbers. But it has the same three kinds, in the same order."
+ ],
+ [
+  "k16",
+  "So that's how billions of bits are kept. A loop, a store, an island. And that's how one is found. A number, cut in two, a row and a column."
+ ],
+ [
+  "k17",
+  "But look at our rack. There's a list on it. Seven, three, nine, four, two. And it lies there. A memory answers, if you ask it. It never does anything by itself."
+ ],
+ [
+  "k18",
+  "In the last film, we set each number on switches, and pressed a button. Now they're on shelves. Somebody has to say hex forty. Then hex forty-four. Somebody has to say, now add. And, that was the last one, stop."
+ ],
+ [
+  "k19",
+  "Could that somebody be a circuit?"
+ ]
+]
