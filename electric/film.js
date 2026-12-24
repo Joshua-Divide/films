@@ -1,0 +1,1 @@
+import{Engine}from"../charge/night.js";import{stage}from"../stage.js";import*as one from"../charge/film.js";import*as two from"../switch-v2/film.js";const tex=[];function build(eng,V){const st=stage(V);one.scenes(st);two.scenes(st);return st.film()}export{Engine,build,tex};
