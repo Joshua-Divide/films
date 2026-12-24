@@ -1,0 +1,934 @@
+[
+ [
+  "a01",
+  "Here's a very small program, from a Windows laptop. Take a seven. Take a three. Add them. It's twelve bytes long, and it says ten."
+ ],
+ [
+  "a02",
+  "Copy it onto a phone. Every byte arrives, and every byte is right."
+ ],
+ [
+  "a03",
+  "Now point the phone's program counter at the first of them. And nothing. No ten. No wrong answer either. It says, that isn't an instruction."
+ ],
+ [
+  "a04",
+  "Why? It has an adder. It has registers. It adds sevens and threes all day long."
+ ],
+ [
+  "a05",
+  "Here is what the phone wanted to hear, for the same little job. Also twelve bytes. And not one line looks the same."
+ ],
+ [
+  "a06",
+  "So let's try it the other way round. Put the phone's twelve bytes on the laptop. This time, nobody refuses."
+ ],
+ [
+  "a07",
+  "It cuts them its own way. Two bytes, then four, then four, then two."
+ ],
+ [
+  "a07b",
+  "The first two say, count down, and perhaps jump. But the jump goes nowhere further."
+ ],
+ [
+  "a07c",
+  "Then, twice, add a kept carry to a number on a shelf. And then, add a whole register to a shelf."
+ ],
+ [
+  "a08",
+  "No seven. No three. And which shelves? That depends on what happened to be in its registers. It may be refused halfway. Or it may spoil a number that belongs to somebody."
+ ],
+ [
+  "a09",
+  "So we were lucky the first time. Being refused is the good case. The patterns aren't damaged, and neither processor is broken. They've been told that different patterns mean different things. Told by whom?"
+ ],
+ [
+  "a10",
+  "Last time we built the machine, and we wrote its lines. We knew what each one would do, because we'd laid the wires ourselves."
+ ],
+ [
+  "a10b",
+  "But say I give you the machine with its lid closed. You can't see a single wire. Now write a program for it. What would you have to know?"
+ ],
+ [
+  "a11",
+  "Which places can hold a number. Which orders there are. How each one is spelled, down to the last wire. And what has changed when it's done."
+ ],
+ [
+  "a12",
+  "Nothing more than that. Now turn it round. Somebody builds a new machine. They've never seen your program. Perhaps it isn't even written yet. If their machine does what the sheet says, your program will run on it."
+ ],
+ [
+  "a13",
+  "Try it with three. One that needs a tick for each instruction, like ours. One with a single column of an adder, used thirty-two times for one sum. And one with four ALUs side by side. The same forty bytes for all three. Twenty-five, twenty-five, twenty-five."
+ ],
+ [
+  "a14",
+  "And if one of them cheats a little? It keeps the sum in the wrong register, or it leaves out one instruction, because hardly anybody uses it. Then it isn't a bad chip of this kind. It's a chip of another kind. Nobody's program is safe on it."
+ ],
+ [
+  "a15",
+  "So there are two groups, those who build processors, and those who write programs. Most of them never meet. This sheet is what stands between them. It's a contract. Its proper name is an instruction set."
+ ],
+ [
+  "a16",
+  "We've had this before, with one gate. Two wires in, one out, lid closed. This is that lid, round a whole processor."
+ ],
+ [
+  "a17",
+  "And look at what the sheet leaves out. It doesn't say how long an instruction takes. It doesn't say how many transistors do it, or in what way."
+ ],
+ [
+  "a18",
+  "Why leave out the time? Wouldn't you want to know? Say it promised, exactly three ticks. Then somebody finds a way to finish in one. And it would have to stand and wait for the other two, only to keep its word. What isn't promised is free to get better."
+ ],
+ [
+  "a19",
+  "There are several such sheets in the world. We'll read a small, real one, from the first line to the last thing we need. It's called RISC-V. The V is a Roman five. It was begun at Berkeley in twenty ten, and anybody may build a chip that keeps it."
+ ],
+ [
+  "a20",
+  "We take one small, complete starting point. RV for the name. Thirty-two, for the width of its numbers. I for integer, whole numbers."
+ ],
+ [
+  "b01",
+  "The first word on the sheet is places. And there's a place we haven't questioned. Why does a processor need registers? Memory has billions of shelves already."
+ ],
+ [
+  "b02",
+  "Let's try without. Add this shelf to that shelf, and put the answer on a third."
+ ],
+ [
+  "b03",
+  "Now spell it. An address is thirty-two wires. Three addresses, ninety-six wires. And we haven't even said the word add."
+ ],
+ [
+  "b04",
+  "With registers it's different. There are thirty-two of them. To name one of thirty-two, five wires are enough. Three names, fifteen wires. The whole order fits into thirty-two, and seventeen are left to say what to do."
+ ],
+ [
+  "b05",
+  "And they're close. Memory is large, its lines are long, and long lines fill slowly. Thirty-two registers can sit right beside the ALU."
+ ],
+ [
+  "b06",
+  "How much does that save? Let's keep our total on its shelf the whole time, instead of in a register. And count only the trips for numbers. The orders have to be fetched either way."
+ ],
+ [
+  "b07",
+  "First, put a zero on that shelf. One trip."
+ ],
+ [
+  "b07b",
+  "Then for every number, bring the number, bring the total, put the new total back. Three trips, five times. Sixteen in all, and the answer's twenty-five."
+ ],
+ [
+  "b08",
+  "With the total in a register, it's six. Five for the numbers, and one at the end."
+ ],
+ [
+  "b09",
+  "That's the whole idea. Shelves are for keeping. Registers are for working. You bring something close, you work on it as often as you like, and you put it back once."
+ ],
+ [
+  "b10",
+  "Then why not a thousand of them? Because then a name takes ten wires. Three names, thirty. Two wires left for the order. And a larger bank is a slower one. Thirty-two is a bargain."
+ ],
+ [
+  "b11",
+  "Here's the cabinet. Thirty-two drawers. In each, thirty-two flip-flops in a row. This one is register five. We write, x five."
+ ],
+ [
+  "b12",
+  "Oh dear, another x. In the films about gates, X was a wire. In front of a hex number, there's a zero and an x, and it only means, hex follows. And here, x five is a drawer. Three things, one poor letter."
+ ],
+ [
+  "b13",
+  "And register five isn't shelf five. Look into both. In the drawer, there's hex forty, the place where our list begins. On shelf number five, there's a byte of our program."
+ ],
+ [
+  "b14",
+  "One drawer is odd. Number zero. Write a nine into it. The instruction is carried out. Nothing complains. Now read it. Zero."
+ ],
+ [
+  "b15",
+  "It has no flip-flops at all. Why waste a drawer on that? Because it does so much work. Remember \"nothing, plus five, into left\"? There's our nothing. It's register zero."
+ ],
+ [
+  "b16",
+  "You want to copy a drawer into another? There's no order for that. Add zero to it. Seven plus zero, into x six."
+ ],
+ [
+  "b17",
+  "You want to swap two of them? A drawer holds one number, so you need a third, to put one down in. Copy, copy, copy. Three instructions."
+ ],
+ [
+  "b18",
+  "You want to know whether something is zero? Compare it with x zero. You don't need a result? Send it to x zero, and it's gone."
+ ],
+ [
+  "b19",
+  "So the places are thirty-two drawers, the shelves, and one more. The program counter. It has no number, and no ordinary instruction can name it. Only those that change where we go."
+ ],
+ [
+  "c01",
+  "Second word. Orders. How many would you expect? For a machine that can play a film, show a map, and lose to you at chess? Ten thousand?"
+ ],
+ [
+  "c02",
+  "Forty. And they lie in three regions."
+ ],
+ [
+  "c03",
+  "The first region works something out. Its numbers are in drawers, or written in the instruction itself. The answer goes into a drawer. It never touches a shelf."
+ ],
+ [
+  "c04",
+  "We already have one that lives here. Add. Two registers in, one out. We write, add, then where the answer goes, then the two that are added."
+ ],
+ [
+  "c05",
+  "And its twin, addi. The i is for immediate. The second number doesn't come from a drawer. It's written in the instruction itself."
+ ],
+ [
+  "c06",
+  "Set them side by side. Add, x four, takes whatever is in drawer four. Add, i, four, adds a four."
+ ],
+ [
+  "c06b",
+  "Say there's a ninety in the drawer. Ten and ninety, a hundred. Ten and four, fourteen."
+ ],
+ [
+  "c07",
+  "The second region carries. Lw, load word, brings a number from the shelves into a drawer. Sw, store word, takes one from a drawer to the shelves. Nobody else on this map can reach a shelf."
+ ],
+ [
+  "c08",
+  "Couldn't an add reach over there by itself? On some sheets it can. Here somebody decided, one instruction, one job. You need a few more of them, and each is easy to build. We'll be glad about that in the next film."
+ ],
+ [
+  "c09",
+  "The third region changes where we go. Bne, branch if not equal. Bge, branch if greater or equal. They ask, and jump if the answer is yes. And jal, that always jumps."
+ ],
+ [
+  "c10",
+  "But I want to ask, is it less or equal? There's no such branch, not even among the grey ones. It isn't needed. Is three less or equal to seven? That's, is seven greater or equal to three. The same instruction, with its two registers swapped."
+ ],
+ [
+  "c11",
+  "Why jal, and not simply jump? It's short for jump, and link. It also writes down where we'd have gone if we hadn't jumped. The line right after it. We'll see it do that in the next film, and need it in film eighteen."
+ ],
+ [
+  "c12",
+  "Let's see how they share the work. SUM has ten lines. Six of them work something out. Two carry. Two change where we go."
+ ],
+ [
+  "c13",
+  "And when it runs, those in the loop count five times. Then it's eighteen, six and six. More than half of all that a program does here is adding. And the thing it wants to add up is only five numbers."
+ ],
+ [
+  "c14",
+  "Seven words. With those we can write SUM and LARGEST. All the other places on the map stay grey for now. But they have names, and you can guess most of them. Beside add lies subtract. Then AND, OR, XOR, the shifts, and smaller."
+ ],
+ [
+  "c15",
+  "They're the settings of film nine's ALU. In the next film we'll build a machine for our seven, and see how many of the grey ones come for nothing."
+ ],
+ [
+  "c16",
+  "And three don't fit in any region. One of them knocks on a door, and asks another program for help. That one will be important, in film twenty-four."
+ ],
+ [
+  "c17",
+  "Beyond the edge of the map, there are add-on sheets. M can multiply. V does the same thing to many numbers at once. A chip may keep them or not. But it has to say so."
+ ],
+ [
+  "c18",
+  "Look at what isn't there. No multiply, on our sheet. No print. No \"find the largest\". Not even stop. How can that be enough for everything?"
+ ],
+ [
+  "c19",
+  "You've seen it. \"Find the largest\" was a branch and an add. \"Stop\" was a jump to itself. Small orders can be put together in ways that nobody planned. A big order can only do what it was made for."
+ ],
+ [
+  "d01",
+  "Before we write, there's a small matter of the shelves. A drawer holds thirty-two wires. A shelf holds eight. So one number needs four shelves."
+ ],
+ [
+  "d02",
+  "Four bytes that belong together are called a word. It has nothing to do with language. That's why the list goes up in fours."
+ ],
+ [
+  "d03",
+  "But in which order do the four go? Take a thousand. In hex, that's three, E eight. As four bytes, zero, zero, three, E eight."
+ ],
+ [
+  "d04",
+  "You could begin with the large end, as we write. Or with the small end. Our machine puts the lowest byte on the lowest shelf. E eight first. Then three, zero, zero."
+ ],
+ [
+  "d05",
+  "That looks backwards. Why would anybody do that? Honestly, either way works. This one has a small charm. The byte worth ones is always at the word's own address, however long the number is."
+ ],
+ [
+  "d06",
+  "What matters is that both sides agree. Say one program writes a thousand like this, and another reads it with the large end first. E eight, zero three, zero, zero. Nearly four billion."
+ ],
+ [
+  "d07",
+  "No wire failed. Everybody did their job. They only had two different ideas of the order. So it has to be written down."
+ ],
+ [
+  "d07b",
+  "RISC-V lets the maker of a machine choose, for numbers. Nearly all choose as we do. Lowest byte, lowest shelf. The word for it is little-endian. Your laptop and your phone do it this way, too."
+ ],
+ [
+  "d08",
+  "And our instructions lie there in the same way. For those, the sheet leaves no choice. They're four bytes long, too. The first line of SUM, zero four, zero zero, zero two, ninety-three, lies on the shelves as ninety-three, zero two, zero zero, zero four."
+ ],
+ [
+  "d09",
+  "Now what if the address is a little off? Load a word, not from hex forty, but from forty-one. What are the next four bytes?"
+ ],
+ [
+  "d10",
+  "Three from the seven, all zero. And one from the three. Lowest first. So the three ends up at the top. Fifty million, three hundred and thirty-one thousand, six hundred and forty-eight. Nobody ever wrote that number."
+ ],
+ [
+  "d11",
+  "Now suppose SUM made that slip at every number. It walks on by one, instead of four. It's the most natural mistake there is. The next number, so, plus one."
+ ],
+ [
+  "d12",
+  "Seven. Then that enormous one."
+ ],
+ [
+  "d12b",
+  "Then two more of the kind, as the three slides down through the bytes. And only now, the three itself. Five numbers, and the list has hardly begun."
+ ],
+ [
+  "d12c",
+  "The total says fifty million, five hundred and twenty-nine thousand and thirty-four."
+ ],
+ [
+  "d13",
+  "Is that allowed? The sheet is careful here. Say those four shelves are there, and you may read them."
+ ],
+ [
+  "d13b",
+  "Then a load that begins at a multiple of four is never refused for where it stands. Begin anywhere else, and it's left to those who build the machine. One may do it, with two trips to the shelves. One may refuse."
+ ],
+ [
+  "d14",
+  "Ours will refuse, once it's finished. That's film nineteen. Until then we keep to multiples of four. For instructions, there's no choice at all. The counter has to stand on a multiple of four. Always."
+ ],
+ [
+  "e01",
+  "Now let's write. On the left, SUM as we had it, in plain lines. On the right, a blank page."
+ ],
+ [
+  "e02",
+  "Last time, we had paper labels on the registers. Where, left, total, fresh. The sheet doesn't know those. So choose drawers. Five for where. Six for how many are left. Seven for the total. Twenty-eight for the one that's just come in."
+ ],
+ [
+  "e03",
+  "Why such numbers? For our machine, any would do, except zero. There's a custom about who uses which, and film eighteen has the reason for it. We follow it from the start."
+ ],
+ [
+  "e04",
+  "Nothing plus hex forty, into where. Addi, x five, x zero, hex forty."
+ ],
+ [
+  "e05",
+  "Read it from the word. Add a constant. Into x five. From x zero. The constant is hex forty. The answer's place always comes first."
+ ],
+ [
+  "e06",
+  "Five into x six. Zero into x seven. Do we need that one? Wouldn't an empty drawer be zero anyway? No. It wakes with something. Leave the line out, and the total starts from rubbish."
+ ],
+ [
+  "e07",
+  "Now the load. Lw, x twenty-eight, zero, and then x five in brackets."
+ ],
+ [
+  "e08",
+  "Those brackets are where people get lost. So, slowly. What's in x five? Hex forty. What's on the shelf called hex forty? Seven. The brackets say, go to the place that x five names."
+ ],
+ [
+  "e09",
+  "Say we muddle those two questions up. We don't bring what's on the shelf. We copy what's in x five itself. That's another instruction, an add with zero."
+ ],
+ [
+  "e09b",
+  "It runs. No alarm. And at the end, it says three hundred and sixty. We've seen that number before."
+ ],
+ [
+  "e10",
+  "It's sixty-four, and sixty-eight, and seventy-two, and seventy-six, and eighty. It's film eleven's wrong total. The house numbers, and not what lives there. That's all the brackets do. They go in."
+ ],
+ [
+  "e11",
+  "And the zero in front? That's a small step to the side. Zero further. With a four there, it would be the next number."
+ ],
+ [
+  "e12",
+  "Add. X seven becomes x seven, plus x twenty-eight. At school, that would be nonsense. Something can't be itself plus seven. But this isn't a statement. It's an order. The old one goes out, and at the tick the new one comes in."
+ ],
+ [
+  "e13",
+  "Where moves on by four. And one fewer is left. There's no \"take away a constant\" on the map. It isn't needed. Add minus one."
+ ],
+ [
+  "e14",
+  "Don't confuse that four with the list. Four was added to where. The seven on its shelf is still a seven. We've only moved to the next one."
+ ],
+ [
+  "e15",
+  "Now the question. Bne, x six, x zero, loop. If x six isn't equal to zero, go to loop."
+ ],
+ [
+  "e16",
+  "Loop? That isn't on the sheet. It's only a flag, that we've stuck on a line, so we can talk about it. It means hex C. On the shelves, there'll be no word loop. Only a number that says how far."
+ ],
+ [
+  "e17",
+  "Store. Sw, x seven, to hex fifty-four, plus x zero. Careful. This one reads the other way. Here, the first register isn't where something goes. It's where it comes from."
+ ],
+ [
+  "e18",
+  "And why x zero in the brackets? Because a load or store always adds a register and a constant. If we want a fixed place, we add it to nothing."
+ ],
+ [
+  "e19",
+  "And the last. Jal, x zero, end. Jump, to itself. And the note? It would say hex twenty-eight. But we've told it to put the note into x zero. So it's gone."
+ ],
+ [
+  "e20",
+  "There it is. Ten lines, in words that a real chip would take."
+ ],
+ [
+  "e21",
+  "What does the sheet promise about one of them? Take the add. Afterwards, x seven holds the sum. The counter is four further."
+ ],
+ [
+  "e21b",
+  "And then the most precious line of the whole contract. Nothing else has changed."
+ ],
+ [
+  "e22",
+  "Why is that precious? Because it lets you think about one line at a time. If an add might secretly touch a sixth drawer, you could never be sure of anything."
+ ],
+ [
+  "e23",
+  "But don't believe me. Let's be the machine. Four drawers. The shelves. And an arrow for the counter."
+ ],
+ [
+  "e24",
+  "Hex forty into where. Five left. Total, zero."
+ ],
+ [
+  "e24b",
+  "Load. Seven. Add. Seven. Where, hex forty-four. Four left."
+ ],
+ [
+  "e24c",
+  "Is four different from zero? Yes. Back."
+ ],
+ [
+  "e25",
+  "Load. Three. Add. Ten."
+ ],
+ [
+  "e25b",
+  "Hex forty-eight. Three left. Back."
+ ],
+ [
+  "e26",
+  "Stop for a moment, in the middle of it. Say somebody walks in now, and has seen nothing of what we did. They look at the four drawers, the shelves, and the arrow. Could they go on?"
+ ],
+ [
+  "e27",
+  "And how do they know what x five means? They don't have to. It holds forty-eight hex, the next line will load from it, and that's enough. Even our labels were only for us."
+ ],
+ [
+  "e28",
+  "Yes. Everything that matters is in there. The past isn't kept anywhere else. Remember that. One day we'll want to stop a program halfway, let another one run, and then carry on as if nothing had happened. That's film twenty-four."
+ ],
+ [
+  "e29",
+  "Nine. Nineteen. Hex four C, two left."
+ ],
+ [
+  "e29b",
+  "Four. Twenty-three. Hex fifty, one left."
+ ],
+ [
+  "e29c",
+  "Two. Twenty-five. Hex fifty-four, zero left."
+ ],
+ [
+  "e30",
+  "Is zero different from zero? No. So we don't go back. Store. And stand still."
+ ],
+ [
+  "e31",
+  "Three at the start. Five rounds of five. One to store, one to stand still. Thirty instructions carried out, and ten written."
+ ],
+ [
+  "e32",
+  "And another list, somewhere else, with three numbers in it? Eight lines stay exactly as they are. Only the two that say where, and how many, get other numbers."
+ ],
+ [
+  "f01",
+  "Now we want to say, if. If this one is larger, keep it. Look over the map. There's no if."
+ ],
+ [
+  "f02",
+  "There's only, ask, and maybe jump. So how do you make a sentence like that out of a jump?"
+ ],
+ [
+  "f03",
+  "Turn the question round. If it's larger, keep it. That's the same as, if it's not larger, skip the line that keeps it."
+ ],
+ [
+  "f04",
+  "Not larger. So what we have is greater, or equal. That's bge. If x seven is at least x twenty-eight, go to skip. And the line in between copies the new one. Add, x seven, x twenty-eight, x zero."
+ ],
+ [
+  "f05",
+  "Run it. Zero against seven. Not at least. So no jump. Copy."
+ ],
+ [
+  "f05b",
+  "Seven against three. At least. Jump. The copy is passed over."
+ ],
+ [
+  "f06",
+  "Nine, copy. Four, jump. Two, jump."
+ ],
+ [
+  "f06b",
+  "Store nine. And stand still. Thirty-two instructions."
+ ],
+ [
+  "f07",
+  "And if two things have to be true? Say we want to know how many are larger than two, and smaller than eight. That's two questions. Put one after the other. If two is at least the number, skip. If the number is at least eight, skip. Whoever gets past both is counted."
+ ],
+ [
+  "f08",
+  "Seven gets past both. Three does, too."
+ ],
+ [
+  "f08b",
+  "Nine stops at the second. Four gets past. Two stops at the first. Three."
+ ],
+ [
+  "f09",
+  "Two questions, one after the other. That's all an \"and\" is. Now put LARGEST back on the shelves. There's a trap in it, of one letter."
+ ],
+ [
+  "f10",
+  "There's a bgeu, too. U for unsigned, plain counts. Say the list has a minus three. As a plain count, that's more than four billion."
+ ],
+ [
+  "f11",
+  "Bge asks, is nine at least minus three? Yes, skip. Bgeu asks, is nine at least four billion? No. And the minus three is kept as the largest. The wires don't know which of the two they mean. The instruction has to say it."
+ ],
+ [
+  "f12",
+  "Last time, this plan had a hole. If every number was below zero, it said zero, and there's no zero on the list. Can you mend it now? Don't begin with zero. Begin with the first number itself. One line changes. Load into x seven, from the place in x five."
+ ],
+ [
+  "f13",
+  "And if there's an otherwise? If this, do one thing, otherwise do another. Say we want the larger of two numbers, x five and x six. If x five is at least x six, take x five. Otherwise, take x six."
+ ],
+ [
+  "f14",
+  "Write both. First the branch. Then the \"otherwise\" part. Then the other one."
+ ],
+ [
+  "f14b",
+  "And run it with three and seven. No jump. Take x six. Seven. Good. And then the arrow walks on, into the other part. Take x five. Three. Wrong."
+ ],
+ [
+  "f15",
+  "Of course. The counter only knows, next. So after the first part, there has to be a jump over the second. Now each road leaves out the other."
+ ],
+ [
+  "f16",
+  "And while? While there's something left, do this. That's a question, and an arrow back. We have that already. It's our loop."
+ ],
+ [
+  "f17",
+  "Or almost. Try SUM on an empty list. Zero numbers. Watch x six."
+ ],
+ [
+  "f18",
+  "It loads anyway. It adds whatever lies there. Then one fewer. Minus one."
+ ],
+ [
+  "f18b",
+  "Is minus one different from zero? Yes. Back. Minus two. Minus three. Minus four."
+ ],
+ [
+  "f19",
+  "When would the count itself get back to zero? It has to come all the way round, through thirty-two wires. After more than four billion rounds. And that's only if the machine lets it go on reading shelves that nobody ever built."
+ ],
+ [
+  "f20",
+  "Did the machine fail? No. Every single instruction did what it promised. Our plan was wrong. It does the work first, and asks afterwards. The question is at the bottom."
+ ],
+ [
+  "f21",
+  "So put a question at the top, before the first load. If zero is at least x six, there's nothing to do. Go to done, and store."
+ ],
+ [
+  "f22",
+  "Nothing on the list, zero on the shelf. Five on the list, twenty-five."
+ ],
+ [
+  "f23",
+  "If. Otherwise. While. Every language has those words. And underneath there's never anything but this. A question, turned round if need be, and an arrow."
+ ],
+ [
+  "g01",
+  "These are all still words. And words can't lie on a shelf. So take one. Add, x five, x six, x seven."
+ ],
+ [
+  "g02",
+  "On the shelf, it's this. Thirty-two wires."
+ ],
+ [
+  "g03",
+  "What is that? Read it as a count. Seven million, five hundred and thirty-seven thousand, three hundred and thirty-one."
+ ],
+ [
+  "g04",
+  "Read the last three bytes as a colour. In hex, seventy-three for red, zero two for green, B three for blue. That's a purple."
+ ],
+ [
+  "g05",
+  "And read it as an order? For that, you need a knife. And the sheet says where to cut."
+ ],
+ [
+  "g06",
+  "Six pieces. Seven wires, five, five, three, five, and seven. Each is called a field. And look, the cuts go right through our hex digits. The digits are fours, and the fields aren't. That's why you can't see it in the hex."
+ ],
+ [
+  "g07",
+  "Start at the right. Seven wires. What kind is it? Zero, one, one, zero, zero, one, one. That's the kind that works something out, from two registers."
+ ],
+ [
+  "g08",
+  "Who chose that? Is there something add-like about it? No. People sat down and agreed on it, as they did with sixty-five for A."
+ ],
+ [
+  "g09",
+  "This field is called the opcode. Operation code. Every machine looks here first, because it says what the other fields are."
+ ],
+ [
+  "g10",
+  "Next to it, five wires. Zero, zero, one, zero, one. Five. That's where the answer goes. Drawer five."
+ ],
+ [
+  "g11",
+  "Then three. Zero, zero, zero. Which variant of its kind? Zero is add. Four would be XOR. Seven, AND. We'll call it the variant field."
+ ],
+ [
+  "g12",
+  "Then five, and five. Zero, zero, one, one, zero is six. Zero, zero, one, one, one is seven."
+ ],
+ [
+  "g12b",
+  "These are the two registers to read. The first number is the one on the right."
+ ],
+ [
+  "g13",
+  "And seven more on the left, all zero. What for? Raise the second one, and leave everything else."
+ ],
+ [
+  "g14",
+  "Now it's subtract. Seven and three in the drawers. Before, ten. Now, four. Film nine did it with one wire. Turn the second number over, and put a one in at the first column. For this kind of instruction, our raised wire decides whether that one goes up."
+ ],
+ [
+  "g15",
+  "Then why not run it straight to the adder? Because in another kind, that same wire is part of a number. Add minus one, to count down. There it's high, and we still want to add. So somebody has to look at the kind first."
+ ],
+ [
+  "g16",
+  "Now cut another one. The load, from our loop. Zero, zero, zero, two, A, E, zero, three."
+ ],
+ [
+  "g16b",
+  "The opcode says load. Into twenty-eight. The variant is two, and that means a whole word. From the place in five. And on the left, twelve zeros. That's the small step to the side."
+ ],
+ [
+  "g17",
+  "And see how much hangs on a single wire. Put our first add back. Here are the five that say where the answer goes. Turn over the last one. Zero, zero, one, zero, zero. Now the answer lands in drawer four, and in five there's something old."
+ ],
+ [
+  "g18",
+  "Put it back once more. This time, turn over one wire in the opcode. The third from the left. Then nothing's left of the adding. It's a store. It puts a byte of x seven on some shelf that nobody meant."
+ ],
+ [
+  "g19",
+  "And most patterns are nobody's. Thirty-two zeros aren't an instruction on this sheet. That's on purpose. Empty shelves are mostly zeros, and nobody wants to obey an empty shelf. What a machine should do when it meets such a pattern, we'll ask while we build it."
+ ],
+ [
+  "g20",
+  "One wire, one flipped bit, and it's a different order. Nobody would raise an alarm. You see why a memory might like to have a ninth bit."
+ ],
+ [
+  "g21",
+  "A count, a colour, an order. Three readers, one pattern. And the order was only an order because the counter pointed at it."
+ ],
+ [
+  "h01",
+  "Reading is one thing. Let's write. Our little job from the beginning. Seven, three, add. But for our own sheet."
+ ],
+ [
+  "h02",
+  "Seven into x five. That's addi, x five, x zero, seven. What do we have to fill in? An opcode. Where to. The variant. One register to read. But there's no second register. There's a constant."
+ ],
+ [
+  "h03",
+  "Could it sit there, where the second register's name would be? Five wires. A seven fits in easily. A sixty-four doesn't. But this order doesn't need the seven wires to the left of that, either."
+ ],
+ [
+  "h04",
+  "So for this kind, those two pieces are melted together. Seven and five. Twelve wires, for a number."
+ ],
+ [
+  "h05",
+  "Now fill, from the right. Opcode, a constant, zero zero one, zero zero one one. Into five. Variant, zero. From register zero. And the seven, on twelve wires."
+ ],
+ [
+  "h06",
+  "Close it up, and cut it in fours, for hex. Zero, zero, seven, zero, zero, two, nine, three. Our first instruction."
+ ],
+ [
+  "h07",
+  "The second one is nearly the same. A three, and drawer six."
+ ],
+ [
+  "h08",
+  "And the third is the one we've cut open, with other drawers. Into seven, from five and six."
+ ],
+ [
+  "h09",
+  "Now onto the shelves, lowest byte first. Counter to zero. Tick, seven. Tick, three. Tick, ten."
+ ],
+ [
+  "h10",
+  "Twelve bytes. This time, we know every wire in them. The first programmers did it like this, with a pencil."
+ ],
+ [
+  "h11",
+  "Now a harder one. The store. Sw, x seven, hex fifty-four, x zero. It reads two registers. And it has a constant, too. But all the fields are taken."
+ ],
+ [
+  "h12",
+  "Not all of them. A store puts nothing into a drawer. So the \"into\" field is free. Five wires here. And the seven on the left. Twelve."
+ ],
+ [
+  "h13",
+  "So the constant is cut in two. One piece goes here, and the other one there."
+ ],
+ [
+  "h14",
+  "Why so untidy? Couldn't we push the registers along a bit, and keep the constant whole?"
+ ],
+ [
+  "h15",
+  "Lay the kinds over each other. Two registers. A constant. A store. A branch. Whenever an order names a first drawer, the name is here. Whenever it names a second, the name is here. They never move. Not by one wire."
+ ],
+ [
+  "h16",
+  "It's for whoever builds the machine. An instruction arrives. If the names are always on the same wires, those wires can run straight to the drawers. Both numbers can already be on their way, while the machine is still finding out what kind it is."
+ ],
+ [
+  "h17",
+  "And if there is no second name, only a piece of a constant? Then some drawer opens for nothing, and nobody takes what's in it. That costs no time at all."
+ ],
+ [
+  "h18",
+  "In the tidier version, it would have to find out first, then choose, and only then go and fetch. Every instruction would pay for that. This way, the constant is a little ugly, once, on paper."
+ ],
+ [
+  "h19",
+  "We'll cash that in when we build it. And now the ugliest of all. The branch at the end of our loop. Bne, x six, x zero, loop."
+ ],
+ [
+  "h20",
+  "Opcode, branch. Variant one, not equal. Registers, six and zero. And the two pale pieces say where to. But they don't say hex C. They say how far."
+ ],
+ [
+  "h21",
+  "From hex one C to hex C. Four instructions back. Sixteen bytes. So, minus sixteen. With its sign, and with enough reach for a longer program, the sheet writes that on thirteen wires."
+ ],
+ [
+  "h22",
+  "But count the places. Seven and five. Twelve. One too few. Well, a branch never goes an odd number of bytes. So the last wire is always zero. Why write it down? The machine can put it back itself."
+ ],
+ [
+  "h23",
+  "Ours goes by fours, so the last two are always zero. But there's an add-on sheet with orders of two bytes. So that second one is kept."
+ ],
+ [
+  "h24",
+  "Now the twelve are dealt out over the two pieces. In an odd order, so that most of them lie where a store has them."
+ ],
+ [
+  "h24b",
+  "Watch it once. You needn't learn it. And backwards, they come together again, the zero slips in at the end, and there's minus sixteen."
+ ],
+ [
+  "h25",
+  "Why a distance, and not the address? Pick up the whole program, and set it down somewhere else. A thousand hex further. Sixteen back is still sixteen back. An address would now point at the wrong shelf."
+ ],
+ [
+  "h26",
+  "And here's the other branch, from LARGEST. Set them side by side. The same opcode, to the last wire. The variant is one here, and five there. One asks, not equal? The other asks, at least?"
+ ],
+ [
+  "h27",
+  "So the opcode alone doesn't tell a machine what to do. Whoever builds one has to look at that second field, too. Keep these two in mind."
+ ],
+ [
+  "h28",
+  "And let's take one more, backwards. F, F, F, three, zero, three, one, three. What's that?"
+ ],
+ [
+  "h29",
+  "The opcode says, a constant. Into six. Variant, add. From six. And twelve ones, with a sign. Minus one. Add minus one to x six. It's a line of SUM. One fewer is left."
+ ],
+ [
+  "i01",
+  "Twelve wires for a constant, one of them the sign. So it reaches from minus two thousand and forty-eight, to two thousand and forty-seven. And if I need a million?"
+ ],
+ [
+  "i02",
+  "It doesn't go in. And it can't. The drawer has thirty-two wires, and the instruction has thirty-two wires. If they were all number, none would be left to say what to do with it."
+ ],
+ [
+  "i03",
+  "So, in two pieces. There's an instruction for that. Lui, load upper immediate. It carries twenty wires, and puts them at the top of a drawer. Underneath it writes zeros."
+ ],
+ [
+  "i04",
+  "A million in hex is F four, two forty. The upper piece is F four. In its place, that's worth nine hundred and ninety-nine thousand, four hundred and twenty-four. Then add the rest. Hex two forty. Five hundred and seventy-six."
+ ],
+ [
+  "i05",
+  "And that's how you reach shelves that are far away. Say the list doesn't lie at hex forty, but far out, at hex one, zero, zero, four, zero."
+ ],
+ [
+  "i05b",
+  "A load has only twelve wires for its step to the side. So lui puts the large part into a drawer, and the load adds the forty."
+ ],
+ [
+  "i06",
+  "Twenty and twelve. Thirty-two. So any number fits, in two goes."
+ ],
+ [
+  "i06b",
+  "But it has a trap. Try three thousand. Hex B, B, eight. On twelve wires, that's one, zero, one, one, and so on. It fits exactly. So put them straight into the field, and leave out the upper piece."
+ ],
+ [
+  "i07",
+  "Now read them the way the machine does. The first of the twelve is the sign, and it's high. In the drawer, there's minus one thousand and ninety-six."
+ ],
+ [
+  "i08",
+  "So go one too high at the top. Four thousand and ninety-six. And then add that minus one thousand and ninety-six. Three thousand."
+ ],
+ [
+  "i09",
+  "Why not have a longer instruction for long numbers? Some sheets do. The laptop's twelve bytes were five, and five, and two. But then you have to understand one instruction, to know where the next one starts. Ours are all four bytes. The counter can add four without reading a thing."
+ ],
+ [
+  "j01",
+  "Back to the phone. Now you can say what happened. The laptop's processor and the phone's keep different sheets."
+ ],
+ [
+  "j02",
+  "The one in most Windows laptops is called x eighty-six. Intel and AMD both build chips for it. Two companies, one sheet. The one in phones, and in newer Macs, is called ARM. And ours is RISC-V."
+ ],
+ [
+  "j03",
+  "How strange are the other two? Lay their orders on our map. Work something out. Carry. Change where we go. All three have the same three regions. If you know one, the others are a foreign town with the same kind of streets. We'll go there in film twenty-three."
+ ],
+ [
+  "j04",
+  "And ours is a small town. I've told you it can't multiply. And in film six I said that many chips keep the last carry, so a program can look at it. Ours keeps nothing. Those two do both."
+ ],
+ [
+  "j05",
+  "A sheet lives far longer than any chip. In nineteen sixty-four, IBM announced six computers at once, small to large, with a single sheet for all of them. Until then, a new machine often meant writing your programs again."
+ ],
+ [
+  "j06",
+  "So when somebody wants new orders, it's very tempting to add them, and keep all the old ones. Take one away, and someone has to write a lot of programs again. It does happen. ARM has chips now that no longer take its old thirty-two bit orders."
+ ],
+ [
+  "j07",
+  "X eighty-six has kept an extraordinary amount. Its thirty-two wire orders came with a chip in nineteen eighty-five. That chip had two hundred and seventy-five thousand transistors. Today's have billions. And the old program still finds its orders."
+ ],
+ [
+  "j08",
+  "And you've surely read this on a box. Sixty-four bit. Sixty-four what? It's how wide a register is. Ours have thirty-two wires. Theirs have sixty-four."
+ ],
+ [
+  "j09",
+  "Is it twice as fast? Seven and three don't get done any sooner on wider wires. And the instructions didn't get longer, either. On a sixty-four bit ARM chip, they're still four bytes."
+ ],
+ [
+  "j10",
+  "So who needed it? Think what a drawer holds before a load. An address. Thirty-two wires can name four billion, two hundred and ninety-four million, nine hundred and sixty-seven thousand, two hundred and ninety-six shelves."
+ ],
+ [
+  "j10b",
+  "Four gigabytes. There may be more memory in the box. But one program can only name that many places at a time."
+ ],
+ [
+  "j11",
+  "With sixty-four, a drawer has far more than enough room for an address. So much that real chips don't even connect all of it."
+ ],
+ [
+  "j11b",
+  "On many, forty-eight of the wires name a shelf. The upper ones aren't free to use. Many chips want them all to be copies of the highest wire that they do read. How the forty-eight are used, we'll see in film thirty."
+ ],
+ [
+  "j12",
+  "So here's half of the answer. A Windows program won't run on a phone, because its instructions are spelled for another sheet."
+ ],
+ [
+  "j13",
+  "But I've heard of laptops with an ARM chip, and they do run the old programs. They do. By translating. \"Add\", spelled like this, becomes \"add\", spelled like that. On newer Macs, a program called Rosetta does it."
+ ],
+ [
+  "j14",
+  "Then why doesn't the phone do that? Because spelling is only half. The program will also want a window, and a file, and a sound. It asks Windows for those. And on the phone, there's no Windows to ask."
+ ],
+ [
+  "j15",
+  "That's a second contract, between a program and the system around it. We'll read that one in film twenty-four."
+ ],
+ [
+  "j16",
+  "You can look up your own sheet. Open the page that describes your computer. Intel or AMD, that's x eighty-six. Apple M, or Snapdragon, that's ARM."
+ ],
+ [
+  "j17",
+  "Now don't mix up three things. The sheet says what will happen. The chip makes it happen. And the program is written in the sheet's words, and counts on both."
+ ],
+ [
+  "j18",
+  "And ours? We've a sheet, and we've a program. Ten lines, spelled down to the last wire. But when we ran it, who opened the drawers? Who moved the arrow? We did."
+ ],
+ [
+  "j19",
+  "A promise is only paper. Thirty-two wires arrive. And there's nobody in there who can read. So can we build the thing that keeps it?"
+ ]
+]
