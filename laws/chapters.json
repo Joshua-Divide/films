@@ -4,8 +4,12 @@
   "Do these two do the same?"
  ],
  [
-  "read",
-  "What a law is"
+  "loop",
+  "One whole circuit, and the short way to draw it"
+ ],
+ [
+  "eqa",
+  "What the equals sign claims"
  ],
  [
   "const",
@@ -40,7 +44,7 @@
   "What you may not do"
  ],
  [
-  "xor",
+  "xort",
   "The one that can be undone"
  ],
  [
@@ -48,7 +52,7 @@
   "A few laws carry the rest"
  ],
  [
-  "bill",
+  "litt",
   "Three jobs"
  ],
  [

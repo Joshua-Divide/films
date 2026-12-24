@@ -4,116 +4,172 @@
 "Two people are in a car. The left belt is fastened. The right one isn't. The car starts to move, and something beeps."
 ],
 [
-"who",
-"Nobody decided that just now. Three wires did. X is high when the left belt is fastened. Y, when the right one is. And Z, while the car is moving."
+"buckle",
+"Nobody decided that just now. A circuit did. Look inside the buckle. There are two plain switches, both moved by the belt. Belt in. The upper piece drops into its gap, and joins our wire to the top of a battery. The lower piece lifts out. Belt out. The upper one lifts out, and the lower one drops in. Now the same wire is joined to the bottom."
 ],
 [
-"ask",
-"So between those three wires and the beeper, there must be a circuit. It has to say, moving, and somebody isn't fastened. How do you come up with one?"
+"high",
+"The top is one volt higher than the bottom. We call the bottom ground, and count from there. So this wire is at one volt, or at zero volts. High, or low. For short, one, or zero."
+],
+[
+"volt",
+"What does that mean, one volt higher? Metal is full of electrons that can move. They push each other apart. Inside the battery, they're pulled away from the upper end, and crowded together at the lower end. So they push to get back."
+],
+[
+"voltw",
+"How hard that push is, for every bit of charge, is called the voltage. An ordinary round battery has one and a half volts. Ours has one. And any wire that's joined to one end of the battery takes on the level of that end."
+],
+[
+"wires",
+"Now give each wire a letter. X is high when the left belt is fastened. Y, when the right one is. And Z, while the car is moving."
+],
+[
+"ask2",
+"Those three wires go in. One wire comes out, to the beeper. In between, there must be a circuit that says, moving, and somebody isn't fastened. How do you come up with one?"
 ],
 [
 "inside",
 "Here's one that works. Sixteen transistors. Can you see what it does?"
 ],
 [
-"hard",
-"I can't either. It's all there, and it's no use to a person. And a laptop chip has billions of them."
+"hard2",
+"I can't either. And a laptop chip has billions of them. A billion is a thousand million. Count one every second, without ever sleeping, and a billion takes you almost thirty-two years."
 ],
 [
 "piece",
 "So cut out one small part, that does one small job. Make sure it works. Then put a shape around it, and stop looking inside."
 ],
 [
-"not",
-"Start with the smallest. X goes in. When X is low, the upper transistor conducts, and the output is joined to one volt. When X is high, the lower one conducts, and the output is joined to ground."
+"open",
+"But we never close a shape before we've opened it, and seen everything in it."
 ],
 [
-"notcase",
-"Zero gives one. One gives zero. Two cases, and there are no others."
+"job",
+"Start with the smallest job. This wire says one when the belt is in. We want another wire, that says one when the belt is out. The opposite."
 ],
 [
-"shape",
-"Now put a triangle over it. A triangle points, so you can see which way the signal goes. In at the flat side, out at the tip."
+"sup",
+"First, the battery. A wire from its upper end. This one is at one volt, all along. And a wire from its lower end. That's ground. Every gate hangs between these two. On a chip, millions of gates share them."
 ],
 [
-"ring",
-"But a plain triangle means, what goes in, comes out. So add a small ring. You know that ring. It sits on the transistor that closes for a zero. It always says the same thing. The opposite."
+"outw",
+"And here's the wire we want to control. The output. Right now, it's joined to nothing. So it isn't high, and it isn't low. Something has to join it to the top, or to the bottom."
 ],
 [
-"notname",
-"This is the symbol for NOT. And the whole thing, inside and out, is called a gate."
+"swa",
+"To join two wires, we need a switch. A switch is a gap in one wire, and a piece that drops in, and lifts out again."
 ],
 [
-"word",
-"Careful. That's the second thing with that name. The plate that works one transistor is also called a gate. From here on, a gate means the whole thing, with a shape around it."
+"nref",
+"On a chip, nobody can lift a piece of metal. So the two ends of the wire end in silicon, and beside the gap sits a plate. When the plate is high, it pulls electrons into the gap. They are the piece. When the plate is low, they're gone. That's an n-MOS."
 ],
 [
-"hide",
-"What did we just hide? Two transistors. And two supply wires. Every shape in this film is joined to one volt, and to ground. It just isn't drawn."
+"pref",
+"The other kind is the opposite switch. It rests closed. When its plate is low, it conducts. When its plate goes high, its piece is gone. That's a p-MOS. We mark it with a small ring."
 ],
 [
-"fresh",
-"Don't forget them. The one that comes out isn't the one that went in. It's a new one, straight from the supply."
+"put",
+"Put the p-MOS above, between one volt and the output. Put the n-MOS below, between the output and ground. And join both plates to one wire. That's X, from the buckle."
+],
+[
+"not1",
+"X is low. The upper one conducts. The lower one doesn't. So the output is joined to one volt, and to nothing else. One."
+],
+[
+"not2",
+"X is high. The upper one lets go. The lower one conducts. Now the output is joined to ground. Zero."
+],
+[
+"gap",
+"Follow the path, from the upper end of the battery, down through both, and back to the lower end. In both cases, there's a gap in it. So nothing runs straight through. Charge only moves for a moment, while the output changes."
+],
+[
+"ttab",
+"Write it down. Low in, high out. High in, low out. A list of every possible input, with the answer for each, is called a truth table. People used to write true and false, instead of one and zero."
+],
+[
+"ttabw",
+"And how do we know that no case is missing? A wire here has two states. So one wire makes two rows. A second wire doubles that. Four. A third. Eight."
+],
+[
+"gword",
+"And this whole thing has a name. A gate. Wires go in. Inside, transistors join one wire to the supply, or to ground. And that wire comes out, with the answer."
+],
+[
+"gwhy",
+"Why can a weak little signal decide so much? Because the plate never touches the channel. There's a thin layer of glass in between. The charge on the plate only pulls, through the glass. The input decides. The battery does the work."
+],
+[
+"gsw",
+"So what's the difference between a switch and a gate? A switch only joins two ends, or it doesn't. When it's open, the far end has no answer at all. A gate is built out of switches, so that its output is always joined to something."
+],
+[
+"word2",
+"And careful, because the same word is used twice. The plate inside one transistor is also called a gate. That one is a piece of metal, one part of one switch. This one is a whole circuit, with an answer. I'll say plate for the small one, and gate for the whole thing."
+],
+[
+"shape2",
+"Now we may close it. Put a triangle over it. It points, so you can see which way the signal goes. In at the flat side, out at the tip."
+],
+[
+"ring2",
+"But a plain triangle means, what goes in, comes out. So add a small ring at the tip. A ring always says the same thing. The opposite. This is the symbol for NOT. Two transistors. One to pull up, one to pull down."
+],
+[
+"hide2",
+"Now look at what the symbol leaves out. The wire to one volt. And the wire to ground. They're there, on every shape you'll ever see. Nobody draws them, because they're always the same two."
+],
+[
+"fresh2",
+"And that has a good side. What comes out isn't what went in. It's new, straight from the battery. So if a one has sagged a little on its way, it goes in tired, and the next answer comes out clean."
 ],
 [
 "hidetime",
 "And we hid something else. Time. The shape looks as if the answer is there at once. It isn't. We'll come back to that."
 ],
 [
-"trust",
-"So why can we trust the shape? Because once it settles, the output is pulled all the way up, or all the way down. The next gate always gets a clean one, or a clean zero."
-],
-[
 "and",
 "Next job. A light on the dashboard, for when both belts are fastened."
+],
+[
+"andq",
+"Two wires go in, X and Y. And the question is, are both of them high?"
 ],
 [
 "andc",
 "Two wires, so four cases. None. Dark. Only the left. Dark. Only the right. Dark. Both. Light."
 ],
 [
-"andf",
-"One zero is enough to kill it, the way one zero kills a product. So we write it as a product. X Y."
+"andt",
+"This question is called AND. It says one only when X is one, and Y is one. A single zero is enough to spoil it."
 ],
 [
-"ands",
-"This is its shape. A flat back, where the wires go in. A round front, where the answer comes out. And the name is AND."
+"andtw",
+"And we write it like a product. X Y. Because multiplying gives the same four answers. Zero times anything is zero. Only one times one is one."
 ],
 [
-"or",
-"Another job. The screen should wake up when anyone is fastened. The left, or the right, or both."
+"andtry",
+"Now let's build it. It has to need both. So put two n-MOS in a row, one for X, and one for Y. There's only a way through if both conduct."
 ],
 [
-"orc",
-"None. Zero. The left. One. The right. One. Both. Still one, because this plus only asks, is there any? X plus Y."
+"andbad",
+"Both high. The way is open. But it leads down, to ground. So with both belts fastened, the light gets a zero. Exactly the wrong way round."
 ],
 [
-"ors",
-"Its shape is hollow at the back, and pointed at the front. The name is OR."
+"andswap",
+"Then why not put that row on top, so it leads up to one volt? Because an n-MOS only conducts while its plate is clearly higher than the silicon beside it. Up there, that silicon is joined to the output. The output climbs, the difference shrinks, and the bridge falls apart too early."
 ],
 [
-"std",
-"Why these shapes? No deep reason. They only have to look different at a glance. The American armed forces put them in a standard around nineteen sixty, so that everyone could read everyone's drawings. In other books, you'll meet plain boxes, with a sign inside."
+"take",
+"So n-MOS below, and p-MOS above. And we take what the metal gives us. Both high, zero. Then in the other three cases, something has to hold the output up."
 ],
 [
-"six",
-"Now look inside these two, and count. Six transistors each. And look at the last two. That's an inverter. So each of them is really two gates. What's the first one?"
+"nandup2",
+"When X is low. That alone should be enough. Or when Y is low. That alone should be enough too. So above, two p-MOS, side by side."
 ],
 [
-"nand",
-"Go back to the beeper. Leave out the moving, for now. It should beep for none. For only the left. For only the right. But not for both."
-],
-[
-"nandx",
-"One, one, one, zero. That's the AND, with every answer turned over. We could build an AND, and put an inverter behind it. Eight transistors. But let's ask the metal directly."
-],
-[
-"nandlow",
-"When must this wire be low? Only when X and Y are both high. So below, put two n-MOS in a row. The way down is open only if both conduct."
-],
-[
-"nandup",
-"And when must it be high? When X is low. That alone is enough. Or when Y is low. That alone is enough too. So above, two p-MOS, side by side."
+"nandwire",
+"Now join the plates. X goes to one above, and to one below. Y goes to the other two. Where a wire jumps over another, they don't touch."
 ],
 [
 "na",
@@ -136,64 +192,164 @@
 "And notice, in every case, one side holds the wire, and the other side lets go. They never fight, and they never both leave."
 ],
 [
-"nname",
-"Not AND. So it's called NAND. And the shape is the AND shape, with a ring at the front."
+"nname2",
+"One, one, one, zero. That's the AND, with every answer turned over. Not AND. So it's called NAND."
 ],
 [
-"stuck",
-"That drawing tells a small lie. It looks like an AND, with something stuck on. In the metal, it's the other way round. The NAND is four transistors. The AND is a NAND, with an inverter stuck on. Six."
+"nuse",
+"And it's useful just like this. It says one when somebody isn't fastened. That's half of our beeper."
 ],
 [
-"whyn",
-"Why can't the AND be the simple one? Because a high input switches on the n-MOS below, and that pulls the output down. High in, low out. One stage always turns things over."
+"nfour",
+"Why four transistors? Every input needs one that can pull down, and one that can hold up when the other lets go. Two for each input."
 ],
 [
-"tworead",
-"There's a second way to read the same gate. When does it beep? When X is low, or when Y is low. That's an OR, with a ring on each input."
+"andsix",
+"And now the plain AND is easy. Turn the answer over once more. An inverter behind it. Two more transistors. Six."
+],
+[
+"andsixc",
+"Try it. None. The first half says one. The second half turns it into zero. Only the left. The same. Only the right. The same. Both. The first half says zero. So the light gets its one."
+],
+[
+"free",
+"Isn't that strange? The simpler word costs more. A high input can only pull its output down. High in, low out. So a single stage always turns things over. The not comes for free. Getting rid of it costs two transistors."
+],
+[
+"andsym",
+"Now close it. The transistors go inside, and this is what stays. AND gets a flat back, where the wires go in, and a round front, where the answer comes out."
+],
+[
+"rowand",
+"But isn't an AND gate just two switches in a row? Put them side by side. With both closed, both give a one. Now open one. The end of the row is joined to nothing, so it floats. The gate is joined to ground. That's a real zero, and the next gate can use it."
+],
+[
+"nandsym",
+"And NAND gets the same shape, with a ring. On paper, that looks like an AND with something added. In the metal, it's the other way round."
+],
+[
+"ringinv",
+"So is the ring an inverter? They do the same job. But an inverter is a thing, two transistors that you can point at. The ring is only a sign. It says, the answer that comes out here is turned over. Inside the NAND, nothing was added for it."
+],
+[
+"or",
+"Another job. The screen should wake up when anyone is fastened. The left, or the right, or both."
+],
+[
+"orq",
+"So the question is, is at least one of them high? None. Zero. Only the left. One. Only the right. One. And both. Also one."
+],
+[
+"ort",
+"This one is called OR. It says one when X is one, or Y is one, or both. When you say, tea or coffee, you mean only one of them. This OR is happy with both."
+],
+[
+"ortw",
+"We write it with a plus. Zero plus zero is zero. One plus zero is one. And one plus one? Also one. Because this plus doesn't count how many. It only asks, is there any?"
+],
+[
+"norlow",
+"Build it. This time, one wire alone must be enough. So below, two n-MOS, side by side. X can pull the output down. And so can Y."
+],
+[
+"norup",
+"Down, again. So this will be the opposite of OR. And when may the output go up? Only when neither of them pulls. X low, and Y low. So above, two p-MOS in a row."
+],
+[
+"norc2",
+"Both low. Below, two gaps. Above, the row conducts. One. X high. The row is cut, and X pulls down. Zero. Only Y high. Now Y pulls down. Zero. Both high. Two ways down. Zero."
+],
+[
+"norname2",
+"One, zero, zero, zero. Not OR. NOR. It says one when nobody is fastened, and then the screen can go to sleep. Four transistors again. Two for each input."
+],
+[
+"orsix",
+"And the plain OR? You can guess. An inverter behind it. Six."
+],
+[
+"orsym",
+"Its shape is hollow at the back, and pointed at the front. Take a compass, and open it as wide as the shape is high. One arc above. One below. And one for the back. Add a ring, and it's a NOR."
+],
+[
+"std",
+"Why these shapes? No deep reason. They only have to look different at a glance. The American armed forces put them in a standard around nineteen sixty, so that everyone could read everyone's drawings. In other books, you'll meet plain boxes, with a sign inside."
+],
+[
+"tworead2",
+"Now go back to the NAND. There's a second way to read it. When does it say one? When X is low, or when Y is low. That's an OR, with a ring on each input."
 ],
 [
 "morgan",
 "Two drawings. The same four transistors. So the two formulas must be equal. X Y, under one long bar. And not X, plus not Y. That's De Morgan's law, and here you can hold it in one piece."
 ],
 [
-"nor",
-"Now turn over the OR. When nobody is fastened, the car may go to sleep. One, zero, zero, zero."
+"time2",
+"Now the thing we hid. Time. X goes high, and this gate has to pull its output down. But the output is a piece of metal, and it reaches the plates of the next gate. There's charge on all of it. And that has to leave first."
 ],
 [
-"norin",
-"Either wire must be able to pull it down. So below, side by side. And it may only go up when both are low. So above, in a row."
+"delay",
+"It takes a moment. And that moment is called the delay. It runs from the change going in, to the change coming out."
 ],
 [
-"norc",
-"Both low. The row above conducts. One. X high. Down. Y high. Down. Both high. Two ways down."
+"delayw",
+"Where does it come from? The charge has only one way out, through the channel. And in there, electrons keep getting knocked off course, by the trembling atoms, and by the rough edge of the silicon. That's resistance. So the charge can only trickle out."
 ],
 [
-"norname",
-"Not OR. NOR. Four transistors again. So the NAND and the NOR cost the same. Are they equally good?"
+"size",
+"How long is it? On a modern chip, very roughly ten trillionths of a second. A trillionth is one part in a million million. In ten of them, even light gets only three millimetres far."
 ],
 [
-"slow",
-"Not quite. In a p-MOS, holes carry the current. And in silicon, holes are about three times harder to push along than electrons. The NOR has two of those in a row. The NAND has them side by side."
+"three2",
+"Now let's add inputs. A car has more seats than two. Can one gate take three? Yes. Make the row longer. Three below, in a row. Three above, side by side. Six transistors. And it's low only when all three are high."
 ],
 [
-"wider",
-"You can make the slow ones wider. But then their plates are bigger too, and take more charge to fill. So where they can choose, chip makers lean towards the NAND."
+"fanin",
+"The number of inputs that go into one gate is called its fan-in. They come together like the ribs of a fan. Here, it's three."
 ],
 [
-"three",
-"A car has more seats than two. Can a gate have three inputs? Yes. Make the row longer. Three below, in a row. Three above, side by side. It goes low only when all three are high."
-],
-[
-"hundred",
-"So why not a hundred? Because a transistor that's on still resists. In a long row, all of them resist, one after another. And there's more metal in between that has to be emptied."
+"faninw",
+"So why not a hundred? Because the charge has to get through the whole row. One resistance, and then the next, and the next. They add up. And the pieces of metal in between hold charge as well."
 ],
 [
 "race",
 "Let them race. Two in a row. Four. Eight. Sixteen. They all get there. But the long ones keep everyone waiting."
 ],
 [
-"tree",
-"So a row rarely gets longer than four. For eight belts, use two gates. This one says, somebody here isn't fastened. That one says the same for the others. When neither complains, everyone is fastened. Neither. That's a NOR."
+"racew",
+"Four times as long isn't four times as slow. Eight in a row take nearly seven times as long as two. There's more to get through, and more to empty."
+],
+[
+"tree2",
+"So a row rarely gets longer than four. For eight belts, take two gates of four. Each one says, somebody here isn't fastened. Then a NOR behind them says one when neither complains. Everyone is fastened."
+],
+[
+"slow2",
+"This also tells us which is better, the NAND or the NOR. The NOR has its p-MOS in a row. And in a p-MOS, holes carry the current. A hole is a place where an electron is missing. In silicon, holes are about three times harder to push along."
+],
+[
+"wider",
+"You can make the slow ones wider. But then their plates are bigger too, and take more charge to fill. So where they can choose, chip makers lean towards the NAND."
+],
+[
+"fan2",
+"One more thing takes time. An output can feed many gates. That number is called its fan-out. Say, sixty-four. Each of them has plates to fill, and all that charge has to come through the same small transistor. So it takes about sixty-four times as long as one."
+],
+[
+"bufq",
+"What could help? A triangle, without the ring. It's called a buffer. Zero in, zero out. One in, one out. Who would build a gate that changes nothing?"
+],
+[
+"buf2",
+"A plain wire changes nothing either. But it only passes on what it gets. What comes out of a gate is new, from the battery. So it can be stronger than what went in. Inside are two inverters. Turned over twice, it's back the way it was. Four transistors. But wide ones."
+],
+[
+"buf3",
+"A wide transistor is like many narrow ones, side by side. It lets more through. So make the first inverter four times as wide as our gate. And the second, four times as wide as that."
+],
+[
+"bufn",
+"Our small gate only has to fill the first one. That's four steps. The first fills the second. Four more. And the second, sixteen times as strong, fills all sixty-four. Four again. Twelve steps, instead of sixty-four."
 ],
 [
 "stairs",
@@ -208,32 +364,64 @@
 "Look at the four cases. The two are the same, and it's off. They're different, and it's on. An OR can't do that. It would stay on with both up."
 ],
 [
-"xform",
-"So how do we write different? X is up, and Y is not. Or, Y is up, and X is not. X, not Y. Plus, not X, Y."
+"xort",
+"One or the other, but not both. It's called exclusive OR, because it shuts out the case with both. XOR, for short. It says one when the two are different."
 ],
 [
-"xname",
-"One or the other, but not both. It's called exclusive OR. XOR, for short. The shape is the OR, with a second line across its back. And its sign is a plus, in a circle."
+"xortw",
+"And that's why it fits the stairs. If they're the same, and you flip one, they're different. If they're different, and you flip one, they're the same. Whatever you flip, the answer flips."
 ],
 [
-"xin",
-"Inside, it's expensive. Below, two rows of two. Above, two rows of two. And it needs not X and not Y, so two inverters as well. Twelve transistors."
+"xform2",
+"So how do we write different? X is up, and Y is not. Or, Y is up, and X is not. X, not Y. Plus, not X, Y. And there's a short sign for all of that. A plus, in a circle."
 ],
 [
-"xnor",
-"And with a ring? Then it says one when the two are the same. That's an XNOR. Put one on every wire of a secret code, and AND the answers. The lock opens only when they all match."
+"xdown",
+"Now build it. When must the output be low? When the two are the same. Both high. Or both low. So below, two rows. X with Y. And not X with not Y."
+],
+[
+"xup",
+"And it must be high when they're different. X high and Y low. A p-MOS conducts on a zero. So this row gets not X, and Y. And the other row, X, and not Y."
+],
+[
+"xrun",
+"Try two cases. X high, Y low. Below, both rows are cut. Above, this row conducts. One. Now raise Y as well. Above, both are cut. Below, this row conducts. Zero."
+],
+[
+"xtwelve",
+"Eight transistors. But someone has to make not X, and not Y. Two inverters. Four more. Twelve in all. Different is an expensive question."
+],
+[
+"xsym",
+"The shape is the OR, with a second line across its back."
+],
+[
+"orxor",
+"Put the two side by side. Three rows are the same. Only the last one differs. Both high, and OR says yes, while XOR says no. When you say tea or coffee, you usually mean this one."
+],
+[
+"xnor2",
+"And with a ring? Then it says one when the two are the same. That's an XNOR. Twelve as well. You only swap which letters go where."
+],
+[
+"xnoru",
+"Here's a use. Put one on every wire of a secret code, next to the right answer. Then AND them all. The lock opens only when every single one matches."
 ],
 [
 "many",
 "NOT. AND. OR. NAND. NOR. XOR. XNOR. Is that all of them? Or is there one that nobody has mentioned?"
 ],
 [
-"count",
-"We can count. Two inputs make four cases. And if it has no memory, a gate is nothing but its four answers."
+"countone",
+"We can count. If a gate has no memory, it's nothing but its column of answers. Start with one input. Two cases. The first answer can be zero, or one. And after each, the second can be zero, or one. That makes four columns."
 ],
 [
-"sixteen",
-"The first answer can be zero or one. Two gates. The second doubles that. Four. The third. Eight. And the fourth. Sixteen. There are sixteen, and there will never be more."
+"fourone",
+"Always zero. A copy, that's the buffer. The opposite, that's NOT. And always one. With one input, there is nothing else."
+],
+[
+"counttwo",
+"Now two inputs. Four cases, so four answers to choose. The first. Two ways. The second doubles that. Four. The third. Eight. And the fourth. Sixteen. We've followed every choice, so there can't be a seventeenth."
 ],
 [
 "grid",
@@ -248,8 +436,8 @@
 "Four are left. X, but not Y. Y, but not X. And the same two, turned over. They're an AND or an OR, with a ring on just one input. So nothing was hidden from us."
 ],
 [
-"three256",
-"But with three inputs, there are eight cases. That's two hundred and fifty-six gates. With four, more than sixty-five thousand. Nobody can draw a shape for each. So we build the big ones out of small ones."
+"bignum",
+"With three inputs, there are eight cases. Keep doubling, and you get two hundred and fifty-six gates. With four inputs, more than sixty-five thousand. Draw one every second, and you'll be busy for eighteen hours. So nobody does. We build the big ones out of small ones."
 ],
 [
 "read",
@@ -336,16 +524,68 @@
 "And an OR? Take the other drawing. An OR, with a ring on each input. We don't want those rings. So turn each input over first. Two rings on one wire cancel. What's left is an OR. Three NANDs."
 ],
 [
-"nx",
-"Now the hard one. XOR. X, not Y, or, not X, Y. Two NOTs. Two NANDs. And one more NAND to join them, because its input rings cancel these two. Five."
+"norchk",
+"Check it. None. Both inputs turn into ones, and the last NAND says zero. Now fasten either belt. One of them turns into a zero, and the last NAND says one. That's OR."
 ],
 [
-"trick",
-"It can be done with four. This gate asks, is X high, and Y not? Ask it another way. Is X high, and are they not both high? If X is high, that's the same question."
+"recipe",
+"So the NAND can do NOT, AND, and OR. But what about all the other tables? The sixteen, and the thousands after that? There's a recipe that works for any of them."
 ],
 [
-"trickb",
-"And, not both, is a NAND. Better still, the lower gate can use the very same answer. So one gate does the work of two. Four."
+"rowsa",
+"Take any table. This one, for example. Look only at the rows that should say one. For each of them, build an AND that says yes to that row, and to no other."
+],
+[
+"rowsb",
+"In this row, X is one, and Y is zero. So take X, and not Y. In this row, X is zero, and Y is one. So take not X, and Y. A letter for a one. A turned letter for a zero."
+],
+[
+"rowsc",
+"Then OR them together. In a row that wants a one, its own AND says yes. In a row that wants a zero, nobody does. So every row comes out right. And we never asked which table it was."
+],
+[
+"rowsd",
+"Two gaps to close. With more letters, one AND isn't enough, so chain them. And if a table has no ones at all, take X, and not X. That's never one."
+],
+[
+"univ",
+"So NOT, AND, and OR can build every table there is. A set like that is called complete. And a gate that can do it all alone is called universal."
+],
+[
+"univw",
+"The NAND is one. It brings two wires together, and it turns the answer over. So it makes the NOT, the AND, and the OR. And they make everything else."
+],
+[
+"nxa",
+"Let's see it once, for the XOR. The recipe gives two NOTs, two ANDs, and an OR. Five gates, of three kinds."
+],
+[
+"nxb",
+"Now put a ring here, and a ring here. And the same on this wire. Two rings on one wire cancel, so nothing has changed. But this is a NAND. This is a NAND. And an OR with rings on its inputs is a NAND, too. Five NANDs."
+],
+[
+"tricka",
+"It can be done with four. Look at the upper gate alone. It asks, is X high, and is Y low?"
+],
+[
+"trickc",
+"Now here's another question. Is X high, and are they not both high? Is that the same? Go through the cases."
+],
+[
+"trickd",
+"If X is low, both questions get a no. It doesn't matter what comes second."
+],
+[
+"tricke",
+"If X is high, then not both can only mean one thing. Y is low. So the two questions always get the same answer. We may swap them."
+],
+[
+"trickf",
+"The lower gate asks the mirror question. Is Y high, and X low? So it can use not both as well. The very same wire."
+],
+[
+"trickg",
+"And not both is one NAND. It takes the place of two NOTs. So, four."
 ],
 [
 "nxt",
@@ -354,14 +594,6 @@
 [
 "nxtb",
 "Now raise Y as well. The first says zero. So these two both say one. And the last says zero. The same."
-],
-[
-"every",
-"What about all the others? Take any table you like. For every row that should be a one, build an AND that says yes to that row, and no other. A letter for a one. A NOT for a zero. Then OR them together."
-],
-[
-"everyb",
-"So with NOT, AND and OR, you can build any table there is. And the NAND can build those three. So the NAND can build everything."
 ],
 [
 "chain",
@@ -388,8 +620,8 @@
 "Today, a chip maker keeps hundreds of ready gates, and picks whatever is cheapest for each spot. So one kind is enough. It isn't always best."
 ],
 [
-"cant",
-"Is any gate enough, then? Take ANDs and ORs. As many as you like, wired forward any way you like. Can they make a NOT?"
+"cant2",
+"Is any set of gates enough, then? Take ANDs and ORs. As many as you like, each one feeding later ones. Can they make a NOT?"
 ],
 [
 "try1",
@@ -416,32 +648,12 @@
 "That's what the small ring is worth. Somewhere, something has to turn over. And in a NAND, that comes for free."
 ],
 [
-"time",
-"Now for the thing we hid. Time. When X changes, the gate has to fill the next plate, or empty it, through a transistor that resists. On a modern chip, that takes very roughly ten trillionths of a second."
-],
-[
 "path",
 "In our beeper, Z only has two gates to go through. X has three. W has four. Y has all five. So after Y changes, the beeper needs five steps to hear about it."
 ],
 [
 "stale",
 "Until then, it's still giving the old answer. It looks just as good as the new one. So a circuit is only as fast as its longest way through."
-],
-[
-"fan",
-"And there's more. One output often goes to many gates. Every one of them has a plate, and they all have to be filled, through the same small transistor. Sixty-four plates take about sixty-four times as long."
-],
-[
-"bufq",
-"What could help? A triangle, without the ring. It's called a buffer. Zero in, zero out. One in, one out. Who would build a gate that changes nothing?"
-],
-[
-"buf",
-"Someone with sixty-four plates to fill. Because what comes out is new, from the supply, and it can be stronger. Inside are two inverters. Two, so it isn't upside down. The first is four times as wide as our gate. The second, four times as wide as that."
-],
-[
-"bufn",
-"Our small gate only has to fill the first one. That's four steps. The first fills the second. Four more. And the second, sixteen times as strong, fills all sixty-four. Four again. Twelve steps, instead of sixty-four."
 ],
 [
 "endb",

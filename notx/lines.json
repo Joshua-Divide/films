@@ -1,105 +1,590 @@
 [
-["fridge", "Open a fridge, and the light comes on. Shut it, and the light goes out."],
-["odd", "Now look inside the frame. The door pushes a button when it shuts. So this button works backwards. Push it, and the light goes off."],
-["wire", "Let's build that on a chip. The door sits at one end of a wire. Shut, it joins the wire to one volt. Open, it joins it to zero volts."],
-["depends", "So what is on this wire? That depends on the door. And the chip is finished long before anyone touches the door."],
-["name", "So we need a name, for whatever this wire turns out to be. Call it X."],
-["school", "This isn't the X from school. Nobody is asking you to find it. It's a label on a wire."],
-["same", "And it's the same label everywhere. If you see X in three places, that's one wire, reaching three places. They all change together."],
-["zeroone", "Low gets a short name. Zero. High gets a short name. One."],
-["onlynames", "The one doesn't count volts. On a chip that runs on two volts, two volts is called one. Here, X is one just means the door is shut."],
-["want", "Now the light needs a wire of its own. When X is zero, it should be one. When X is one, it should be zero."],
-["bar", "It's always the opposite of X. So it doesn't get a new letter. We put a bar on top, and call it not X."],
-["minus", "If you want it as a number, it's one minus X. One minus zero is one. One minus one is zero."],
-["ink", "But a bar is only ink. This is a second piece of metal. Something has to pull it up to one volt, or down to zero."],
-["rails", "What do we have? A rail that is always at one volt. A rail that is always at zero, called ground. And transistors, to join our wire to them."],
-["tryn", "First try. An n-MOS transistor conducts when its gate is high. Put one between our wire and ground, and let X work the gate."],
-["tryone", "X is one. It conducts. Our wire is joined to ground, so it's at zero. Just what we wanted."],
-["tryzero", "X is zero. It stops conducting. So now, what is our wire joined to? Nothing."],
-["isnt", "Isn't nothing the same as zero? No. Zero means joined to ground, and held there. This wire is just left alone, with whatever charge it has."],
-["float", "We needed a one, and nothing brings it. Instead, charge leaks in or out. A neighbour switches, and it jumps. The next gate may read zero, or one. We say the wire floats."],
-["pullup", "So something must pull it up. Why not just join it to one volt, all the time?"],
-["short", "Then X goes high, and there's a road straight from one rail to the other. Current pours through. And plain metal conducts far better than the transistor, so our wire stays up near one."],
-["resist", "So make the road narrow. This is a resistor. It conducts, but badly."],
-["resup", "X is zero. The transistor is off, and the resistor fills our wire, up to one volt. Good."],
-["resdown", "X is one. Now one pulls up, and the other pulls down. The transistor conducts nine times better."],
-["tenth", "The same current squeezes through both, and the harder part uses up more of the push. Nine tenths across the resistor. One tenth across the transistor. So our wire sits at a tenth of a volt. Low enough to count as zero."],
-["works", "So it works, and early chips were built much like this. But look what it does while it waits. Just to hold a zero, current runs from rail to rail, and never stops."],
-["watts", "For one of them, that's ten millionths of a watt. For a billion of them, with half of them low, it's five thousand watts. In one chip."],
-["bigger", "Why not a bigger resistor? Less current, less heat. But that same current has to fill the wire. Ten times less heat, ten times slower."],
-["wish", "What we really want is a pull that knows when to let go. Strong when X is zero, and gone when X is one."],
-["twin", "That's p-MOS, the mirror twin. When its gate is low, it conducts. When its gate is high, it stops. The small ring marks it."],
-["invert", "So take out the resistor, and put the twin on top. The n-MOS stays below. And one wire, X, works both gates."],
-["invzero", "Open the door. X is zero. The bottom one is off. The top one conducts, and our wire fills to one volt."],
-["invone", "Shut the door. X is one. The top one lets go. The bottom one conducts, and our wire drains to zero."],
-["path", "Now look for a road from rail to rail. With X at zero, it's cut here. With X at one, it's cut here. So while it waits, nothing flows."],
-["honest", "Well, almost nothing. A transistor that's off still leaks a little. And while X is changing, both conduct for an instant. But holding a zero is now nearly free."],
-["wanlass", "Frank Wanlass and C T Sah showed this in nineteen sixty-three. Today, nearly every digital chip is built this way."],
-["inverter", "It's called an inverter. X goes in, not X comes out. Let that wire work a bigger switch for the lamp, and there's our fridge."],
-["curve", "But what if X isn't quite one, or quite zero? Let's draw it. What goes in, along the bottom. What comes out, up the side."],
-["dots", "Zero in, one out. One in, zero out. Now slide slowly from one to the other."],
-["cliff", "It hardly moves. Then, near the middle, it falls off a cliff. Then it's flat again."],
-["steep", "Why so steep? As X rises, the bottom one gets stronger, and the top one gets weaker, both at once. So as soon as one is ahead, it wins almost completely."],
-["clean", "So give it a tired one, only point six of a volt. Out comes a zero, so good that you can't see the difference here. It doesn't only flip. It cleans."],
-["doors", "Now a bigger fridge, with two doors. A second door needs a second wire, and a second wire needs its own letter. Y."],
-["motor", "The motor should only run when both doors are shut. So the output has to listen to two wires at once. How?"],
-["simple", "Let's think only about roads. A lamp, and a switch. The switch is a transistor, drawn simply. The letter says what closes it. When X is one, the gap is bridged, and the lamp is lit."],
-["row", "Now put two in a row. X, then Y. The current has to cross both."],
-["cases", "X can be two things. For each of those, Y can be two things. That's four cases, and no others. So try them all."],
-["rowa", "Both zero. Two gaps. Dark."],
-["rowb", "Only X. There's still a gap at Y. Dark."],
-["rowc", "Only Y. There's a gap at X. Dark."],
-["rowd", "Both. No gap left. Light."],
-["times", "Now read it as numbers. Zero, zero, gives zero. One, zero, gives zero. Zero, one, gives zero. One, one, gives one. That's multiplication."],
-["timeswhy", "And it makes sense. One gap kills the whole row, the way one zero kills a whole product. So we write X times Y, and we say, X and Y."],
-["side", "What if either one should be enough? Then give the current two roads. Side by side."],
-["sidea", "Both zero. No road. Dark."],
-["sideb", "Only X. The top road. Light."],
-["sidec", "Only Y. The bottom road. Light."],
-["sided", "Both. Two roads. Light, and no brighter."],
-["plus", "Zero plus zero is zero. One plus zero is one. Zero plus one is one. That's addition. But one plus one should be two."],
-["cheat", "So is it cheating to call this plus? It's a different question. School asks, how many roads? We ask, is there a road? One, or two, the answer is yes."],
-["oneone", "And yes is one. So here, one plus one is one. We write X plus Y, and we say, X or Y."],
-["shannon", "These names are a choice. In nineteen thirty-eight, Claude Shannon wrote the famous paper on this, and he chose the other way. A gap was one, so a row was plus. That works too. Just never mix them."],
-["again", "Now side by side again. But the second switch isn't Y. It's not X. It closes when X is zero."],
-["whywould", "Why would anyone connect these two? Not to build something useful. It's a test. Can you ever find a moment with no road?"],
-["lawone", "X is one. The top road. X is zero. The bottom road. And X has no third value."],
-["law", "So there is always a road. X plus not X is one."],
-["plain", "Pull both switches out, and put in a plain wire. The lamp can't tell. That's why nobody builds it. And if you find it hiding in a big circuit, you can throw it away."],
-["rowlaw", "Now the same two, in a row. X is one, and there's a gap here. X is zero, and there's a gap here. Never a road. X times not X is zero."],
-["late", "On a real chip, not X is made from X, so it comes a moment late. For that moment, both laws can break. They're true once the wires have settled."],
-["hidden", "Now, the lamp has been hiding something. No road, no light, and dark is a fine zero. But a wire with no road isn't zero. It floats."],
-["upper", "So a real output needs two sets of switches. One above, up to one volt. One below, down to ground."],
-["rules", "If both conduct, the rails are joined. If neither does, the wire floats. So it must be one or the other, every time."],
-["safe", "Check the inverter. Below, a switch that closes on X. Above, one that closes on not X. One of them is always closed. Never both. Those two laws are what keeps it safe."],
-["light", "Now the light for two doors. It goes off only when both are shut. Off means joined to ground. So below, we need X and Y. A row."],
-["ontop", "And above? It must conduct exactly when that row doesn't. So how do you break a row? One gap is enough. X at zero, or Y at zero."],
-["mirror", "Or. That's side by side. And closed at zero, that's p-MOS. So a row below becomes side by side above."],
-["nanda", "Test it. Both doors open. The row is cut, and both on top conduct. One."],
-["nandb", "Shut the left. The row is still cut at Y. Y's twin on top holds the wire up. One."],
-["nandc", "Only the right. Now X's twin holds it up. One."],
-["nandd", "Both shut. The top lets go, and the row conducts. Zero. The light is off."],
-["nand", "It does the opposite of and. Not and. So it's called NAND. Four transistors."],
-["nor", "Now flip the idea. Side by side below, so either one pulls the wire down. To cut that, both must be open. So above, a row."],
-["norname", "It's one only when both are zero. Not or. NOR."],
-["any", "So the top is always the mirrored half of the bottom. Wherever there's a row below, go side by side above. Wherever it's side by side below, make a row above."],
-["onlynot", "See what keeps happening? Not X. Not and. Not or. In every one, a high input pulls the output down. A single stage like this can only say no."],
-["and", "But the motor needs a plain and. So make a NAND, and turn it around with an inverter. Four, and two. Six. The simpler word costs more. The same goes for a plain or."],
-["swap", "Can't we save those two? Swap the kinds. n-MOS on top, in a row. p-MOS below, side by side. On paper, that's X and Y, with only four."],
-["climb", "Run it. X and Y are both one. The top conducts, and our wire climbs. And then, it stalls."],
-["lead", "Remember what holds the channel open. The gate must be higher than the silicon beside it, here by about point four of a volt. But that silicon is joined to our wire. And our wire is climbing."],
-["stall", "The gate is at one. When the wire reaches point six, the lead is down to point four. The channel fades. That's a weak one."],
-["chain", "Let it work the next gate like this. Point six in, point two out. And the one after that never switches on. Three gates, and our one is gone."],
-["ground", "So why is it fine below? There, its lower end is ground, and ground doesn't move. The lead stays a full volt, and the wire goes all the way to zero."],
-["ptwin", "p-MOS is the mirror. It pulls up all the way, and gets stuck pulling down. So each does the job it's good at. p-MOS above, n-MOS below."],
-["twice", "One last thing. Go back to the light for two doors, and read its wire twice."],
-["below", "From below. It's zero when X times Y is one. So it's the opposite of all that. One long bar."],
-["above", "From above. It's one when X is zero, or when Y is zero. Not X, plus not Y. Two short bars."],
-["equal", "But it's one wire. It can't have two answers. So these are equal."],
-["words", "Say it with doors. They're not both shut. That's the same as, the left is open, or the right is open."],
-["cut", "Look at the sign. The long bar asks for a broken row, and one gap is enough to break it. That's why the times turns into a plus."],
-["forget", "Forget to turn it, and see what happens. Left shut, right open. Not X is zero. Not Y is one. Zero times one is zero. But the light is on."],
-["morgan", "The NOR gives the other half. Not either, is the same as not this one, and not that one. Together, they're called De Morgan's laws."],
-["can", "So now we can build not. We can build both, and either. And we can feed one into the next, as often as we like."],
-["next", "But here is seven plus three. And here is one wire of the answer. Nobody told us when it should be one. So how do we find out what to build?"]
+[
+"fridge",
+"Open a fridge, and the light comes on. Shut it, and the light goes out."
+],
+[
+"odd",
+"Now look inside the frame. The door pushes a button when it shuts. So this button works backwards. Push it, and the light goes off."
+],
+[
+"loop",
+"Here is that light, laid open. A battery. From its plus end, a wire runs to the lamp, and on, back to its minus end. And in that wire, there's one gap, with a piece of metal that fits in it. That's a switch."
+],
+[
+"charge",
+"Why does that work? Everything is made of atoms, and in every atom, light electrons surround a heavy core. An electron pushes other electrons away. The core pulls them in. The property that makes them push and pull is called charge. The electron's kind is called minus. The core's kind is called plus."
+],
+[
+"conduct",
+"In a metal, each atom lets go of about one electron. So there's a crowd that can wander through the whole piece. That's a conductor. In glass, or in air, every electron is held. That's an insulator. So one small gap of air is enough to stop everything."
+],
+[
+"volt",
+"The battery has too many electrons at its minus end, and too few at its plus end. So there's a push on every charge in the wire. That push is voltage. Here, one volt. It moves charge only if the loop is closed."
+],
+[
+"current",
+"When charge does move, that's called a current. On every drawing, we follow plus charge, out of the plus end and round to minus. What really moves in the metal is electrons, and they go the other way. The result is the same. The more charge passes each second, the larger the current. And notice, the whole loop moves at once, like a chain. Cut it anywhere, and it stops everywhere."
+],
+[
+"rest",
+"In the fridge, the piece rests in its gap. The loop is closed, and the lamp is lit. The door pushes the piece out. The loop is broken, and it's dark."
+],
+[
+"other",
+"Most switches are made the other way. The piece rests outside its gap. Push it in, and the lamp lights."
+],
+[
+"both",
+"Now put one rod through both. A single push moves both pieces down. This one drops into its gap. That one is pushed out of its gap."
+],
+[
+"sametwo",
+"The same message, and opposite answers. One lamp says, the door is shut. The other says, the door is not shut. This whole film is about that second one."
+],
+[
+"chip",
+"On a chip, nothing pushes a rod. The message travels on a wire. So we need a wire that says whether the door is shut."
+],
+[
+"rails",
+"First, the battery gets two long wires. One from its plus end, along the top. One from its minus end, along the bottom. Everything on the chip is fastened to one of them, or to both."
+],
+[
+"railnames",
+"The top one is called the supply. The bottom one is called ground. And in every picture from now on, bright inside means high, dark inside means low."
+],
+[
+"supwhy",
+"If charge only ran from one to the other, the difference would soon be used up. But inside the battery, a chemical reaction keeps carrying electrons back to the minus end. So the supply stays one volt above ground."
+],
+[
+"gzero",
+"And ground is zero, because a voltage is always a difference between two places. We choose one place to measure from, and write zero there. It needn't touch the earth."
+],
+[
+"doorsw",
+"Now our message wire, in the middle. Above it, a switch to the supply. Below it, a switch to ground. The door's rod works both. Shut, the upper piece is in, and the lower one is out. Open, it's the other way round."
+],
+[
+"meter",
+"What's on the wire? Hold a meter to it. One lead on the wire. The other on ground. Door shut, one volt. Door open, zero."
+],
+[
+"level",
+"Why the same as the supply? Because metal is full of free electrons. They shift until nothing pushes them along the wire any more. Then all of it is at the level of whatever it's joined to."
+],
+[
+"depends",
+"But the chip is finished long before anyone touches the door. So what will be on this wire? One volt, or zero. We can't say yet."
+],
+[
+"name",
+"So we give it a name, for whatever it turns out to be. Call it X."
+],
+[
+"variable",
+"A name like that is called a variable. The name stays, and the value behind it may change. Why a letter? Only because it's short. You could write, door shut, every time. The habit of x, y and z comes from Descartes, in sixteen thirty-seven."
+],
+[
+"school",
+"This isn't the X from school. Nobody is asking you to find it. It's a label on a wire."
+],
+[
+"same",
+"And it's the same label everywhere. If you see X in three places, that's one wire, reaching three places. They all change together."
+],
+[
+"zeroone",
+"This X can be in only two states that matter to us. Near ground, we write zero. Near the supply, we write one."
+],
+[
+"onlynames",
+"The one doesn't count volts. On a chip that runs on two volts, two volts is called one. Here, X is one just means the door is shut."
+],
+[
+"xone",
+"So, X is one, is short for something physical. This wire, measured against ground, is near the supply's voltage."
+],
+[
+"near",
+"Why only near? Because real wires wobble. On this chip, anything under point four of a volt counts as zero, and anything above point six counts as one. In between, we promise nothing."
+],
+[
+"want",
+"Now the light needs a wire of its own. When X is zero, it should be one. When X is one, it should be zero."
+],
+[
+"list",
+"Before we build it, write down exactly what we want. First, list every case there is. X is zero. X is one. There is no third case, so two rows."
+],
+[
+"fill",
+"Only now do we fill in the answers. In the first row, the door is open, so the light is on. One. In the second, it's shut, so the light is off. Zero."
+],
+[
+"table",
+"A list like this is called a truth table. Every case gets a row, so nothing can be forgotten. One wire, two rows. Two wires, four rows. The name comes from logic, where one stands for true, and zero for false."
+],
+[
+"bar",
+"The new wire is always the opposite of X. So it doesn't need a new letter. We put a bar on top, and call it not X."
+],
+[
+"compl",
+"The opposite of a value is called its complement. Together, the two fill everything there is. Where one is dark, the other is light. Turn it over, and turn it over again, and you're back where you began."
+],
+[
+"minus",
+"If you want it as a number, it's one minus X. One minus zero is one. One minus one is zero."
+],
+[
+"notoff",
+"Careful. Not X doesn't mean that X is off, or missing. X at zero is still a message. The wire is held at ground, and it says, the door is open. Not X answers the opposite question. Is the door open? Yes. One."
+],
+[
+"three",
+"And you'll meet this mark in three places. On paper, it's a value. On a switch, it says when the piece is in. Here, when X is zero. And on a wire, it's real metal, that carries the opposite of X. That wire, we have to build."
+],
+[
+"parts",
+"How? We already know what works. A switch to the supply, and a switch to ground. But now no door is there to push them. They have to be worked by X, a wire. That's what a transistor is for."
+],
+[
+"silicon",
+"It's made of silicon, which sits between a conductor and an insulator. Pure, it holds nearly all its electrons. Add a pinch of phosphorus, and some electrons are left over, free to wander. That's called n type. Add boron instead, and some electrons are missing. Each empty place is a hole. When a neighbour drops in, the hole has moved. That's called p type."
+],
+[
+"partsmap",
+"Put the plain switch beside it. The two ends of the wire, become two ends of n type silicon. The gap, becomes p type silicon between them, with holes that catch any electron that strays in. And the rod, becomes a metal plate, called the gate."
+],
+[
+"channel",
+"But what about the piece? Nothing drops in. Instead, put plus charge on the gate. It pulls electrons in, right under it. That layer is the channel, and it does the piece's job. It fills the gap."
+],
+[
+"nmos",
+"This kind is an n-MOS. Gate high, the piece is in. Gate low, it's out. And the gate never touches the silicon. A thin layer of glass lies between. Only the pull gets across."
+],
+[
+"draw",
+"So from now on, we draw it like this. The two ends. The gap, with its channel. And the gate beside it."
+],
+[
+"tryn",
+"First try. Put one between our new wire and ground. And let X work the gate."
+],
+[
+"tryone",
+"X is one. The channel is there. Our wire is joined to ground, so it's at zero. Just what we wanted."
+],
+[
+"tryzero",
+"X is zero. The channel is gone. So now, what is our wire joined to? Nothing."
+],
+[
+"isnt",
+"Isn't nothing the same as zero? No. Zero means joined to ground, and held there. This wire is just left alone, with whatever charge it has."
+],
+[
+"float",
+"We say that this wire is floating. A little charge leaks in, or out, and it drifts. And when a wire next to it goes high, the charge there pulls on the electrons here, and ours jumps. The next gate may read zero, or one."
+],
+[
+"pullup",
+"So something must pull it up. Why not just join it to one volt, all the time?"
+],
+[
+"short",
+"Then X goes high, and there's a road straight from the supply to ground. Current pours through. And plain metal conducts far better than the transistor, so our wire stays up near one."
+],
+[
+"resist",
+"So make the road narrow. This is a resistor. A strip of poor conductor, where charge keeps bumping into atoms, so less of it gets through each second."
+],
+[
+"resup",
+"X is zero. The transistor is off, and the resistor fills our wire, up to one volt. Good."
+],
+[
+"resdown",
+"X is one. Now one pulls up, and the other pulls down. The transistor conducts nine times better."
+],
+[
+"tenth",
+"The same current squeezes through both, and the harder part uses up more of the push. Nine tenths across the resistor. One tenth across the transistor. So our wire sits at a tenth of a volt. Low enough to count as zero."
+],
+[
+"works",
+"So it works, and early chips were built much like this. But look what it does while it waits. Just to hold a zero, current runs from supply to ground, and never stops."
+],
+[
+"watts",
+"How bad is that? A watt tells you how fast energy is used. Lifting an apple by one metre, every second, takes about one watt. This circuit burns only ten millionths of that."
+],
+[
+"billion",
+"But a chip has about a billion of them. A thousand, times a thousand, times a thousand. With half of them low, that's five thousand watts. As much as two or three electric kettles, in one chip."
+],
+[
+"bigger",
+"Why not a bigger resistor? Less current, less heat. But that same current has to fill the wire. Ten times less heat, ten times slower."
+],
+[
+"wish",
+"What we really want is a pull that knows when to let go. Strong when X is zero, and gone when X is one."
+],
+[
+"twin",
+"That's our second plain switch, the one that rests closed. As a transistor, it's called a p-MOS. Everything is turned over. Its two ends are full of holes, places where an electron is missing. And one end is fastened to the supply."
+],
+[
+"twinon",
+"With the gate at zero, the plate is negative, compared with the silicon beside it. So it pushes electrons away, and draws holes in. The channel is there. Raise the gate to one, and the difference is gone. So is the channel. A small ring marks this kind."
+],
+[
+"invset",
+"Now set up the whole thing, slowly. Here is the battery. From its plus end, the supply, along the top. From its minus end, ground, along the bottom."
+],
+[
+"invp",
+"On top, the p-MOS. Its upper end is fastened to the supply, right here."
+],
+[
+"invn",
+"Below, the n-MOS. Its lower end is fastened to ground, here."
+],
+[
+"invout",
+"Their two free ends meet in one contact. And from there, a wire leads out. That's our output."
+],
+[
+"invin",
+"Now the gates. One wire comes in from the door. That's X. At this contact it splits, up to one gate, and down to the other. So both always get the same message."
+],
+[
+"invname",
+"This is called an inverter. X goes in, and not X comes out. One wire gives the same order to two switches, that do the opposite of each other. So one lets go just when the other takes hold."
+],
+[
+"twoway",
+"Now look at the door beside it. Two plain switches, with one wire between them. Ours is built the same way. The rod became a wire, and each piece became a channel. But the order is turned over. Up there, the door's switch goes in at one, and ours goes in at zero. So that pair copies the door, and ours says the opposite. People call such a pair a two-way switch. But there's no new kind of switch in it. It's two plain ones, with one output."
+],
+[
+"invzero",
+"Open the door. X is zero. The lower one is out, and the upper one conducts. So follow the path. From the plus end of the battery, along the supply, through the p-MOS, and onto our wire."
+],
+[
+"plusway",
+"Remember, I'm following plus charge, as on every drawing. The electrons go the other way."
+],
+[
+"stops",
+"The wire fills, until it's at one volt. Then nothing pushes any more, and the flow stops. But it's solid metal. How can it fill?"
+],
+[
+"cap",
+"It can hold extra charge. How much it takes, to raise a thing by one volt, is called its capacitance. Why does it take any? Because plus pushes plus away. Each bit you add makes the next one harder to add. But put other metal close by, behind thin glass. Minus gathers there, and pulls back. Now more fits in, for the same volt."
+],
+[
+"load",
+"So our output holds charge in two places. Along the wire itself, because other metal is all around it. And on the next gates, because each gate is a plate behind thin glass."
+],
+[
+"howmuch",
+"How much? For a short wire and a few gates, about six thousand electrons' worth. Through one transistor, that takes around ten millionths of a millionth of a second. In that time, light gets three millimetres far."
+],
+[
+"invone",
+"Now shut the door. X is one. The upper one lets go. The lower one conducts. So the charge on our wire runs down through the n-MOS, along ground, and back to the minus end of the battery."
+],
+[
+"path",
+"Now look for an open road from supply to ground. With X at zero, it's cut here. With X at one, it's cut here. So while it waits, nothing flows, except a tiny leak."
+],
+[
+"never",
+"And if both conducted? Then supply and ground would be joined. Our wire would be stuck half way, neither zero nor one. And the current would be five times worse than with the resistor."
+],
+[
+"change",
+"For a moment, that really happens. X can't jump. On its way from zero to one, between point four and point six, both channels are there, both weak. So X should cross quickly. Then it's over."
+],
+[
+"curve",
+"Let's draw that journey. Along the bottom, what goes in. Up the side, what comes out."
+],
+[
+"dots",
+"Zero in, one out. One in, zero out. Now slide slowly from one to the other."
+],
+[
+"cliff",
+"It hardly moves. Then, near the middle, it falls off a cliff. Then it's flat again."
+],
+[
+"steep",
+"Why so steep? As X rises, the bottom one gets stronger, and the top one gets weaker, both at once. So as soon as one is ahead, it wins almost completely."
+],
+[
+"clean",
+"So give it a tired one, only point six of a volt. Out comes a zero, so good that you can't see the difference here. It doesn't only flip. It cleans."
+],
+[
+"pay",
+"So what does the battery pay? Only for changes. To fill the wire, every bit of charge leaves the battery at one volt. The first bits land on a wire that's still at zero. They drop the whole way, and that energy turns into heat in the transistor."
+],
+[
+"half",
+"The last bits hardly drop at all. So on the way up, half the energy is lost as heat. The other half sits on the wire, until it's drained. Then that turns into heat too."
+],
+[
+"fifty",
+"One round trip costs almost nothing. But take a billion wires. Let one in twenty go up and down, a billion times a second. That's fifty watts. This is why a busy chip gets hot, and an idle one stays cool."
+],
+[
+"wanlass",
+"Frank Wanlass and C T Sah showed this pairing in nineteen sixty-three. It's called CMOS. The C is for complementary. Two kinds that complete each other. Today, nearly every digital chip is built this way."
+],
+[
+"revq",
+"But why is the p-MOS on top? Let's swap them, and see. n-MOS above. p-MOS below."
+],
+[
+"revone",
+"X is one. The upper one conducts, and our wire climbs. So it doesn't even turn X over. One gives one. And look. It stalls."
+],
+[
+"lead",
+"Why? A channel needs the gate to be higher than the end where the electrons come in, here by about point four of a volt. In this place, that end is our own wire. And it's climbing."
+],
+[
+"stall",
+"The gate is at one. When the wire reaches point six, the lead is down to point four. The channel fades. That's a weak one."
+],
+[
+"revzero",
+"X is zero, and it goes wrong from the other side. The p-MOS drains our wire to point four, and lets go. That's a weak zero."
+],
+[
+"chain",
+"Let a weak one work the next gate like this. Point six in, point two out. And the one after that never switches on. Three gates, and our one is gone."
+],
+[
+"ground",
+"So why is it fine the right way round? With the n-MOS below, the electrons come in from ground, and ground doesn't move. The lead stays a full volt, and the wire goes all the way to zero."
+],
+[
+"ptwin",
+"p-MOS is the mirror. Its fixed end is the supply. So it pulls up all the way, but gets stuck pulling down. Each does the job it's good at. p-MOS above, n-MOS below."
+],
+[
+"lampon",
+"So put them back. Let our output work one bigger transistor, and that one works the lamp. Door open, light on. Door shut, light off. There's our fridge."
+],
+[
+"doors",
+"Now a bigger fridge, with two doors. A second door needs a second wire, and a second wire needs its own letter. Y."
+],
+[
+"cases",
+"First, list the cases again. X can be two things. For each of those, Y can be two things. Two times two. Four rows, and no others."
+],
+[
+"row",
+"Now take two plain switches, and put them in one wire. X, then Y. The current has to cross both gaps."
+],
+[
+"rowrun",
+"Both out. Dark. Only Y in. There's still a gap at X. Dark. Only X. The gap is at Y. Dark. Both in. No gap left. Light."
+],
+[
+"times",
+"Now read it as numbers. Zero times zero. Zero times one. One times zero. One times one. That's multiplication. One gap kills the whole row, the way one zero kills a whole product. So we write X Y, and say, X and Y."
+],
+[
+"side",
+"What if either one should be enough? Then give the current two roads. Side by side."
+],
+[
+"siderun",
+"Both out. No road. Dark. Only Y. The lower road. Light. Only X. The upper road. Light. Both. Two roads. Light."
+],
+[
+"plus",
+"Zero plus zero is zero. Zero plus one is one. One plus zero is one. That's addition. But one plus one should be two."
+],
+[
+"cheat",
+"So is it cheating to call this plus? It's a different question. School asks, how many roads? We ask, is there a road? One, or two, the answer is yes."
+],
+[
+"oneone",
+"And yes is one. So here, one plus one is one. We write X plus Y, and we say, X or Y."
+],
+[
+"shannon",
+"These names are a choice. In nineteen thirty-eight, Claude Shannon wrote the famous paper on this, and he chose the other way. A gap was one, so a row was plus. That works too. Just never mix them."
+],
+[
+"again",
+"Now side by side again. But the second switch isn't Y. It carries that mark. Not X. Its piece is in when X is zero."
+],
+[
+"whywould",
+"Why would anyone connect these two? Not to build something useful. It's a test. Can you ever find a moment with no road?"
+],
+[
+"lawone",
+"X is one. The top road. X is zero. The bottom road. And X has no third value."
+],
+[
+"law",
+"So there is always a road. X plus not X is one."
+],
+[
+"rowlaw",
+"Now the same two, in a row. X is one, and there's a gap here. X is zero, and there's a gap here. Never a road. X times not X is zero."
+],
+[
+"safe",
+"And that's our inverter. One of the two is always in, so the wire never floats. They're never both in, so supply and ground are never joined. Those two laws keep it safe."
+],
+[
+"late",
+"On a real chip, not X is made from X, so it comes a moment late. For that moment, both laws can break. They're true once the wires have settled."
+],
+[
+"light",
+"Now the light for two doors. It should go out only when both are shut. So fill in the list first. One. One. One. Zero."
+],
+[
+"nset",
+"Now set up the circuit. The battery. The supply. Ground. And our output wire, with nothing joined to it yet."
+],
+[
+"nrow",
+"Zero means joined to ground, and only when X and Y are both one. So below, an n-MOS for X. And under it, in the same road, an n-MOS for Y. A row."
+],
+[
+"nfloat",
+"But whenever that row is cut, the output floats. So something above must conduct, exactly when the row doesn't."
+],
+[
+"ntop",
+"What cuts the row? X at zero, or Y at zero. One is enough. Or, means side by side. In when it's zero, means p-MOS. So a p-MOS for X. And beside it, a p-MOS for Y."
+],
+[
+"ngate",
+"Now the gates. X comes from the left, to one above, and one below. Y comes from the right, to one above, and one below. A dot means the wires are joined. Here, there's no dot. The output hops over Y, and they don't touch."
+],
+[
+"nanda",
+"Both doors open. The row is cut twice. Both on top conduct. Charge flows onto the output. One."
+],
+[
+"nandb",
+"Shut only the right one. The row is still cut at X. And the p-MOS for X still holds the wire up. One."
+],
+[
+"nandc",
+"Only the left one. Now the row is cut at Y, and the p-MOS for Y holds it up. One."
+],
+[
+"nandd",
+"Both shut. The top lets go, and the row conducts. The charge runs off to ground. Zero. The light is out."
+],
+[
+"nand",
+"It does the opposite of and. Not and. So it's called NAND. Zero, only when everything is one. Because a row needs every piece, and one gap breaks it."
+],
+[
+"norwant",
+"Now a different wish. A lamp that lights only when both doors are open. Fill in the list. One. Zero. Zero. Zero."
+],
+[
+"norbelow",
+"So either door alone must pull the output down. Two roads to ground. An n-MOS for X, and beside it, an n-MOS for Y."
+],
+[
+"norabove",
+"Above, it must conduct only when both are zero. So the two p-MOS go in one road. X, then Y. And the gates are joined just as before."
+],
+[
+"nora",
+"Both zero. The row above conducts, and nothing below does. One."
+],
+[
+"norb",
+"Only Y. Its n-MOS pulls the wire down. And its p-MOS cuts the row above. Zero."
+],
+[
+"norc",
+"Only X. The same, on the other side. Zero."
+],
+[
+"nord",
+"Both. Two roads down, and two gaps above. Zero."
+],
+[
+"norname",
+"It's one only when neither is one. Not or. So it's called NOR. Two roads down, so any single one is enough to make a zero."
+],
+[
+"any",
+"So the top is always the mirrored half of the bottom. Wherever there's a row below, go side by side above. Wherever it's side by side below, make a row above."
+],
+[
+"onlynot",
+"See what keeps happening? Not X. Not and. Not or. In every one, a high input pulls the output down. A single stage like this can only say no."
+],
+[
+"and",
+"So if you need a plain and, make a NAND, and turn it over with an inverter. Four transistors, and two. Six. The simpler word costs more. The same goes for a plain or."
+],
+[
+"twice",
+"One last thing. Go back to the NAND, and read its output twice."
+],
+[
+"below",
+"From below. It's zero when X times Y is one. So it's the opposite of all that. One long bar."
+],
+[
+"above",
+"From above. It's one when X is zero, or when Y is zero. Not X, plus not Y. Two short bars."
+],
+[
+"equal",
+"But it's one wire. It can't have two answers. So these are equal."
+],
+[
+"words",
+"Say it with doors. They're not both shut. That's the same as, the left is open, or the right is open."
+],
+[
+"cut",
+"Look at the sign. The long bar asks for a broken row, and one gap is enough to break it. That's why the times turns into a plus."
+],
+[
+"forget",
+"Forget to turn it, and see what happens. Left shut, right open. Not X is zero. Not Y is one. Zero times one is zero. But the light is on."
+],
+[
+"nother",
+"The NOR gives the other half. Below, zero when either is one. Above, one when both are zero. Not either, is the same as not this one, and not that one."
+],
+[
+"morgan",
+"These two are De Morgan's laws, after Augustus De Morgan, who wrote them down in the eighteen hundreds. To open up a long bar, cut it, and turn the sign over."
+],
+[
+"can",
+"So now we can build not. We can build NAND, and NOR. And since each output is a full zero, or a full one, it can work the next gate, as often as we like."
+],
+[
+"next",
+"But two wires in means four rows, and each answer can be zero or one. So how many different gates are there? And do we have to build them all?"
+]
 ]

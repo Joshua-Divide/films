@@ -4,43 +4,55 @@
   "What adding means for wires"
  ],
  [
+  "rail",
+  "Two marks, not ten"
+ ],
+ [
+  "price",
+  "What a column means"
+ ],
+ [
+  "count",
+  "Counting with two marks"
+ ],
+ [
+  "tens",
+  "Adding by hand"
+ ],
+ [
   "list",
   "One big list, or one column?"
  ],
  [
-  "pick",
-  "A table becomes a circuit"
+  "job",
+  "From a table to a circuit"
  ],
  [
-  "done",
-  "Why not stop here?"
+  "third",
+  "Three wires come in"
  ],
  [
-  "proof",
-  "The safe moves"
+  "hunt",
+  "Twelve switches become five"
  ],
  [
-  "back",
-  "Twelve switches to five"
- ],
- [
-  "stays",
-  "The digit that stays"
- ],
- [
-  "mirror",
-  "The mirrored half, and the bill"
- ],
- [
-  "brick",
-  "The same thing from NANDs"
+  "gates",
+  "The full adder, opened up"
  ],
  [
   "line",
-  "Four columns run, and time passes"
+  "Four in a row"
+ ],
+ [
+  "atonce",
+  "It takes time"
+ ],
+ [
+  "over",
+  "Off the end"
  ],
  [
   "end",
-  "Let go"
+  "One answer too many"
  ]
 ]

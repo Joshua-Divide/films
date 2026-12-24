@@ -4,24 +4,20 @@
   "A beep nobody decided"
  ],
  [
-  "not",
-  "The first shape: NOT"
+  "job",
+  "One gate, opened: NOT"
  ],
  [
   "and",
-  "AND and OR"
+  "AND, and why NAND comes first"
  ],
  [
-  "nand",
-  "NAND, from the metal up"
+  "or",
+  "OR and NOR"
  ],
  [
-  "nor",
-  "NOR, and which is better"
- ],
- [
-  "three",
-  "More than two inputs"
+  "time2",
+  "Gates take time"
  ],
  [
   "stairs",
@@ -29,7 +25,7 @@
  ],
  [
   "many",
-  "All sixteen gates"
+  "Why there are exactly sixteen"
  ],
  [
   "read",
@@ -44,15 +40,11 @@
   "One gate builds them all"
  ],
  [
-  "cant",
+  "cant2",
   "Why AND and OR are not enough"
  ],
  [
-  "time",
-  "Time, and the buffer"
- ],
- [
-  "endb",
+  "path",
   "Click"
  ]
 ]

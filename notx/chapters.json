@@ -1,23 +1,63 @@
 [
  [
   "fridge",
-  "A wire that needs a name"
+  "A light that works backwards"
+ ],
+ [
+  "charge",
+  "Charge, conductor, voltage, current"
+ ],
+ [
+  "other",
+  "Two plain switches, one push"
+ ],
+ [
+  "chip",
+  "Supply, ground and a message wire"
+ ],
+ [
+  "depends",
+  "X: a name for a wire"
  ],
  [
   "want",
-  "Making the opposite"
+  "Not X, and the list of cases"
  ],
  [
-  "short",
-  "A resistor that pulls up"
+  "parts",
+  "From a plain switch to a transistor"
  ],
  [
-  "wish",
-  "The twin: a working NOT"
+  "tryn",
+  "First try: a wire that floats"
  ],
  [
-  "curve",
-  "What if X is in between?"
+  "pullup",
+  "A resistor, and what it costs"
+ ],
+ [
+  "twin",
+  "The second kind of transistor"
+ ],
+ [
+  "invset",
+  "The inverter, set up slowly"
+ ],
+ [
+  "invzero",
+  "Follow the charge"
+ ],
+ [
+  "never",
+  "Never both, and the moment of change"
+ ],
+ [
+  "pay",
+  "What the battery pays"
+ ],
+ [
+  "revq",
+  "Why p on top and n below"
  ],
  [
   "doors",
@@ -32,19 +72,23 @@
   "X next to not X"
  ],
  [
-  "hidden",
-  "Two halves in every output"
+  "light",
+  "NAND, part by part"
  ],
  [
-  "nanda",
-  "NAND and NOR"
+  "norwant",
+  "NOR, part by part"
  ],
  [
-  "onlynot",
-  "Why every gate says not"
+  "any",
+  "Why every gate says no"
  ],
  [
   "twice",
   "One wire, two ways to say it"
+ ],
+ [
+  "can",
+  "What we can build now"
  ]
 ]

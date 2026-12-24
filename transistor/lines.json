@@ -1,27 +1,123 @@
 [
  [
+  "plain",
+  "This is the plain switch from the last film. One wire, with a gap in it. And one piece of metal that fits the gap. Piece in, and current flows. Piece out, and it stops."
+ ],
+ [
+  "wish",
+  "But a piece that moves is slow, and one day it wears out. A computer needs billions of switches, and some of them flip billions of times a second. No moving piece of metal can do that."
+ ],
+ [
   "lump",
-  "This is a lump of silicon. It's solid. Nothing inside it turns, or slides, or bends."
+  "And this is a transistor, drawn about a million times too big. It's one solid lump. Nothing inside it turns, or slides, or bends. There's no gap to see, and no piece to lift."
  ],
  [
   "ask",
-  "And yet one wire can tell it to carry current, and then tell it to stop. How?"
+  "And yet this one wire can tell it to carry current, and then tell it to stop. How?"
+ ],
+ [
+  "map",
+  "The parts do match. The two ends of the wire are here, and here. The gap is this stretch in the middle. The piece that drops in will be a crowd of electrons. And the hand that moves it, is the voltage on this wire."
+ ],
+ [
+  "plan",
+  "To see how that works, we go down to the electrons first. Then we build this thing from the bottom up, one layer at a time. And only then do we switch it on."
+ ],
+ [
+  "found",
+  "First, the words we need. Two electrons push each other away, without touching. An electron and the core of an atom pull each other together."
+ ],
+ [
+  "chg",
+  "Whatever does this pushing and pulling is called charge. There are two kinds, named plus and minus. The same kind pushes apart. Unlike kinds pull together. An electron is minus, and an atom's core is plus. Nobody has found a cause below that one."
+ ],
+ [
+  "zeroq",
+  "A whole atom has as much minus as plus. So from outside, it counts as zero."
+ ],
+ [
+  "curr",
+  "When charge moves along a wire, that's a current. We count how much goes past one place in a second. The unit is the amp. One amp is about six billion billion electrons, every second."
+ ],
+ [
+  "volt",
+  "And what gets it moving? A battery. One end is crowded with electrons. That's the minus end. The other end is short of them. That's the plus end. So an electron is pushed away from one, and pulled to the other."
+ ],
+ [
+  "vterm",
+  "How strongly, is the voltage. It's the energy that each bit of charge gives up between two places, and it's measured in volts. Always two places, like the height between two floors. One place alone has no voltage. So we'll always say where we measure from."
+ ],
+ [
+  "loop0",
+  "And it needs a closed loop. Fasten only one end, and nothing keeps flowing. Fasten both, and it runs all the way round."
  ],
  [
   "need",
   "Start with what current needs. Charge, that is free to move."
  ],
  [
-  "copper",
-  "In copper, every atom lets go of about one electron. So copper always carries. You can't tell it to stop."
+  "cuatom",
+  "Take copper. A copper atom has twenty-nine electrons. Twenty-eight of them sit close in, held tight. The last one is alone, on the outside."
  ],
  [
-  "glass",
-  "In glass, every electron is held. Give it an ordinary push, and nothing moves. You can't tell it to start."
+  "cupack",
+  "Now pack copper atoms side by side, as they are in a wire. The last electron is pulled by its own atom. But the next atom is just as near, and pulls just as hard. And so does the one after that."
+ ],
+ [
+  "cusea",
+  "So it belongs to no atom in particular. It belongs to the whole piece. Every atom gives about one, and they all wander through the metal together."
+ ],
+ [
+  "cond",
+  "A material like that is called a conductor. It's full of charge that is free to move, and copper is one of the best there is. The cause is that last electron. Nothing ties it to one place, so even the smallest push sets it drifting."
+ ],
+ [
+  "cucount",
+  "How many are there? In one cubic millimetre of copper, a cube the size of a grain of sand, about eighty-five billion billion."
+ ],
+ [
+  "custop",
+  "So copper always carries. You can't tell it to stop."
+ ],
+ [
+  "glat",
+  "Now glass. It's made of silicon and oxygen. Here, the outer electrons are busy. Most of them hold two atoms together. The rest stay close to one atom. Each one has its place, and every place is taken."
+ ],
+ [
+  "gljump",
+  "So before an electron can travel, it has to be torn out of its place. That takes energy. And it has to come all in one go. A big jump."
+ ],
+ [
+  "ev",
+  "How big? We need a unit. Let one volt pull one electron across. The energy it picks up on the way is called one electron volt. Two volts, two electron volts. That's all the word means. One electron, times one volt."
+ ],
+ [
+  "glnum",
+  "In glass, the jump is about nine electron volts. And the warmth of a room hands out about one fortieth of one. So in glass, as good as nothing ever gets loose."
+ ],
+ [
+  "insul",
+  "So glass is an insulator. The word comes from island. Its charge can't travel. Connect a battery, and every electron leans a little towards the plus. But it stays in its place. The cause is the size of that jump."
+ ],
+ [
+  "glbig",
+  "And a stronger battery? Its push is shared out along millions of atoms. From one atom to the next, hardly any of it is left. Nowhere near nine. So you can't tell glass to start."
  ],
  [
   "want",
   "We need something in between. A material where we decide how many electrons are free."
+ ],
+ [
+  "semi",
+  "Silicon sits in between. Its electrons have their places too. But the jump out of them is only about one point one."
+ ],
+ [
+  "semit",
+  "That's a semiconductor. Semi means half. The jump is small enough, that warmth sets a few electrons free. And it's big enough, that most of them stay. So how many are free, is something we can change."
+ ],
+ [
+  "secount",
+  "Look at that grain again. In copper, eighty-five billion billion free electrons. In glass, as good as none. In pure silicon, about ten million. And that is the number we're going to change."
  ],
  [
   "atom",
@@ -34,6 +130,10 @@
  [
   "share",
   "Put two atoms side by side, and they share. One electron from each. That pair is what holds them together."
+ ],
+ [
+  "bond",
+  "A shared pair like that is called a bond. Why does it hold? The two electrons spend most of their time between the two cores. Both cores are plus, so both are pulled towards the middle."
  ],
  [
   "net",
@@ -64,6 +164,10 @@
   "How often? At room temperature, there's about one free electron, for every five trillion atoms."
  ],
  [
+  "rarefeel",
+  "Five trillion is hard to picture. So count them. One atom every second, day and night. You'd meet the first free electron after about a hundred and sixty thousand years."
+ ],
+ [
   "hole",
   "And look at what it left behind. An empty place. That's called a hole."
  ],
@@ -80,6 +184,14 @@
   "And wherever the hole is, one electron is missing, so the plus of the core shows through. The hole travels like a small positive charge."
  ],
  [
+  "holet",
+  "So a hole is one missing electron, and it acts like a charge of its own. It moves, because a neighbour can always drop in. And it counts as plus, because one minus is gone."
+ ],
+ [
+  "hnot",
+  "Two things it is not. It's not a missing atom. Every atom is still here. And it's not a charged atom, which sits still. The hole passes from one atom to the next."
+ ],
+ [
   "few",
   "Still, one in five trillion is far too few. And we can't run a chip red hot. So we cheat."
  ],
@@ -92,12 +204,24 @@
   "Four of them go into the four pairs. The fifth has no pair to join. It's held so weakly, that the warmth of the room sets it free."
  ],
  [
+  "weak",
+  "How weakly? It takes about one twentieth of an electron volt to free it, not one point one. It has no bond to break. And the silicon all around softens the pull of its core."
+ ],
+ [
+  "dope",
+  "Putting in a few foreign atoms on purpose is called doping. It works, because the new atom takes the place of an old one, but brings a different number of electrons."
+ ],
+ [
   "shoot",
   "How do you get it in there? You fire phosphorus into the silicon, and then bake it, so the atoms settle into the pattern."
  ],
  [
   "million",
   "You don't need much. One phosphorus atom, for every million of silicon. And there are now five million times more free electrons."
+ ],
+ [
+  "milfeel",
+  "This is what a million looks like. A thousand rows, with a thousand atoms in each. And one of them, just one, is phosphorus."
  ],
  [
   "charged",
@@ -112,6 +236,10 @@
   "This is called n type. N for negative, because what moves is negative."
  ],
  [
+  "nterm",
+  "So n type has two kinds of charge in it. Electrons that wander, and plus squares that can't. But n type does not mean negatively charged. There are as many of one as of the other."
+ ],
+ [
   "boron",
   "Now do the opposite. Boron has only three outer electrons. So one of its pairs has an empty place. A hole."
  ],
@@ -122,6 +250,10 @@
  [
   "ptype",
   "This is p type. P for positive, because what moves acts positive. And the total, again, is zero."
+ ],
+ [
+  "pterm",
+  "So p type is the mirror image. Holes that wander, and minus squares that can't. The cause is the boron. It came with one electron too few."
  ],
  [
   "real",
@@ -164,6 +296,10 @@
   "In between is a strip where almost nothing is left that can move. It's been emptied. The word for that is depleted. So this is the depletion zone."
  ],
  [
+  "zterm",
+  "Remember its two halves. Bare plus squares on the n side. Bare minus squares on the p side. They hold a push between them, and that push keeps everything that can move out of the zone."
+ ],
+ [
   "free",
   "Wait. If there's always a push in there, could it light a lamp for nothing? No. The push and the wandering cancel out. There's nothing left over to take."
  ],
@@ -172,8 +308,24 @@
   "Let's draw that push. The silicon stays flat. Above it, we draw how much energy an electron needs, just to be there."
  ],
  [
-  "slope",
-  "In the n type, low. In the p type, high. The border is a slope. So for an electron, the p type is up a hill."
+  "hflat",
+  "Start with one electron, deep in the n type. All around it, plus and minus cancel. Moving it costs nothing. So here, the line stays flat."
+ ],
+ [
+  "hpush",
+  "Now take it into the zone. The bare plus squares behind it pull it back. The bare minus squares ahead push it back. So every step has to be paid for, with energy."
+ ],
+ [
+  "hsum",
+  "Add up what it has cost so far. One step. Two. Three. The more it has cost, the higher we draw the line. So in the zone, the line climbs."
+ ],
+ [
+  "hpast",
+  "On the far side, plus and minus cancel again. No push, so no more cost. The line is flat, but high up. In our example, by about eight tenths of an electron volt."
+ ],
+ [
+  "hball",
+  "Let it go in the zone, and it gets that energy back, as speed. It runs down again, like a ball on a hill. But nothing here is really higher up. The height is energy, and only energy."
  ],
  [
   "careful",
@@ -184,36 +336,140 @@
   "The electrons are down here. Heat keeps throwing them up the slope. Nearly all of them fall back."
  ],
  [
+  "few2",
+  "Heat hands out about one fortieth of an electron volt. The hill is eight tenths. At any moment, fewer than one electron in a trillion has enough to stand on top."
+ ],
+ [
+  "hhole",
+  "And a hole? For a hole, it's all the other way round. It's plus, so the plus squares push it back. Its low ground is the p type. And the n type is its hill."
+ ],
+ [
+  "cont",
+  "Can a battery push a current through this? First, it has to be joined on. So each end gets a plate of metal, fixed tight to the silicon. That's a contact. Electrons can pass through it, from wire to silicon, and back."
+ ],
+ [
+  "hook",
+  "Here's the battery, with its two ends, plus and minus. One wire goes from the plus, to the contact on the n side. One wire goes from the minus, to the contact on the p side."
+ ],
+ [
+  "trace",
+  "Follow it round once. From the plus, to the n type, over the border, through the p type, and back to the minus. One closed loop. So if anything can flow, it has a way."
+ ],
+ [
   "wider",
-  "So, does the hill block a current? Put the plus of a battery on the n side. It pulls the electrons away. The empty strip gets wider. The hill gets higher. Blocked."
+  "Does it flow? The plus pulls the electrons to its contact, away from the border. The minus pulls the holes to the other one. So the empty strip gets wider. And the hill gets higher. Blocked."
+ ],
+ [
+  "unhook",
+  "Now take both wires off. Cross them over. And fasten them again. Minus on the n side. Plus on the p side."
  ],
  [
   "turn",
-  "Now turn the battery around. The hill gets lower, and electrons pour over. It conducts."
+  "Now the minus pushes the electrons towards the border. The plus pushes the holes towards it. The strip gets thinner. The hill gets lower. And electrons pour over. It conducts."
+ ],
+ [
+  "feed",
+  "And it doesn't run dry. Each electron that gets over meets a hole, and fills it. But at the p contact, the plus pulls an electron out. And that leaves a new hole."
  ],
  [
   "diode",
-  "So one border is a one way door. It's called a diode. Useful, but nobody is working the door."
+  "So this border is a one way door. It's called a diode, or a rectifier. The cause is the hill. One way round, the battery lowers it. The other way round, the battery raises it."
+ ],
+ [
+  "dsw",
+  "But that's not a switch. Put them side by side. Each has its own battery, and its own lamp. This way round, both are lit."
+ ],
+ [
+  "dsw2",
+  "Now turn both batteries round. The diode goes dark. The switch doesn't care. With its piece in, it's metal all the way, and metal carries both ways."
+ ],
+ [
+  "dsw3",
+  "Turn them back, and lift the piece out. The switch goes dark, because we told it to. The diode can't be told anything. It only looks at the direction."
+ ],
+ [
+  "idea",
+  "So how do we make a switch out of borders? Two steps. First, put two of them back to back, so that no direction gets through. Then add a wire that can lower the hill between them."
  ],
  [
   "npn",
   "So put n type on both sides. Now there are two borders, facing opposite ways. Whichever way you push, one of them blocks."
  ],
  [
-  "ends",
-  "Name the ends by what the electrons do. They come in at the source. They leave at the drain."
+  "base",
+  "Now let's build the real thing, from the bottom. First, a block of p type silicon. It carries all the rest, so it's called the body. Inside are holes that wander, and minus squares that don't."
+ ],
+ [
+  "wells",
+  "Now two places on top are left open, and phosphorus is fired in. Far more of it than there was boron. Its electrons fill all the holes there, and plenty are left over. So these two places turn into n type."
+ ],
+ [
+  "slice",
+  "Cut the block down the middle, and look at the cut. Two pools of electrons, sunk into the body. And wherever n type meets p type, there's an empty zone again. It wraps around both of them."
+ ],
+ [
+  "sname",
+  "This one lets the electrons in. So it's called the source. This one takes them away. So it's called the drain. They're built exactly alike. Only the battery will decide which is which."
+ ],
+ [
+  "glayer",
+  "Over the stretch between them, a very thin layer of glass. An insulator. So nothing should pass through here."
+ ],
+ [
+  "gname",
+  "On the glass, a plate that conducts. This is the gate. Like a gate in a fence, it will open the way between the other two, or close it."
+ ],
+ [
+  "metals",
+  "Last, the contacts. Metal on the source. Metal on the drain. Metal on the gate. And one underneath, for the body. Four places, where a wire can be fastened."
+ ],
+ [
+  "apart",
+  "Lift it apart once more. The body. The source and the drain. The glass. The gate. And its contacts. And together again."
+ ],
+ [
+  "mos",
+  "Its name is that stack, read from the top. Metal, for the gate. Oxide, which is the glass. Semiconductor, for the silicon. M, O, S. This is a MOS transistor."
  ],
  [
   "tie",
-  "The p type gets a wire too. We keep it at zero volts, the same as the source, so nothing pushes that door open."
+  "Now join it up, one wire at a time. First, the body is joined to the source. One wire, so one voltage. That way, nothing can push the source's own border open."
+ ],
+ [
+  "zero",
+  "And all our voltages are measured from here. So whatever is joined to the source, is at zero volts."
+ ],
+ [
+  "sup1",
+  "Here's the first supply. Its minus goes to the source. Its plus goes to the drain. It's set to one volt. So the drain is one volt above the source."
+ ],
+ [
+  "loop1",
+  "Follow its loop. From the plus, to the drain, through the silicon, out at the source, and back to the minus. So, does anything flow?"
+ ],
+ [
+  "drz",
+  "Look at the drain's border. There's a plus on its n side. We've seen that before. It's the way round that blocks. So the zone there gets wider."
  ],
  [
   "pull",
-  "Now put one volt on the drain. For an electron, the far side drops away. It would run down there if it could. But first comes the hill. And next to the source, the hill hasn't moved."
+  "And on the hill? For an electron, plus is downhill. So the drain's side drops away. An electron would run down there, if it could. But first comes the hill. And next to the source, the hill hasn't moved."
  ],
  [
   "off",
   "So that's what off looks like, inside a solid. There's no gap. There's a hill."
+ ],
+ [
+  "sup2",
+  "Now the second supply. Its minus goes to the source too. Its plus goes to the gate. And this one can be turned up slowly. For now, it's at zero."
+ ],
+ [
+  "loop2",
+  "Follow this loop. From the plus, up to the gate. And there it ends, at the glass. So no current can go round. All it can do, is put charge on the plate."
+ ],
+ [
+  "vnoti",
+  "So voltage on the gate, is not current into the gate. The voltage can stay on all day. Charge only moves while it changes."
  ],
  [
   "lower",
@@ -221,7 +477,7 @@
  ],
  [
   "plate",
-  "Electrons are pulled by plus. So hold a metal plate above the middle, and put plus charge on it. This is the gate."
+  "An electron is pulled by plus. So turn the second supply up a little. It takes some electrons out of the plate. What's left behind on it, is plus."
  ],
  [
   "touch",
@@ -229,15 +485,27 @@
  ],
  [
   "oxide",
-  "So put a thin layer of glass in between. No charge gets through. But the pull does."
+  "That's what the glass is for. No charge gets through. But the pull does."
  ],
  [
   "field",
-  "A charge pulls on other charges from a distance, even across empty space. That reach is called an electric field. And the thinner the glass, the stronger the pull below it."
+  "How can it pull without touching? Around every charge, there's a push or a pull on every other charge, even across empty space. That's called an electric field. And the closer the charge, the stronger it is. So the glass is made very thin."
+ ],
+ [
+  "hbefore",
+  "Now watch the holes. Before we touch the gate, they're spread all through the body. About one for every minus square."
  ],
  [
   "push",
   "Now raise the voltage on the gate, just a little. The plus on the plate pushes the holes away, deeper into the silicon."
+ ],
+ [
+  "hout",
+  "But it's already full of holes down there. So where do they go? The shove is passed on, down to the body's contact. There, an electron comes in from the wire, and fills a hole. One hole gone."
+ ],
+ [
+  "hback",
+  "And that electron is one that left the plate. The supply took it out at the top, and brought it round to the bottom. One more plus above the glass. One hole fewer below."
  ],
  [
   "naked",
@@ -268,12 +536,28 @@
   "So now there's a thin sheet of free electrons, from one end to the other. It's called the channel. The middle is still p type. But its top layer behaves like n."
  ],
  [
+  "chterm",
+  "It's only a few nanometres thick. And it isn't made of anything new. It's a crowd of electrons, held up against the glass by the plus above. Take the plus away, and there's no channel."
+ ],
+ [
+  "match",
+  "Now put the plain switch beside it. The two ends of its wire, are the source and the drain. Its gap, is the p type in the middle. The piece that drops in, is the channel. And the hand, is the voltage on the gate."
+ ],
+ [
+  "differ",
+  "But some things are different. Nothing solid moves. Only electrons and holes. When it's off, a tiny bit still leaks through. And with its body tied to the source, it only blocks while the drain is on the plus side."
+ ],
+ [
   "metal",
   "Could you do this to a strip of copper? No. Even in a strip a few atoms thick, the gate could change about one electron in a thousand. Copper is already full. Silicon works because it starts out almost empty."
  ],
  [
   "graph",
-  "How much gate voltage does it take? Let's measure. This way, the voltage on the gate. Upwards, the current that gets through. The drain stays at one volt."
+  "How much gate voltage does it take? Let's measure. The first supply stays at one volt. We turn the second one up, a little at a time. And each time, we read the current in the drain's wire."
+ ],
+ [
+  "gdraw",
+  "That gives two numbers for every try. So we draw them as one dot. How far across, is the voltage on the gate. How far up, is the current that got through."
  ],
  [
   "none",
@@ -292,6 +576,10 @@
   "The place where it lifts off is called the threshold. It isn't a wall. By custom, it's where the electrons under the glass are as crowded as the holes used to be."
  ],
  [
+  "thterm",
+  "A threshold is the sill of a doorway. Below it, you're outside. Here, it's the gate voltage where the hill has sunk so low, that the crowd begins to come over. In our example, four tenths of a volt."
+ ],
+ [
   "margin",
   "We choose where it sits, mostly by the boron and the glass. And we want it between low and high. Then a low that wobbles is still off. And a high that wobbles is still on."
  ],
@@ -308,16 +596,12 @@
   "Now something that confuses almost everyone. The electrons go this way. But engineers draw the current going that way."
  ],
  [
-  "guess",
-  "The names plus and minus come from Benjamin Franklin, about a hundred and fifty years before anyone found the electron. He had to guess. And the electron turned out to be the minus."
- ],
- [
-  "same",
-  "The arrow shows which way plus would go. Minus moving right, or plus moving left. Both ends finish with the same charge. So the arrow stayed. In our pictures, dots are electrons. The arrow is the current."
+  "older",
+  "That arrow is older than the electron. It shows which way plus would go. Minus moving right, or plus moving left. The two ends finish with the same charge. So the arrow stayed. In our pictures, dots are electrons. The arrow is the current."
  ],
  [
   "close",
-  "Take the gate back to zero. The electrons run back out through the ends. The holes return. And the hill is up again."
+  "Take the gate back to zero. The electrons run back out through the ends. The holes come back in, through the body's contact. And the hill is up again."
  ],
  [
   "cost",
@@ -332,32 +616,72 @@
   "That's what lets one switch work the next. The gate only gives the order. The current it lets through comes fresh from the power supply. So the next signal needn't be a worn copy of the last. How to wire them so that it arrives in full, we'll see in the next film."
  ],
  [
+  "cell",
+  "Here's one doing a real job, in the memory of a phone. One transistor, and one small plate that stores charge. Together, they remember one bit, a one or a zero."
+ ],
+ [
+  "cwrite",
+  "Gate high, and the channel opens. The supply pulls electrons out of the store, and leaves it plus. Gate low, and the way is shut. No electron gets back in. That's a one, remembered."
+ ],
+ [
+  "cread",
+  "To read it, open the gate again, and see whether the wire is pulled up."
+ ],
+ [
+  "cleak",
+  "But we said that off leaks a little. Electrons creep back in, and the plus fades. So the phone reads every one, and fills it up again, more than fifteen times a second."
+ ],
+ [
+  "cmany",
+  "Eight gigabytes of memory, is about sixty-nine billion of these."
+ ],
+ [
   "mirror",
   "This switch is on when its gate is high. Could we make one that does the opposite?"
  ],
  [
-  "swap",
-  "Swap everything. N type in the middle. P type at both ends. Now holes are the ones waiting at the ends."
+  "pbody",
+  "Build it again, with everything swapped. The body is n type. So inside are electrons that wander, and plus squares that don't."
+ ],
+ [
+  "pwells",
+  "Into two places on top, we fire a lot of boron. They turn into p type, full of holes. Around each one, an empty zone. Then the glass, the gate, and the contacts. The same stack as before."
+ ],
+ [
+  "pcarry",
+  "But now, holes do the carrying. A hole is plus, so it runs away from plus, and towards minus. So the source, where the holes come in, has to be on the plus side."
  ],
  [
   "vdd",
-  "And this time, tie the middle and the source to the high side. One volt. The drain sits at zero."
+  "One supply, one volt. Its plus goes to the source, and to the body. Its minus goes to the drain. And here, we count from the minus. So the drain is at zero, and the source is at one volt."
+ ],
+ [
+  "phill",
+  "Here's the hill, as a hole feels it. At the source, low. In the middle, high, because the n type is uphill for a hole. And at the drain, lower still, because that's where the minus is."
  ],
  [
   "ponef",
-  "Put the gate at one volt too. Gate minus silicon. One, minus one. Zero. No difference, so no pull. The holes are stuck behind a hill of their own. Off."
+  "Now the gate. Join it to the plus side too. Gate minus source. One, minus one. Zero. No difference, so no pull. The holes are stuck behind their hill. Off."
  ],
  [
   "pzero",
-  "Now put the gate at zero. But how can zero do anything? Do the same sum. Zero, minus one. Minus one. Next to silicon at one volt, a plate at zero is the negative one."
+  "Now move its wire over to the zero side. But how can zero do anything? Do the same sum. Zero, minus one. Minus one. Next to silicon at one volt, a plate at zero is the negative one."
  ],
  [
   "pon",
-  "It pushes electrons away, and pulls holes in from the source. A channel, made of holes. On. Because its gate is low."
+  "So it pushes electrons down, and out through the body's contact. The plus squares are left bare. The hill sinks. Holes come over from the source, and gather under the glass. A channel, made of holes. On. Because its gate is low."
  ],
  [
   "names",
-  "Each is named after what flows in it. n-MOS, and p-MOS. The last three letters are just the layers. Metal. Oxide, which is the glass. Semiconductor."
+  "So there are two kinds, each named after what flows in it. n-MOS, and p-MOS. One is on when its gate is high. The other is on when its gate is low."
+ ],
+ [
+  "pmatch",
+  "We've met that second one before. It's the plain switch that rests closed, and opens when its wire goes high. Low, both are on. High, both are off."
+ ],
+ [
+  "pstop",
+  "But there's a point where the match ends. That piece was held in by a spring. This channel is held by a difference, between the gate and the source. So the source has to be tied to the high side. Without that, a low gate means nothing."
  ],
  [
   "honest",
@@ -384,6 +708,10 @@
   "And on isn't perfect either. The channel is thin, and the electrons keep getting knocked off course. So it resists, and it warms up."
  ],
  [
+  "nano",
+  "How far can we shrink it? For that, we need a smaller unit. A nanometre. Cut one millimetre into a million slices. A hair is about eighty thousand of them wide. An atom of silicon, about a quarter of one."
+ ],
+ [
   "short",
   "Then make it smaller. A shorter channel is faster. But now the drain is so close, that it starts to pull the hill down by itself. The gate is losing its grip."
  ],
@@ -392,8 +720,12 @@
   "So make the glass thinner, for a stronger pull. By the early two thousands, it was a few atoms thick. And electrons started coming straight through."
  ],
  [
+  "tunt",
+  "That's called tunnelling. An electron isn't a tiny ball. It behaves like a wave, spread out a little. In the glass, that wave fades away fast. But if the glass ends before the wave does, sometimes the electron turns up on the other side."
+ ],
+ [
   "tunnel",
-  "That's quantum mechanics again. It's called tunnelling. A wall that thin isn't quite a wall. So chip makers moved to a layer made with hafnium. It can be thicker, and still pull as hard."
+  "So a wall that thin isn't quite a wall. That's quantum mechanics again, and it's as deep as we go. So chip makers moved to a layer made with hafnium. It can be thicker, and still pull as hard."
  ],
  [
   "fin",

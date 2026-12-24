@@ -1,7 +1,15 @@
 [
  [
-  "lump",
-  "What does current need?"
+  "plain",
+  "What are the parts of a switch?"
+ ],
+ [
+  "found",
+  "Charge, current and voltage"
+ ],
+ [
+  "need",
+  "Copper, glass, and something in between"
  ],
  [
   "atom",
@@ -24,8 +32,16 @@
   "The push, drawn as a hill"
  ],
  [
-  "npn",
-  "Two borders and three ends"
+  "cont",
+  "A battery across the border"
+ ],
+ [
+  "base",
+  "Building it, layer by layer"
+ ],
+ [
+  "tie",
+  "Two supplies"
  ],
  [
   "lower",
@@ -38,6 +54,10 @@
  [
   "along",
   "What moves the current?"
+ ],
+ [
+  "cell",
+  "One bit of a phone's memory"
  ],
  [
   "mirror",
