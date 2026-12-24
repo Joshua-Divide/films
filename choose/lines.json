@@ -1,0 +1,598 @@
+[
+ [
+  "open",
+  "Seven and three. Here is a circuit that adds them. Ten. Here is one that takes them away. Four. And here is one that multiplies them. Twenty-one."
+ ],
+ [
+  "who",
+  "All three have an answer ready. But there is only one display. So which answer gets there? And who says so?"
+ ],
+ [
+  "two",
+  "That's really two questions. How do you pick one wire out of many? And how do you point at one place out of many? A computer does both, billions of times a second."
+ ],
+ [
+  "wire",
+  "First, what do we have? Wires. This battery holds one volt between its two ends. Join a wire to the plus, and the wire is high. That's a one. Join it to the minus, and it's low. A zero."
+ ],
+ [
+  "stripe",
+  "In this film, a high wire has a yellow core. A low one is plain."
+ ],
+ [
+  "cur",
+  "The push between the two ends is called voltage. We count it in volts. Give the electrons a way round, from one end to the other, and they flow. That's a current. We count it in amps."
+ ],
+ [
+  "swi",
+  "And we have switches. One wire, one gap, and one piece that fits the gap. Drop it in, and the switch is closed. Lift it out, and it's open."
+ ],
+ [
+  "trans",
+  "A transistor is a switch with nothing to lift. Another wire works it, called its gate. This kind, n-MOS, closes when its gate is high. Its twin, p-MOS, closes when its gate is low. The small ring marks the twin. I'll go on drawing the piece, so you can see what's open."
+ ],
+ [
+  "three",
+  "There's a second thing called a gate. A few transistors, in a box with one job. NOT gives the opposite. AND gives a one, only if both are one. OR gives a one, if any of them is."
+ ],
+ [
+  "worths",
+  "How do wires say a number? Each wire has a worth. Eight, four, two, one. Every worth is double the next one. Now add up the wires that are high. Eight and two. Ten."
+ ],
+ [
+  "bits",
+  "So ten is one, zero, one, zero. And four is zero, one, zero, zero."
+ ],
+ [
+  "eight",
+  "Take only the wire worth eight. The adder says one. The other one says zero. And the display has one wire. So why not simply join them?"
+ ],
+ [
+  "drive",
+  "Let's see what is at the end of each of these wires. Here is the battery, with its plus rail on top, and its minus rail below. The last thing in each of these circuits is a pair of transistors, between those rails."
+ ],
+ [
+  "driveb",
+  "In the adder, the upper one is closed. So its wire is joined to the plus. In the other circuit, the lower one is closed. So that wire is joined to the minus."
+ ],
+ [
+  "joined",
+  "Now join the two wires. And follow the road. From the plus, through this transistor, across the new wire, through that transistor, to the minus. And back through the battery. Current runs all the way round, and does no work for anyone."
+ ],
+ [
+  "bump",
+  "What does it do there? Inside a closed transistor, the electrons are pushed through a thin layer of silicon. They keep bumping into atoms that are shaking. Each bump gives a little energy away. So the atoms shake more. That's heat."
+ ],
+ [
+  "amps",
+  "How much? Everything a current goes through resists a little, and we count that in ohms. Say each of the two has five thousand ohms. Together, ten thousand. One volt, divided by ten thousand ohms, is one ten-thousandth of an amp."
+ ],
+ [
+  "million",
+  "That's tiny. A small phone charger gives about one amp. But a chip has room for a million of these fights. Then it's a hundred amps, at one volt. A hundred watts of heat, only to argue."
+ ],
+ [
+  "half",
+  "And the argument has no winner. The two resist the same, so each uses up half of the push. The wire sits at half a volt. That isn't a one, and it isn't a zero. The next gate may read either."
+ ],
+ [
+  "strong",
+  "Couldn't one of them be made stronger? Then the stronger one always wins. That's a choice, but it was made in the factory, once, for ever."
+ ],
+ [
+  "orq",
+  "We do have a gate that takes two wires and never lets them fight. The OR. It only reads its inputs, and makes a new one from the supply. So OR the two answers together, wire by wire."
+ ],
+ [
+  "fourteen",
+  "One, one, one, zero. That's fourteen. Nobody said fourteen. An OR doesn't choose. It mixes."
+ ],
+ [
+  "quiet",
+  "It would only work if the others kept quiet. If every answer but one were held at zero. Remember that. We'll need it."
+ ],
+ [
+  "pair",
+  "We've had two answers and one lamp too many before. In the first film, there was a five, a six, and a message. Each lamp had its own loop. In each loop, one gap."
+ ],
+ [
+  "pairb",
+  "The piece for the six rests outside. A high message drops it in. The piece for the five rests in its gap. A high message lifts it out."
+ ],
+ [
+  "pairc",
+  "Low. The five is lit. High. The six is lit. One message, and two plain switches that do the opposite of each other."
+ ],
+ [
+  "take",
+  "We can use exactly that. Keep the two gaps, the two pieces, and the one message. Only take away the lamps. Instead, each wire now brings an answer."
+ ],
+ [
+  "names",
+  "The adder's wire we'll call Z. The other one, Y. And the message is X. It brings no answer at all. It only moves the pieces."
+ ],
+ [
+  "apart",
+  "Don't join anything yet. Each wire still has an end of its own. X is low. Z's piece is in, and Z's one arrives at its end. Y's piece is out, so that end is joined to nothing."
+ ],
+ [
+  "apartb",
+  "Now X is high. Y's piece drops in, and Y's zero arrives. Z's piece is out, and now this end is joined to nothing."
+ ],
+ [
+  "safe",
+  "Look at the two ends. Low, or high, only one of them is ever joined to anything. So now we may join them."
+ ],
+ [
+  "safeb",
+  "Wait. Isn't that the join that made all the heat? It is. But then, both wires were held, one up, and one down. Now there's always a gap in one of them. Start at the plus, and try to get to the minus. You can't."
+ ],
+ [
+  "sel",
+  "A wire like X is called a select wire. It doesn't carry the answer. It says whose answer gets through. The word comes from Latin. To pick apart."
+ ],
+ [
+  "notsw",
+  "So is this whole thing just a switch? No. A switch has one way through, and when it's open, nothing arrives. This has two ways through, a switch in each, and exactly one is always closed. So something always arrives. It's a chooser."
+ ],
+ [
+  "notadd",
+  "And it isn't adding. Two numbers go into both, and one comes out of both. But change the four to a five. The sum changes. The chooser is set to the ten, and doesn't even notice."
+ ],
+ [
+  "tabset",
+  "A chip has no pieces of metal to lift. It has gates. So start with a list of every case. Three wires come in, X, Y and Z. One goes out. Three wires, each low or high. That's eight rows. A list like this is called a truth table."
+ ],
+ [
+  "tabz",
+  "In the first four, X is low. So the answer copies Z. Zero, one, zero, one. And it doesn't care about Y at all."
+ ],
+ [
+  "taby",
+  "In the last four, X is high. So the answer copies Y. Zero, zero, one, one."
+ ],
+ [
+  "rows",
+  "Four rows give a one. Give each of them its own product. A letter for a one. A letter with a bar for a zero. And a plus between them, because any one of the four is enough."
+ ],
+ [
+  "melt",
+  "The first two differ in a single bar. With Y, and without Y. So Y doesn't matter, and it melts away. In the last two, it's Z that melts."
+ ],
+ [
+  "form",
+  "X Y, plus not X, Z. We've met that before, when we were tidying up ten switches. And it's our drawing. A switch on X, in the wire of Y. Or, a switch on not X, in the wire of Z."
+ ],
+ [
+  "barrier",
+  "Now as gates. Start with one AND. It's one only when both inputs are one. So look at X as a barrier. X is low. Nothing gets past, the output is held at zero. X is high. Whatever Y does, comes out."
+ ],
+ [
+  "gapzero",
+  "That's not the same as a gap. Behind an open switch, the wire is joined to nothing. Behind this barrier, it's held at zero."
+ ],
+ [
+  "twobar",
+  "And held at zero is the quiet we were looking for. So put one barrier on Y, and one on Z. X lifts the first. And an inverter turns X over, and lifts the second."
+ ],
+ [
+  "orsafe",
+  "One of them is always down. So one wire is always quiet. And now the OR has nothing to mix."
+ ],
+ [
+  "runz",
+  "Run it. X is low. The barrier at Z is up. Z goes high, and the output goes high. Z drops, and it drops. Y may do what it likes."
+ ],
+ [
+  "runy",
+  "Now X goes high. Z is shut out. And the output follows Y."
+ ],
+ [
+  "lost",
+  "And what happens to the one that wasn't picked? Is it lost? No. Nothing ever flowed out of it. Its wire still says what it says, and waits at the barrier."
+ ],
+ [
+  "mux",
+  "The whole block is called a multiplexer. Many wires in, one wire out, and the select wires say which one. It's an old telegraph word, for many messages folded into one line. Its shape is wide where the many come in, and narrow where the one goes out. We'll say, chooser."
+ ],
+ [
+  "bill",
+  "What does it cost? An AND is six transistors. Two of them, twelve. The OR, six more. And two for the inverter. Twenty. With three NANDs in place of those gates, it's fourteen."
+ ],
+ [
+  "piece",
+  "But look at our first drawing again. Two gaps, two pieces, and not a gate in sight. And a transistor is a switch. So put one straight into the wire."
+ ],
+ [
+  "setpass",
+  "Here is the whole thing. The wire Y comes from its own circuit, and is fastened to the left contact. Our output is fastened to the right contact. And X is joined to the gate, on top, which touches neither. An empty wire has to be filled with charge, or emptied."
+ ],
+ [
+  "passlow",
+  "Let Y be low, and lift the gate to one volt. The channel forms, and the charge on our wire drains away. All the way to zero. Perfect."
+ ],
+ [
+  "passhigh",
+  "Now let Y be high. One volt on the left. One volt on the gate. Our wire fills up. And at about point six of a volt, it stops."
+ ],
+ [
+  "whyweak",
+  "Why there? The channel is a thin layer of electrons, and the gate has to pull them in. For that, the gate must be ahead of the silicon beside it, here by about point four of a volt. That's its lead."
+ ],
+ [
+  "whyweakb",
+  "And the silicon beside it is joined to our wire. So as our wire climbs, the lead shrinks. One volt. Point eight. Point six. And at point four, the channel fades out. The transistor has shut itself off."
+ ],
+ [
+  "weak",
+  "That's called a weak one. It might still be read as a one. But put it on the gate of the next one like this, and that one gets stuck even lower. At point two."
+ ],
+ [
+  "twinp",
+  "The twin, p-MOS, does it the other way round. It carries a one all the way up. But going down, it gets stuck, at about point four. A weak zero."
+ ],
+ [
+  "tgate",
+  "So each is good at one job. Then use both, side by side, in the same wire. They close together, so one gets X, and the other gets not X. This pair is called a transmission gate. Send a one, and the p-MOS lifts it all the way up. Send a zero, and the n-MOS pulls it all the way down."
+ ],
+ [
+  "six",
+  "Now the chooser. One pair in the wire of Y. One pair in the wire of Z, joined the other way round. That's four transistors, and an inverter for not X. Six, where the gates needed fourteen."
+ ],
+ [
+  "runpass",
+  "X is low. The pair in Z is closed, and Z runs straight through. The other pair is open, and Y is cut off. X is high. Now it's Y."
+ ],
+ [
+  "catch",
+  "So why build it any other way? Because this only passes the old signal on. A gate makes a new one, from the supply. After a few of these in a row, the push is worn out. Then you need an inverter, to freshen it up."
+ ],
+ [
+  "moment",
+  "And not X comes a moment late. So for an instant, both pairs can be closed. Y and Z do fight. But only for some trillionths of a second."
+ ],
+ [
+  "four",
+  "Two is not many. Say four wires arrive. Our chooser only takes two. So hold a tournament."
+ ],
+ [
+  "rounds",
+  "First round. Two choosers, side by side. Each lets one of its two through. Second round. One chooser, for the two that are left. One wire comes out."
+ ],
+ [
+  "whosets",
+  "And who sets them? In the first round, one select wire works both. In the second round, there's another one. So we have two select wires. Which way must they be, to get what we want?"
+ ],
+ [
+  "number",
+  "Number the inputs. And start with zero. Zero, one, two, three. Now write those numbers with two wires. Zero, zero. Zero, one. One, zero. One, one."
+ ],
+ [
+  "column",
+  "Look at the last digit. Zero, one, zero, one. That's upper or lower, inside each pair. That's the first round. Now the other digit. Zero, zero, one, one. That's the upper pair, or the lower pair. The second round."
+ ],
+ [
+  "notluck",
+  "So you don't have to learn a code. Put the number of the input on the select wires, in binary, and that input comes out. Say, two. One, zero. And there it is."
+ ],
+ [
+  "eightway",
+  "Eight wires? One more round, and one more select wire. They're worth four, two, and one. Let's ask for number five. Four, and one. High, low, high."
+ ],
+ [
+  "runfive",
+  "The wire worth one is high. So every pair sends its lower one. One, three, five, seven. The wire worth two is low. So the upper ones stay. One, and five. The wire worth four is high. Five."
+ ],
+ [
+  "doubling",
+  "Every new select wire doubles the number of inputs. One wire, two inputs. Two, four. Three, eight. Ten wires, one thousand and twenty-four."
+ ],
+ [
+  "cost",
+  "And how many choosers? Four, and two, and one. Seven. Every chooser knocks out exactly one, and one must be left. So for a thousand and twenty-four inputs, a thousand and twenty-three choosers. But only ten rounds, one after the other."
+ ],
+ [
+  "fivein",
+  "And if you only have five? Two select wires can name four inputs. So you need three, and three numbers are left over. Tie those inputs to the minus, so none of them is left floating."
+ ],
+ [
+  "word",
+  "We've been choosing one wire. But an answer is a whole number. Ten, on four wires. And four, on four wires."
+ ],
+ [
+  "wordb",
+  "So take four choosers. One for the eights, one for the fours, one for the twos, one for the ones. And one single X, that works all four."
+ ],
+ [
+  "wordrun",
+  "X is low. One, zero, one, zero. Ten. X is high. All four swing over together. Zero, one, zero, zero. Four."
+ ],
+ [
+  "together",
+  "Why must it be the same X? Give each its own, and one could stay behind. An eight from the first number, a four from the second. Twelve. That's nobody's answer again."
+ ],
+ [
+  "bundle",
+  "From far away, nobody draws four of everything. You draw one thick line, with a stroke through it, and a number that says how many wires it is."
+ ],
+ [
+  "drawers",
+  "Now turn the question round. We don't want to bring one thing here. We want to reach one place out there. Here are eight drawers. Each one opens when its own wire goes high."
+ ],
+ [
+  "drawb",
+  "And we have a number, on three wires. Five. We want drawer five to open, and no other."
+ ],
+ [
+  "small",
+  "Begin small. One wire, and two drawers. Drawer one should open when the wire is high. That's the wire itself. Drawer zero should open when it's low. That's an inverter. Done."
+ ],
+ [
+  "decset",
+  "Now two wires, and four drawers. Lay out the wires first. The one worth two, and its opposite. The one worth one, and its opposite. Where two lines only cross, they don't touch. Where there's a dot, they're joined."
+ ],
+ [
+  "row0",
+  "Drawer zero. It should open for zero, zero, and nothing else. So the two must be low, and the one must be low. An AND, with both opposites."
+ ],
+ [
+  "row1",
+  "Drawer one. Not the two. But the one."
+ ],
+ [
+  "row2",
+  "Drawer two. The two, and not the one."
+ ],
+ [
+  "row3",
+  "Drawer three. The two, and the one."
+ ],
+ [
+  "decrun",
+  "Now count. Zero. One. Two. Three. Each time, one wire goes high, and the others stay down."
+ ],
+ [
+  "exact",
+  "Could it ever be two of them? No. Each row asks for a complete number, and three wires, or two, can only say one number at a time. Could it be none? No. They always say some number."
+ ],
+ [
+  "decoder",
+  "This is called a decoder. A number goes in, and exactly one wire goes high. The number was a code, for one of the drawers. The decoder undoes the code."
+ ],
+ [
+  "decvs",
+  "Don't mix it up with the chooser. A chooser takes many wires in, and one comes out, carrying somebody's answer. A decoder takes in only a number, and many wires come out. They carry no answer. They just point."
+ ],
+ [
+  "dec8",
+  "With three wires, it's eight rows, and each AND gets three inputs. Put in five. High, low, high. And drawer five opens."
+ ],
+ [
+  "idle",
+  "But now stop asking. Let go of everything, so all three wires are low. What happens? Drawer zero opens. Low, low, low, is a number too. The decoder can't tell nobody asked, from somebody asked for zero."
+ ],
+ [
+  "enable",
+  "So it needs one more wire, that says, now I mean it. It's called enable, and it goes to every AND. While it's low, there's a zero in every product, so every row is held at zero. High, and the decoder works as before."
+ ],
+ [
+  "twosmall",
+  "And it lets you build a big one from small ones. Two decoders with four rows. The wire worth four goes to one of them, as its enable. Turned over, it goes to the other. Only one wakes up. Eight rows."
+ ],
+ [
+  "grow",
+  "How far does this go? Three wires, eight rows. Ten wires, one thousand and twenty-four. Twenty wires, more than a million. Each new wire doubles it."
+ ],
+ [
+  "thirtytwo",
+  "And thirty-two wires? Four billion, two hundred and ninety-four million, nine hundred and sixty-seven thousand, two hundred and ninety-six."
+ ],
+ [
+  "felt",
+  "How much is that? Count one every second, day and night, and never sleep. You'd be done in a hundred and thirty-six years. And thirty-two wires can point at any single one of them."
+ ],
+ [
+  "nobody",
+  "But four billion ANDs, each with thirty-two inputs? Nobody builds that in one piece. You split the number in two."
+ ],
+ [
+  "grid",
+  "Say, twenty wires. Ten choose a row. Ten choose a column. That's two decoders, with one thousand and twenty-four lines each. Where the high row crosses the high column, there's your place. One in a million, from two thousand and forty-eight lines."
+ ],
+ [
+  "address",
+  "A number that says where, is called an address. It's like a house number. It tells you which door, and nothing about who lives there."
+ ],
+ [
+  "inside",
+  "Now look back at the chooser. Four wires come in. Each has a barrier. And behind them, one OR. Which barrier may lift? Exactly one, and a number says which."
+ ],
+ [
+  "insideb",
+  "That's a decoder. It was in there all the time. In front, it points. Then the barriers let one through. Then the OR collects. Ask for two. Row two goes high, and wire two gets through."
+ ],
+ [
+  "demux",
+  "And now the other way. One wire comes in, and it should go to one of four places. Take the decoder, and look at its enable. Put your signal there."
+ ],
+ [
+  "demuxb",
+  "Point at three. The signal goes high, and row three goes high. It drops, and row three drops. The others never move. So one wire has been sent to a place we chose."
+ ],
+ [
+  "demuxc",
+  "That's a demultiplexer. One in, many out. And it isn't a new circuit. It's a decoder, with the message on its enable."
+ ],
+ [
+  "share",
+  "Put one of each at the ends of a long line. Four people talk here. Four people listen there. Step both numbers together, zero, one, two, three, quickly, over and over. And four conversations share one wire. That's where the telegraph word came from."
+ ],
+ [
+  "keys",
+  "Back the other way. Here are eight keys, and somebody presses one. So one wire goes high. We want its number, on three wires."
+ ],
+ [
+  "keysb",
+  "Take the wire worth one. Which numbers have a one there? One, three, five, seven. So OR those four. For the wire worth two, it's two, three, six and seven. For the wire worth four, four, five, six and seven."
+ ],
+ [
+  "keysrun",
+  "Press five. It's joined to the four, and to the one. Not to the two. High, low, high. Five."
+ ],
+ [
+  "encoder",
+  "This is an encoder. One wire of many goes high, and its number comes out."
+ ],
+ [
+  "encvs",
+  "Put it next to the decoder. The decoder takes a number, and points. The encoder looks at who is pointed at, and says the number. Join them, and five goes in, wire five goes high, and five comes out."
+ ],
+ [
+  "zero",
+  "Did you see key zero? It isn't joined to anything. So pressing zero looks just like pressing nothing. That's the same trouble as before, and it has the same cure. One more wire, that says, some key is down."
+ ],
+ [
+  "both",
+  "And what if two keys are pressed? Say, three and five. Three brings a two and a one. Five brings a four and a one. The ORs mix them. High, high, high. Seven. A key that nobody touched."
+ ],
+ [
+  "rank",
+  "So give the keys a rank. The highest one wins. A key only counts if no key above it is down. So run one wire along the keys, from the top. It says, nobody yet."
+ ],
+ [
+  "rankrun",
+  "Seven isn't pressed. Nobody yet. Six isn't. Nobody yet. Five is. It counts, and it breaks the wire. So from here down, no key counts. Three is still pressed, but it's shut out. The answer is five."
+ ],
+ [
+  "priority",
+  "That's a priority encoder. A computer has the same problem, when several parts of it call for attention at once. Something has to say, you first."
+ ],
+ [
+  "code",
+  "Next question. Here are two numbers. Are they the same? A lock asks that. This is the secret code, and that's what you typed."
+ ],
+ [
+  "same",
+  "Go wire by wire. An XNOR says one when its two wires are the same. Four wires, four of those. And one AND behind them. A single difference, and it's zero."
+ ],
+ [
+  "larger",
+  "And if they're not the same, which one is larger? Think how you do it on paper. Five thousand two hundred and eighty-three. Five thousand two hundred and ninety-one. You start at the left. Same. Same. Eight, and nine. Decided. You never look at the last digit."
+ ],
+ [
+  "topwins",
+  "Is that allowed? Yes. In our wires, the eights are worth more than everything to the right of them together. Four, and two, and one. Seven. So nothing down there can catch up."
+ ],
+ [
+  "onecol",
+  "So take one column. X is larger there, only if X is one, and Y is zero. X, not Y. And if they're the same, the question moves on, to the next column."
+ ],
+ [
+  "chain",
+  "Try eleven, and twelve. The eights are the same. Move on. The fours. Zero, and one. So Y is larger, and that's final. X still has two more ones. They're worth three, and it was behind by four."
+ ],
+ [
+  "gform",
+  "Written out, X is larger, if it wins the eights. Or, the eights are the same, and it wins the fours. Or, both are the same, and it wins the twos. And so on."
+ ],
+ [
+  "compar",
+  "A circuit like this is called a comparator. It tells you which of two numbers is larger, or that they're the same. It's the same wire as in the keys. Nobody yet. Undecided yet. The first one from the top breaks it."
+ ],
+ [
+  "nail",
+  "Now for the strangest use of a chooser. Take the one with four inputs. Until now, answers arrived on them. This time, nail them down. This one to the minus. These two to the plus. And this one to the minus."
+ ],
+ [
+  "nailb",
+  "And put X and Y on the select wires. What does it do? Zero, zero. It fetches a zero. Zero, one. A one. One, zero. A one. One, one. A zero."
+ ],
+ [
+  "nailx",
+  "One, if they're different. That's an XOR. And there's no XOR gate in there. We wrote its truth table on the inputs. And X and Y only look up the row."
+ ],
+ [
+  "nailand",
+  "Now change what's written there. Zero, zero, zero, one. Same circuit, and now it's an AND. Zero, one, one, one. An OR. Four places, so sixteen ways to fill them. All sixteen gates there are."
+ ],
+ [
+  "lut",
+  "That's called a lookup table. All the answers are written down before anyone asks. The inputs only say where to look."
+ ],
+ [
+  "addcol",
+  "Let's do a real one. A column of an adder. Three wires come in. X, Y, and the carry, Z. Two have to go out. The carry that moves on, and the digit that stays."
+ ],
+ [
+  "addfill",
+  "So take two choosers, with eight inputs each. And write. For the carry, a one wherever at least two are high. Zero, zero, zero, one. Zero, one, one, one. For the digit, a one wherever the count is odd. Zero, one, one, zero. One, zero, zero, one."
+ ],
+ [
+  "addrun",
+  "Now one, and one, and no carry. That's row six. The carry says one. The digit says zero. One, zero. Two. And with a carry as well, row seven. One, one. Three."
+ ],
+ [
+  "nogate",
+  "It adds. And nobody designed a gate for it. We only filled in a list."
+ ],
+ [
+  "fpga",
+  "So you can make a chip out of nothing but this. It's called an FPGA. Thousands of small tables, and between them, wires, with choosers where they meet. What's written in them sits in small memory cells. Load other ones, and it's a different machine."
+ ],
+ [
+  "whynot",
+  "Then why build anything else? Because a list doubles with every wire. Six inputs, sixty-four places. That's a usual size. Sixty-four inputs, and there'd be eighteen billion billion places. So the tables stay small, and you join many of them."
+ ],
+ [
+  "price",
+  "And you pay. That carry took twelve transistors as a circuit. The eight memory cells alone take forty-eight. What you buy is the freedom to change your mind."
+ ],
+ [
+  "seven",
+  "One of these circuits you've seen yourself. On a clock, on a lift, on an oven. A digit, made of seven bars. Each bar is a lamp, with its own wire. Four wires bring the number. Seven have to go out."
+ ],
+ [
+  "segs",
+  "For every number, write down which bars are lit. Zero. All, except the one in the middle. One. Only the two on the right. Two. Three. And so on, up to nine."
+ ],
+ [
+  "onebar",
+  "Now take one bar. The lower one on the right. It's lit for every digit. Except two. So this wire says, not two. One row, turned over."
+ ],
+ [
+  "dontcare",
+  "And here's a gift. Four wires can also say ten to fifteen. On this display, they never come. So for those, any answer will do. We don't have to ask about the eight. It's dark if there's a two, no four, and no one."
+ ],
+ [
+  "loose",
+  "It's called a decoder too. But didn't a decoder light exactly one? Yes. And there's one inside. First, it points at one row of ten. Then each bar ORs together the rows that need it. So it's a decoder, with an encoder behind it."
+ ],
+ [
+  "shelf",
+  "So where is all this? In a memory, there are shelves full of numbers. An address goes in. A decoder opens one shelf. And a chooser brings what was on it to the way out."
+ ],
+ [
+  "instr",
+  "A processor follows a list of steps. After each one, it asks, do I go to the next line, or do I jump? Those are two addresses. And one wire, that picks."
+ ],
+ [
+  "calc",
+  "And here is where we began. Adding, taking away, and multiplying. Three answers. One chooser. Two select wires."
+ ],
+ [
+  "calcrun",
+  "Zero, zero. Ten. Zero, one. Four. One, zero. Twenty-one. Nothing fights, and nothing mixes."
+ ],
+ [
+  "waste",
+  "But they all did the work, and only one was wanted. Isn't that a waste? It is, a little. In return, nobody has to wait. And where energy matters, chips hold the inputs of the idle ones still, so that nothing in there moves."
+ ],
+ [
+  "whole",
+  "One idea did all of it. A wire that carries no answer, and says which one. Put a number on such wires, and you can pick, or point, or send, or look up."
+ ],
+ [
+  "next",
+  "One thing I kept quiet about. Seven, take away three, is four. But press it the other way round. Three, take away seven. There's no minus on a wire. So what should these wires say?"
+ ]
+]
