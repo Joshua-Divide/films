@@ -1,0 +1,1014 @@
+[
+ [
+  "a01",
+  "This phone was made in a factory, one day in spring. A year later, somebody has an idea for a game. That evening, the phone plays it."
+ ],
+ [
+  "a02",
+  "Nobody unscrewed it. Not one wire has moved. So how did the factory build in a game that didn't exist yet?"
+ ],
+ [
+  "a03",
+  "Every circuit we've built does the one thing it was wired for. An adder adds. A decoder points. A counter counts."
+ ],
+ [
+  "a04",
+  "And there's an old debt. Seven and three, three answers, one display. The chooser lets one through, and its select wires say which. But who tells the select wires? We never said."
+ ],
+ [
+  "a05",
+  "So let's follow those two wires back, to wherever they begin. We'll start with a machine that you've stood in front of, waiting. A crossing light."
+ ],
+ [
+  "a06",
+  "The cars have green, yellow and red. The people have walk, and wait. And there's a button."
+ ],
+ [
+  "a07",
+  "Try it the simplest way. The button's wire goes straight to the lamps. Pressed, the people walk. Let go, and the cars drive."
+ ],
+ [
+  "a08",
+  "You press, and it says walk. You step off, and your finger leaves the button. And the cars start, with you in the middle of the road."
+ ],
+ [
+  "a09",
+  "Why did that go wrong? A circuit of gates only knows what's true right now. Nobody told it that you're on the way. It would have to remember."
+ ],
+ [
+  "a10",
+  "So give it a plan, with four places. The cars go. Yellow. The people walk. All wait, until the road is clear. And then the cars again."
+ ],
+ [
+  "a11",
+  "Number them. Zero, one, two, three. Two wires can say that. And we know what keeps two wires until the next tick. A register."
+ ],
+ [
+  "a12",
+  "Now something has to turn that number into lamps. And something has to say which number comes next. That's a few wires in, and a few wires out. So write down every case. A table."
+ ],
+ [
+  "a13",
+  "I'm at zero. Green for the cars, wait for the people. And where next? If nobody presses, stay at zero. If somebody presses, go to one."
+ ],
+ [
+  "a14",
+  "At one, it's yellow, and the next is two, button or no button. At two, the people walk, and the next is three. At three, everybody waits, and the next is zero."
+ ],
+ [
+  "a15",
+  "Check it before you trust it. Is there any row with green for the cars, and walk for the people? No. In no row at all. So once the wires have settled, no button can bring that about."
+ ],
+ [
+  "a16",
+  "Remember that little word, settled. We've seen what wires can say for a moment, while they're changing. A real crossing needs more than this table, to be safe."
+ ],
+ [
+  "a17",
+  "Eight rows, seven wires out. Fifty-six ones and zeros, all decided beforehand. And we have a circuit that is nothing but that. An address goes in, and what was written there comes out. The fixed table, the ROM."
+ ],
+ [
+  "a18",
+  "Now join it. Its address has three wires. Two come from the register, and one from the button."
+ ],
+ [
+  "a19",
+  "Five of the seven wires that come out go to the lamps. And the other two, where next? They go back round, to the entrance of the register."
+ ],
+ [
+  "a20",
+  "Isn't that a ring of wire that runs away with itself? No. The register is in the ring, and it opens its door only at the tick. So this goes round once for each tick. Here it's a slow one. Five seconds."
+ ],
+ [
+  "a21",
+  "Take the register out for a moment, to see what it's worth. The table feeds itself. Finger down. Zero says one. One says two. Two says three. Three says zero. And round again, as fast as the table can answer."
+ ],
+ [
+  "a22",
+  "And that's if every reading took just as long. In a real one, the two wires won't even change together. One's late, and the table reads a place we never meant. We've lost all say over when."
+ ],
+ [
+  "a23",
+  "Run it. Zero. Tick. Zero again. Nobody's pressing. The cars drive."
+ ],
+ [
+  "a24",
+  "Now a finger. And hold it there. Our tick is slow, and a quick press could come and go between two of them. The other row lights up, and where next says one. But the lamps haven't changed. The one is standing at the door."
+ ],
+ [
+  "a25",
+  "Tick. One. Yellow."
+ ],
+ [
+  "a26",
+  "Tick. Two. Walk. The finger left the button long ago. It doesn't matter. The light knows where it is."
+ ],
+ [
+  "a27",
+  "Tick. Three. All wait, and the dot reaches the other side. Tick. Zero. Cars."
+ ],
+ [
+  "a28",
+  "And if you press during the walk? Then row two looks at the button, and says three either way. The press is forgotten, like the quick one. If you want them kept, that takes one more place to remember, and a proper method. Film fifteen has one."
+ ],
+ [
+  "a29",
+  "And what does it hold when the power comes on? Either of its rings may fall either way, so it could wake up in the middle of a walk. That's what reset is for. One wire, one tick, and it begins at zero."
+ ],
+ [
+  "a30",
+  "Now ask it. Who switched on the red lamp? The table did."
+ ],
+ [
+  "a31",
+  "And who picked the row in the table? The register. And who set the register? The table, one tick earlier."
+ ],
+ [
+  "a32",
+  "And if I want another plan? Say, a longer walk. Then I change what's written in the table. At two, stay for one more tick. That's one more place, and two more rows. The lamps don't have to know about it."
+ ],
+ [
+  "a33",
+  "So there's nobody standing behind it. There's a note that says where I am. And there's a list that says, for every place, what to do, and where to go next. That's all it takes to follow a plan."
+ ],
+ [
+  "b01",
+  "Lamps are easy. Let's give the same idea some work. On our shelves lies a list. Seven, three, nine, four, two. We know the total should be twenty-five. Last time, a hand pressed the button for every number. This time, nobody helps."
+ ],
+ [
+  "b02",
+  "What does it have to remember on the way? The total so far. One register."
+ ],
+ [
+  "b03",
+  "Which shelf it's at. Another register. This one holds an address, so it's written in purple. And its wires go straight to the address wires of the shelves."
+ ],
+ [
+  "b04",
+  "And how many numbers are left. Otherwise it'd never know when to stop, because the shelves won't tell it where the list ends. That's three."
+ ],
+ [
+  "b05",
+  "And something has to calculate. We've closed a box that adds, takes away and compares. The ALU. One is enough, if the three take turns."
+ ],
+ [
+  "b06",
+  "What goes in on the left? Sometimes the total, sometimes where, sometimes left. So there's a chooser."
+ ],
+ [
+  "b07",
+  "And on the right? What came off the shelf. Or a four, to walk on to the next number. Or a one, to count down. A second chooser. The four and the one are only wires, fastened to the supply and to ground."
+ ],
+ [
+  "b08",
+  "Why a four, when the next number is only one further? Because a shelf holds one byte, and our numbers are four bytes long. The next number begins four shelves on."
+ ],
+ [
+  "b09",
+  "What comes out runs back to all three registers. All of them see it. But each has its enable, and only the one that's told to will keep it."
+ ],
+ [
+  "b10",
+  "And at the start they need sensible values. Total, zero. Where, hex forty. Left, five. So in front of each register sits a small chooser, and one wire, start, lets those in."
+ ],
+ [
+  "b11",
+  "Now it's all there. Look at one road. Where says hex forty. The shelves answer, seven. The seven goes through the right chooser. The total goes through the left one. The sum comes back round, and stands at the door."
+ ],
+ [
+  "b12",
+  "But only if the choosers stand that way. And who set them? Nobody. The dial, the choosers, the enables. Every one of those wires ends in the air."
+ ],
+ [
+  "b13",
+  "So write the plan. Five steps. Step zero. Start. Everybody takes the starting value."
+ ],
+ [
+  "b14",
+  "Step one. The total, plus what's on the shelf, and keep it in the total."
+ ],
+ [
+  "b15",
+  "Step two. Where, plus four, and keep it in where. Now it names the next number."
+ ],
+ [
+  "b16",
+  "Step three. Left, take away one, and keep it in left. And here the plan has to fork. If something's left, go back to step one. If nothing's left, on to step four."
+ ],
+ [
+  "b17",
+  "How can the table know that? The ALU has a wire that goes high when its answer is zero. Lead it to the table. It comes in exactly where the button did."
+ ],
+ [
+  "b18",
+  "But wait. The table steers the ALU. And now the ALU steers the table. Is that another ring that runs away with itself? Look at the two rows for step three. Left, one, take away. That's the same in both."
+ ],
+ [
+  "b19",
+  "Only where next is different. So the answer can never change the question it came from. It only picks which of two places is next."
+ ],
+ [
+  "b20",
+  "What's behind that wire? A row of little OR gates. Is either of these two high? Or either of those? Pair by pair, all thirty-two wires of the answer come down to one. Is anything high at all? And at the very end, turn that over. Nothing's high."
+ ],
+ [
+  "b21",
+  "And step four. Keep nothing, and next is four again. Rest."
+ ],
+ [
+  "b22",
+  "Does the order matter? Try it. Swap steps one and two. First walk on, then add. Now it begins with the three, and at the end it adds a place that isn't on the list. Nobody ever wrote there, so it holds whatever it woke up with. Three, nine, four, two. Eighteen. And then the rubbish. More than three billion."
+ ],
+ [
+  "b23",
+  "Now turn the words into wires. \"Total\" is zero, zero, on the left chooser. Add is zero, zero, zero on the dial, and take away is zero, zero, one. Only the last wire ever changes. So the other two are fastened to ground. \"Keep in total\" is a one on that enable. And each loose end finds its place."
+ ],
+ [
+  "b24",
+  "A register for the step. A table in a grid. It's the crossing light again. Only, it doesn't switch lamps. It switches choosers."
+ ],
+ [
+  "b25",
+  "Let go. Tick. Step zero is done. Zero, hex forty, five."
+ ],
+ [
+  "b26",
+  "Step one. Zero and seven. Tick. The total has seven."
+ ],
+ [
+  "b27",
+  "Step two. The same ALU, but the choosers have swung. Hex forty, and four. Tick. Hex forty-four. And from the shelves, all by itself, comes a three."
+ ],
+ [
+  "b28",
+  "Step three. Five, take away one. Four isn't zero, so next is one. Tick."
+ ],
+ [
+  "b29",
+  "That was one round. Three ticks, one number. And the machine stands exactly where it stood before, at step one. Only the tiles in the three registers have changed."
+ ],
+ [
+  "b30",
+  "Seven and three. Ten. It's our first sum again. But this time nobody's hand was on it."
+ ],
+ [
+  "b31",
+  "On it goes. Nineteen. Twenty-three. Twenty-five."
+ ],
+ [
+  "b32",
+  "And now left takes its last step. One, take away one. Zero. The wire goes high, and the table says four."
+ ],
+ [
+  "b33",
+  "Tick. Left is zero, and the step is four. The clock ticks on, and nothing moves any more."
+ ],
+ [
+  "b34",
+  "Did you see that where walked one number too far? It says hex fifty-four, and there's something lying there, and it even comes out. But no enable is up, so nobody keeps it. A wire may say anything, as long as nobody is listening."
+ ],
+ [
+  "b35",
+  "Sixteen ticks. That seems long, for five numbers. Why not all at once?"
+ ],
+ [
+  "b36",
+  "You could. Adding five numbers in one go takes four adders, on three levels. Seven and three, nine and four. Then those two sums. Then the two."
+ ],
+ [
+  "b37",
+  "But a million numbers would need nearly a million adders. And our shelves hand out only one number at a time anyway."
+ ],
+ [
+  "b38",
+  "There's something in between. Give each of the three registers an adder of its own. Then total, where and left can all move in the same tick. One tick a number. Six in all, with the start."
+ ],
+ [
+  "b39",
+  "That's a trade you'll meet in every machine there is. More copper, or more ticks. We stay with one ALU, and sixteen."
+ ],
+ [
+  "b40",
+  "And be a little proud. This thing walks along the shelves, adds, counts, and knows when it's finished. There's nothing in it that we haven't opened."
+ ],
+ [
+  "c01",
+  "Same shelves, same five numbers. But today we want to know which one is the largest."
+ ],
+ [
+  "c02",
+  "By hand it's easy. Keep the best so far. Seven. Then three, no. Nine, yes. Four, no. Two, no. Nine."
+ ],
+ [
+  "c03",
+  "That's nearly the same job. The same walk, the same counting down. So tell the machine to do that."
+ ],
+ [
+  "c04",
+  "Tell it where? There's no way in. The plan is a grid of transistors, and it was finished in the factory."
+ ],
+ [
+  "c05",
+  "Then we take the machine apart. We need a new step. Is the best smaller than what's on the shelf?"
+ ],
+ [
+  "c06",
+  "Could we take away, and look at the top wire, the sign? On four wires, seven, take away minus three, should be ten. It comes out as minus six. So the sign would say, seven is smaller than minus three."
+ ],
+ [
+  "c07",
+  "We've had that trouble. And we've cured it. The ALU has a setting called smaller, which turns the sign over whenever the alarm rang. It answers one for yes, zero for no."
+ ],
+ [
+  "c08",
+  "And there's that wire again, that goes high when the whole answer is zero. So if it's high, that means, not smaller. Keep what you have."
+ ],
+ [
+  "c09",
+  "But our dial can't get there. The tally only ever adds and takes away, so the dial's two upper wires are nailed to ground. Smaller, with a sign, is one, one, zero. For that, both have to go high. Tear them off, and lead them to the table."
+ ],
+ [
+  "c10",
+  "Next. If the shelf is larger, it has to go into the register as it is. But everything passes through the adder. So add it to zero. The left chooser needs a fourth way in, with all its wires at ground."
+ ],
+ [
+  "c11",
+  "And the plan has one step more. So it's a new table, from top to bottom."
+ ],
+ [
+  "c12",
+  "Watch the first two numbers. Zero against seven. Is it smaller? One. So the all-zero wire is low, next is two, and the seven is taken. Then walk on, count down."
+ ],
+ [
+  "c13",
+  "Seven against three. Smaller? Zero. Now the all-zero wire is high, and next is three. Step two is left out. Best stays seven."
+ ],
+ [
+  "c14",
+  "And on. Nine is taken. Four isn't, and two isn't. Nine. Eighteen ticks. It works. And now it can't add up a list."
+ ],
+ [
+  "c15",
+  "And then somebody wants the list sorted. Somebody else wants to know how many are larger than four. Every time, it's a new table, and cut wires."
+ ],
+ [
+  "c16",
+  "Take the sorting. It has to put numbers back on the shelves, in another order. But look at ours. A thick line comes out of the shelves, and none goes in. The write wire is fastened to ground. It can't put anything back, whatever its table says."
+ ],
+ [
+  "c17",
+  "And each one has to be thought out, drawn, made, and tried, before it can answer even once. One job, one machine. And there's no end to jobs."
+ ],
+ [
+  "c18",
+  "That isn't made up. This is ENIAC, from the first film. Eighteen thousand tubes. It could take on different jobs. And this is how it went from one to the next."
+ ],
+ [
+  "c19",
+  "Somebody worked out which unit should feed which. Then the cables were pulled out and plugged in again, and thousands of switches were set by hand. That took days, sometimes weeks. The job itself could be over in minutes."
+ ],
+ [
+  "c20",
+  "And the people around it saw what was wrong. The numbers in that machine could change thousands of times a second. Only the plan stood still, because the plan was made of cable."
+ ],
+ [
+  "c21",
+  "So in nineteen forty-eight, even ENIAC was changed. From then on, it read its orders from tables of numbers, one after another. And whoever wanted another job left the cables where they were."
+ ],
+ [
+  "d01",
+  "Before we give up, let's look closely. Here's the machine that adds, and here's the one that finds the largest. What's really different?"
+ ],
+ [
+  "d02",
+  "The shelves are the same. The registers are the same. The ALU is the same. And if we'd built the tally with all its dial wires, and the fourth way into the chooser, the copper would be the same everywhere."
+ ],
+ [
+  "d03",
+  "Slide one over the other. Only one thing sticks out. The table."
+ ],
+ [
+  "d04",
+  "So the job isn't in the adding part at all. The job is the table. Now, could we keep the table somewhere else? Somewhere where it can be changed?"
+ ],
+ [
+  "d05",
+  "Wait. Then why not leave the table where it is, and only make it one that can be written? Shelves instead of the grid. Fourteen wires in every row, and whoever wants another job writes other rows."
+ ],
+ [
+  "d06",
+  "That would really work. But look at such a row. It says, second chooser to zero, one, third enable up. It's made of this machine's own wires."
+ ],
+ [
+  "d07",
+  "Say somebody builds a better machine, with a fifth way into that chooser. Now its name takes three wires. The old rows have only two for it. So something has to be done to every plan that was ever written."
+ ],
+ [
+  "d08",
+  "And with three wires for the step, no plan can be longer than eight steps. We want something better. A way of saying what to do, that doesn't talk about wires at all."
+ ],
+ [
+  "d09",
+  "So what does a row really say, in words? Which operation. From which places. Into which place. And where next. It never says anything else."
+ ],
+ [
+  "d10",
+  "Then let's build the copper once, rich enough for many jobs. First, the registers. Total, where, left. Those are names from one job. So take a whole bank of them instead. Thirty-two. Why just that many, we'll ask in the next film. Any two can be read, any one can be written."
+ ],
+ [
+  "d11",
+  "The labels are for us. The machine only knows numbers. Register five, register six, register seven."
+ ],
+ [
+  "d12",
+  "Any two read, and any one written, all in the same tick. Even the same one? Take left. It's read, one is taken away, and the answer goes back into left. Doesn't it chase itself?"
+ ],
+ [
+  "d13",
+  "No. That's what flip-flops are for. The old five stands at the exit during the whole tick. The four waits at the door. Only at the tick itself does it step in, and then the door is shut again."
+ ],
+ [
+  "d14",
+  "And now write the job once more, not as settings, but as lines. I'd like to get by with four kinds of line. Add. Load, that brings a number from a shelf into a register. Store, that puts one from a register onto a shelf. And, go somewhere else. Either always, or only if a question says so. That's for the fork, and we'll build it soon."
+ ],
+ [
+  "d15",
+  "The starting values first. Hex forty into where. That can be an add, too. Nothing, plus hex forty. Then nothing plus five, into left. And nothing plus zero, into total."
+ ],
+ [
+  "d16",
+  "Now the walk. Load the number, from the shelf that where names. Put it in a register for whatever has just come in. Let's call that one fresh."
+ ],
+ [
+  "d17",
+  "Stop at that line. Does it say seven? No. Does it say hex forty? No, not even that. It says, look into where, there's an address in there, go to that shelf, and bring what's on it."
+ ],
+ [
+  "d18",
+  "So when where has moved on, the very same line will bring the three. The line doesn't change. What it points through does."
+ ],
+ [
+  "d19",
+  "Then total plus fresh, into total. Where plus four, into where. And left, take away one. But taking away one is adding minus one. So that's an add as well."
+ ],
+ [
+  "d20",
+  "Then the fork. Something left? Back to the load. And if not, store the total, on shelf hex fifty-four."
+ ],
+ [
+  "d21",
+  "And line nine has nothing to say about what comes next. None of them has, except the fork. If a line doesn't say, then it's the one below it."
+ ],
+ [
+  "d22",
+  "Nine lines, on a sheet of paper. That's the whole job. It isn't copper any more. But how does a machine read a sheet of paper?"
+ ],
+ [
+  "e01",
+  "What can a machine read? High and low wires. Patterns. So every word on that sheet needs a pattern."
+ ],
+ [
+  "e02",
+  "Add gets one. Load gets another. The registers have numbers already. Four is a number anyway. Set them side by side, and one whole line becomes thirty-two wires."
+ ],
+ [
+  "e03",
+  "Which wires mean what? That's an agreement, like the one for letters. We'll cut it open in the next film. These are the real ones, by the way. The chip in a real machine would take them."
+ ],
+ [
+  "e04",
+  "A line that a machine can take like this, as one pattern, is called an instruction. One order."
+ ],
+ [
+  "e05",
+  "And now look at its width. Thirty-two wires. That's exactly as wide as one of our numbers. And we know where numbers are kept."
+ ],
+ [
+  "e06",
+  "On the shelves. The same shelves. Each instruction takes four bytes. So the first is at zero, the next at four, then eight, hex C, hex ten."
+ ],
+ [
+  "e07",
+  "A list of orders, kept as patterns in a memory. That's called a program. And this one we'll call SUM."
+ ],
+ [
+  "e08",
+  "Who put them there? For now, we did. By hand, with thirty-two switches and the write wire, one shelf after another. That's really how a machine in Manchester got its first program, in nineteen forty-eight. Seventeen instructions."
+ ],
+ [
+  "e09",
+  "Why put them on the same shelves as the numbers? Couldn't the orders have a memory of their own? They could, and some small machines are made like that. But then somebody has to decide beforehand how much is for orders and how much for numbers. With one memory, a long plan with few numbers fits, and a short plan with many."
+ ],
+ [
+  "e10",
+  "And there's a second reason, a larger one. We'll come to it when all of this runs."
+ ],
+ [
+  "e11",
+  "In your phone, a program does that. And who put that one there? There's a first link in that chain. We'll hold it in our hand in film nineteen."
+ ],
+ [
+  "e12",
+  "So they lie there. How does the machine know whose turn it is? The crossing light had a register for that. Where I am."
+ ],
+ [
+  "e13",
+  "We need the same. But where I am is no longer a step in a grid. It's a shelf. So this register holds an address. It's called the program counter."
+ ],
+ [
+  "e14",
+  "Reset puts zero in it. So it points at shelf zero. And out comes a pattern."
+ ],
+ [
+  "e15",
+  "Bringing it out like this is called fetching. Now spread the pattern. These wires say add, and go towards the dial. These say, first number, nothing. These say, second number, hex forty. And these go to the decoder of the bank, and say who keeps it."
+ ],
+ [
+  "e16",
+  "Do you see where they arrive? At the same choosers, the same dial, the same enables, where the table used to be joined. The line from the shelf has taken its place."
+ ],
+ [
+  "e17",
+  "There's still one small table on the way. It turns \"add\" or \"load\" into the right settings. But it only knows the four kinds, and the few forms they come in. It knows nothing about our job. We'll fill it in, in film fourteen."
+ ],
+ [
+  "e18",
+  "So let's see what is left of the fixed machine. A table with a few rows, that never changes, because the kinds of line never change. And the job, that used to be in there too, has moved out onto the shelves."
+ ],
+ [
+  "e19",
+  "And next to all that, a little adder works out the counter plus four. It's film ten's counter, with a wider step."
+ ],
+ [
+  "e20",
+  "Tick. Two things happen at the same time. Hex forty is kept, in where. And the counter says four."
+ ],
+ [
+  "e21",
+  "And so the next instruction comes out, without anybody asking for it. Fetch. Do. Next. Fetch. Do. Next. That's everything this machine does, for as long as it has power."
+ ],
+ [
+  "e22",
+  "Let's walk through one with open eyes. The counter says four. That goes to the shelves, and out comes add, nothing, five, into left. Nothing goes in on the left. The five comes from the instruction's own wires, and goes in on the right. Five. It waits at the bank, and the decoder opens the door of left, and no other."
+ ],
+ [
+  "e23",
+  "Tick. Left is five. And the counter is at eight, and everything I've just told you begins again with other wires."
+ ],
+ [
+  "e24",
+  "Now comes the load. And there's a snag. The counter wants the shelf with the instruction. And in the same tick, where wants the shelf with the seven. Two addresses, one memory."
+ ],
+ [
+  "e25",
+  "We've solved that before, with the bank of registers. A second chooser behind the same shelves is a second reader. So our memory has two ways to ask, and two ways out. Real machines find cheaper answers, and we'll meet them."
+ ],
+ [
+  "e26",
+  "The seven stands at the memory's exit now. And how does it get into fresh? There's no road there yet. Only the ALU's answer goes to the bank. So lay one, from the shelves to the bank's door. And since two roads meet there, one more chooser. The ALU's answer, or what came off the shelf."
+ ],
+ [
+  "e27",
+  "And the store needs the other direction. From a register, out to the shelves. And a wire that says, write. The machine that could only add never had those. This one does."
+ ],
+ [
+  "e28",
+  "Three things here seem to count. Don't mix them up. The clock says when, and knows nothing about the plan. The program counter says where in the plan. And left is an ordinary number, that goes down because our lines take one away."
+ ],
+ [
+  "f01",
+  "Four further, and four further. It only ever goes straight on. But the eighth line says, back to the load. How do you make a counter go back?"
+ ],
+ [
+  "f02",
+  "Well, what is it? It's a register. It takes whatever stands at its entrance when the tick comes. So far, that was always plus four."
+ ],
+ [
+  "f03",
+  "So put a chooser there. One way in, plus four. The other, the place where we want to go."
+ ],
+ [
+  "f04",
+  "And who knows that place? The line does. But it doesn't say hex C. It says how far. Sixteen bytes back. That's four lines."
+ ],
+ [
+  "f05",
+  "Sixteen back from hex one C. That's a sum, and somebody has to do it. So we need a second little adder. The counter, plus that distance. Hex C."
+ ],
+ [
+  "f06",
+  "Now lift the select wire, by hand. The counter gets hex C. At the next tick the machine carries on from there. That's called a jump. And nothing flew anywhere. A register was given another number."
+ ],
+ [
+  "f07",
+  "Film seven even showed us this chooser. Next line, or jump. Two addresses, and one wire that picks."
+ ],
+ [
+  "f08",
+  "Both addresses are ready, long before the tick. One little adder has made its hex twenty, and the other its hex C. One of them will be thrown away. That costs nothing, and nobody has to wait."
+ ],
+ [
+  "f09",
+  "But we can't leave that wire up. Now it's the load's turn, and the load would jump, too. It never asked to. The second adder takes whatever wires lie there, and here they happen to say, twenty-eight further. So we'd land on hex twenty-eight, behind the end of our program."
+ ],
+ [
+  "f10",
+  "So the line has to say, I'm one of those that go somewhere else. And the small table knows the kinds. One more wire comes out of it. Jump. High for this line, and low for all the others."
+ ],
+ [
+  "f11",
+  "But look what our job does now. Load, add, step along, count down, jump. Load, add, step along, count down, jump. Left is four, three, two, one, zero. And minus one. Nothing stops it."
+ ],
+ [
+  "f12",
+  "It must only go back if there's something left. The ALU can tell us. It has that all-zero wire. Turn it over, and it says, there's something. So let's put that on the chooser, and leave the table's wire out."
+ ],
+ [
+  "f13",
+  "Good for this line. But now run the add. Zero and seven. Seven. That isn't zero, either. So up goes the wire, and an honest add jumps away, to nowhere."
+ ],
+ [
+  "f14",
+  "Nobody had asked the add. So there are two questions. Is this the line that wants to go back? And is there something left? Both have to say yes. We've a gate for that. An AND."
+ ],
+ [
+  "f15",
+  "And the other half of that card, the line that always goes? It has nothing to ask. It gets a wire of its own, and an OR lets it past the question."
+ ],
+ [
+  "f16",
+  "Now our line. Left is four. Hex C waits at the counter's door. Left is zero. The wire is low, and plus four gets in."
+ ],
+ [
+  "f17",
+  "Now run it to the end. Four, back. Three, back. Two, back. One, back. Zero. And the arrow walks past, for the first time, to the ninth line."
+ ],
+ [
+  "f18",
+  "And see how much one instruction needs here. A question, for the ALU. And an address, for the counter. The answer is thrown away. No register keeps it. Only that one wire is used, and it's used at once."
+ ],
+ [
+  "f19",
+  "Now, that distance has to be right. Say we get it wrong by one line. Not sixteen back, but twenty. Not to hex C, but to hex eight."
+ ],
+ [
+  "f20",
+  "What's on hex eight? Total becomes zero. So each time round, it forgets what it had. Seven. Zero. Three. Zero. Nine. At the end, it says two. The last number, and nothing else."
+ ],
+ [
+  "f21",
+  "Every wire is right, and the answer's wrong. The machine can't notice. It goes where the number says."
+ ],
+ [
+  "f22",
+  "And a branch can go forward, too. Then it doesn't repeat something. It leaves something out. If yes, jump over the next line. We'll need that in a minute."
+ ],
+ [
+  "f23",
+  "A jump that depends on a question is called a branch."
+ ],
+ [
+  "f24",
+  "Remember the sentence from the first film? One result can choose what happens next. There it was a relay and two lamps. Here is that wire again. And now it chooses the next order."
+ ],
+ [
+  "f25",
+  "In film ten, we had a loop in time. A register and an adder, round once every tick. Is this the same loop? It uses it. The program counter still goes round once every tick."
+ ],
+ [
+  "f26",
+  "But on top of it, there's a larger one. Five instructions, and back to the first of them. A loop in a program. No wire goes round there. It's the counter, walking the same shelves again."
+ ],
+ [
+  "f27",
+  "And that's why nine lines are enough. What if the list had a million numbers? A million is too big to be written into a line, the next film shows why. So put it on a shelf of its own, and let the second line load it from there. Still nine lines."
+ ],
+ [
+  "g01",
+  "Everything is in place. Nine lines from zero. Five numbers from hex forty. The counter at zero. Now let go of the reset."
+ ],
+ [
+  "g02",
+  "Three ticks, and the starting values are in."
+ ],
+ [
+  "g03",
+  "Hex C. Two shelves light up at once. The load, and the seven it brings."
+ ],
+ [
+  "g04",
+  "Hex ten. Zero and seven. Seven. Hex fourteen, where moves on. Hex eighteen, left goes down. Hex one C, the question. Four isn't zero. So, back."
+ ],
+ [
+  "g05",
+  "And here's the load again. The same shelf, the same thirty-two wires. And it brings a three."
+ ],
+ [
+  "g06",
+  "Ten. Nineteen. Twenty-three. Twenty-five."
+ ],
+ [
+  "g07",
+  "Left is zero. The question says no. So for the first time, we get past it. Hex twenty. Store. And on shelf hex fifty-four, there's a twenty-five."
+ ],
+ [
+  "g08",
+  "How long would it take with a million numbers? Five lines for each, so five million, and a few. If it does a billion lines in a second, that's five thousandths of a second. You'd have written nine lines, and it would have done five million."
+ ],
+ [
+  "g09",
+  "Twenty-nine lines done, and only nine on the shelves. Good. And now the promise. I won't touch a single wire."
+ ],
+ [
+  "g10",
+  "I only write on the shelves. The fifth line said, total plus fresh. Out it goes. And in its place come two."
+ ],
+ [
+  "g11",
+  "Do the old lines still fit, when they move? The store does, the adds do. But the branch has moved down, and the load hasn't. It has to go back one line further than before. Twenty bytes, not sixteen. So that number in it changes, too."
+ ],
+ [
+  "g12",
+  "First, a branch. If what I have is not smaller than the new one, skip the next line. And second, the next line. Nothing plus fresh. Take the new one."
+ ],
+ [
+  "g13",
+  "The machine doesn't know that this register was called total. We peel off our label, and write best."
+ ],
+ [
+  "g14",
+  "Counter to zero. The four lines at the top are the ones from before. Then seven comes in. Is zero not smaller than seven? It is smaller. So no skip. Best is seven."
+ ],
+ [
+  "g15",
+  "Three. Seven isn't smaller than three. So skip. This time, shelf hex fourteen is never even fetched."
+ ],
+ [
+  "g16",
+  "Nine. Take it. Four. Skip. Two. Skip. And store. Nine."
+ ],
+ [
+  "g17",
+  "Ten lines on the shelves, and thirty-one done. SUM did twenty-nine. In every round there's a question more. But three times out of five, the answer is skip, and a line is saved."
+ ],
+ [
+  "g18",
+  "Lay the two machines over each other. There's no difference. Not a wire, not a transistor. One of them adds up lists. The other finds the largest."
+ ],
+ [
+  "g19",
+  "In the old machine, that took cut wires, a new way into a chooser, and a new grid. Here it took ten lines. Forty bytes. You could send them through a wire."
+ ],
+ [
+  "g20",
+  "And how many are larger than four? That was somebody's wish, too. We need a four to compare with, so that's one more line at the top. It goes into a register that nobody uses."
+ ],
+ [
+  "g21",
+  "Then the branch asks, is four not smaller than the new one? Then skip. And the line it skips says, total plus one. Now the total isn't a total, and it isn't a best. It's how many."
+ ],
+ [
+  "g22",
+  "Seven, yes, one. Three, no. Nine, yes, two. Four isn't larger than four. Two, no. The answer is two."
+ ],
+ [
+  "g23",
+  "Three jobs, three plans, and one machine."
+ ],
+ [
+  "g24",
+  "And that's your phone. The factory didn't build in the game. It built a machine that does what the lines say, and shelves where lines can be written. The game came later. It's a pattern."
+ ],
+ [
+  "g25",
+  "One moment, though. Put LARGEST back on the shelves. What if every number on its list is below zero? Then it says, zero. Because best began at zero, and nothing beat it. The copper is fine. The plan is wrong. It does what's written, not what we meant."
+ ],
+ [
+  "g26",
+  "Can it really do any job? Any that you can write down as lines like these, if there are shelves enough, and time enough."
+ ],
+ [
+  "g27",
+  "And time is the price. The machine that was built only for adding needed sixteen ticks. This one took twenty-nine. It has to load the number before it can add it, and it has to ask before it goes back."
+ ],
+ [
+  "h01",
+  "There's something odd on our shelves. Look at the third line. Make the total zero. Lift the flap."
+ ],
+ [
+  "h02",
+  "Read those wires as a plain count. Five hundred and twelve. Two hundred and fifty-six. A hundred and twenty-eight. Sixteen, two, and one. Nine hundred and fifteen."
+ ],
+ [
+  "h03",
+  "So which is it really? An order, or the number nine hundred and fifteen?"
+ ],
+ [
+  "h04",
+  "Don't argue. Run both. First, let the program counter point at that shelf. The pattern leaves by the exit for instructions. It reaches the dial and the choosers. And the total is emptied."
+ ],
+ [
+  "h05",
+  "That was an order. Now let where point at it. We change two numbers in SUM. Begin at shelf eight. And take only one."
+ ],
+ [
+  "h06",
+  "The load goes there, as it always goes to where. The pattern leaves by the other exit. Into fresh, and into the total. Nine hundred and fifteen."
+ ],
+ [
+  "h07",
+  "That was a number. The program has added up a piece of itself. And did the shelf change in between? No. The same thirty-two wires, high and low as before."
+ ],
+ [
+  "h08",
+  "So it isn't in the pattern. There's no mark on it, and no special shelf. If the program counter points at it, it's an instruction. If a load points at it, it's a number. The only difference is who pointed."
+ ],
+ [
+  "h09",
+  "We had a pattern that could be ten, or minus six. It meant nothing until something read it. An order is one more thing it can be."
+ ],
+ [
+  "h10",
+  "But then why not put a mark on it? A thirty-third wire on every shelf. High for an order, low for a number."
+ ],
+ [
+  "h11",
+  "Think of the game that arrives at your phone. It comes in as numbers. So something has to be allowed to turn those marks over. And what decides who's allowed to? Again, a program. The mark is a good idea, and real machines have one, for whole stretches of memory. But it needs somebody who guards it. That begins in film twenty-four."
+ ],
+ [
+  "h12",
+  "That's a gift. If a program is made of numbers, then whatever you can do with numbers, you can do with a program. Copy it. Send it. Keep it in flash. And a program can write another program."
+ ],
+ [
+  "h13",
+  "Is that really possible? Let's try it on ours. Four lines. Seven into total. Three into fresh. Then load the pattern that lies on hex forty. And store it on hex ten, the empty shelf straight ahead."
+ ],
+ [
+  "h14",
+  "When it lay on hex forty, it was twenty-nine million and something. A number, that was loaded and stored like any other."
+ ],
+ [
+  "h15",
+  "And now the counter gets to hex ten. Total, plus fresh, into total. Ten. A line that nobody had put there. The program did."
+ ],
+ [
+  "h16",
+  "And that's the larger reason for keeping orders and numbers together. Whatever fetches a new game for your phone is itself a program, and to it, the game is numbers."
+ ],
+ [
+  "h17",
+  "And one more word becomes clear. When is a program running? It can lie on its shelves for years, every byte in place, and nothing happens. Running means that a program counter is going through it."
+ ],
+ [
+  "h18",
+  "That gift has a dark side. A number might get obeyed. And we've left something standing that will show us how."
+ ],
+ [
+  "i01",
+  "SUM has stored its twenty-five. We're finished. But who's we? The counter says hex twenty-four, because hex twenty and four is hex twenty-four."
+ ],
+ [
+  "i02",
+  "And the machine fetches it. Say we'd cleared those shelves, so there are thirty-two zeros. That's none of our four kinds. What should it do?"
+ ],
+ [
+  "i03",
+  "Ours isn't finished yet, so we make a rule. If it doesn't know the pattern, it does nothing, and walks on. Later, in film nineteen, it gets a better answer."
+ ],
+ [
+  "i04",
+  "Hex twenty-eight. Two C. Thirty. Four shelves at every tick. There's room for seven instructions here, and it's all empty. And there, ahead of it, lies the list."
+ ],
+ [
+  "i05",
+  "Hex forty. It points at the seven. So now the seven is an instruction. It happens to spell nothing we know. The three spells something harmless. Nine, four and two, nothing. We're lucky."
+ ],
+ [
+  "i06",
+  "But now put another number in place of the nine. Nine hundred and fifteen. It's somebody's rent. SUM adds it up, and it's right. Nine hundred and thirty-one."
+ ],
+ [
+  "i07",
+  "And then the counter walks into the list. Hex forty. Forty-four. Forty-eight. The rent is obeyed. And the total register is emptied."
+ ],
+ [
+  "i08",
+  "Nobody ordered that. This time the answer was already safe on its shelf. But had the rent spelled a store, it would have written over something."
+ ],
+ [
+  "i09",
+  "There are such numbers. Seven million, three hundred and forty-eight thousand, two hundred and fifty-nine. Put it on the list. As an order it says, store the total on shelf zero."
+ ],
+ [
+  "i10",
+  "The sum is right again. Then the walk. And the first line of our program is gone. Start it once more, and it isn't SUM any more."
+ ],
+ [
+  "i11",
+  "So how do we make it stop? We can't write a line that says, don't fetch. Fetching is all it does. But we've a kind of line that always goes somewhere else. So write a tenth one, on hex twenty-four. Go to hex twenty-four."
+ ],
+ [
+  "i12",
+  "Tick. Hex twenty-four. Tick. Hex twenty-four. It's as busy as ever. But it's always the same line, and that line changes nothing."
+ ],
+ [
+  "i13",
+  "We had this before. Step four of the machine that was built for adding. Keep nothing, stay here. Only this time we've written it ourselves."
+ ],
+ [
+  "i14",
+  "So SUM is complete. Ten lines. And thirty of them done, if you count the first time through the last one."
+ ],
+ [
+  "i15",
+  "Is that how your phone rests? Running on the spot in your pocket? No. It'd be warm, and empty by the evening. A processor can really stand still, until something from outside wakes it. But for that, we need an outside. Film nineteen."
+ ],
+ [
+  "j01",
+  "Now we can say exactly what three words mean, that everybody uses."
+ ],
+ [
+  "j02",
+  "Hardware. That's whatever you'd have to rebuild, to change it. The wires, the choosers, the shelves."
+ ],
+ [
+  "j03",
+  "Software. That's the programs we put on the shelves. Is it a part of the machine? You can't unscrew it. The charge on those shelves is hardware, too. But which orders it spells, that's the software."
+ ],
+ [
+  "j04",
+  "And the seven and the three? They're patterns on the same shelves. But they aren't the program. They're what it works on."
+ ],
+ [
+  "j05",
+  "And a computer. That isn't everything that calculates. The kind we've built fetches instructions that are kept in a memory, and carries them out, one after another."
+ ],
+ [
+  "j06",
+  "Then is the crossing light one? No. It follows a plan, but it never fetches an order. Each row of its table is wires for those lamps, and for nothing else. The machine that could only add wasn't one either."
+ ],
+ [
+  "j07",
+  "And the FPGA, from film seven? You can load other patterns into that. But there, a pattern says how wires are joined, and then all of it works at once. Here the wires stay, and the patterns are taken one after another."
+ ],
+ [
+  "j08",
+  "One more name. The part that fetches, and does, and goes on to the next, is called the processor. Counter, registers, ALU, and that small table. The shelves outside it are the memory."
+ ],
+ [
+  "j09",
+  "So if this one can do anything, why build the other kind at all? Because a machine for one job needs fewer ticks, and wastes less. Here's a laptop chip from twenty twenty, called M one. Eight processors that run any program. And beside them, blocks that can only pack and unpack video, or clean up a camera picture."
+ ],
+ [
+  "k01",
+  "There's a question you may have had for hours. The chip in film one has twenty-eight billion transistors. We've drawn a few hundred, by hand. Who draws the rest?"
+ ],
+ [
+  "k02",
+  "Nobody, one by one. Take our program counter. Here it is in a few lines of text. On reset, zero. Otherwise, if jump, the target. Otherwise, counter plus four."
+ ],
+ [
+  "k03",
+  "A program reads that text, and makes gates out of it. \"If\" becomes a chooser. \"Plus\" becomes an adder. \"At every tick\" becomes a row of flip-flops."
+ ],
+ [
+  "k04",
+  "Is that text a program, then? It looks like one. \"If this, then that.\" But no counter walks through it. All those parts are there at once, and all of them work at every tick."
+ ],
+ [
+  "k05",
+  "So the same kind of words can be an order, or a drawing. Watch out for that. Film seventeen writes a whole machine this way, and shows how the gates find their places."
+ ],
+ [
+  "k06",
+  "And then, how do you make something so small? No tool is fine enough to carve it. You draw it with light."
+ ],
+ [
+  "k07",
+  "Take a round slice of silicon, with a coat that changes wherever light falls on it. Shine light through a pattern, and shrink the picture on its way down. Now part of the coat can be washed off, and part stays."
+ ],
+ [
+  "k08",
+  "Where the silicon is bare, you do something to it. Cut a groove. Shoot in phosphorus. Let glass grow. Lay down metal. Then a new coat, and the next pattern. Layer upon layer."
+ ],
+ [
+  "k09",
+  "Do you see why it can be billions? The light doesn't draw them one after another. One flash lays down one layer, of every transistor in that spot."
+ ],
+ [
+  "k10",
+  "Then it leaves the factory, and its copper never changes again. All it will ever do is fetch, do, and next. Everything else is up to the shelves."
+ ],
+ [
+  "k11",
+  "So follow our two wires one last time. The chooser at the display does what its select wires say. They come from an instruction. That came from a shelf. And the shelf was named by a counter. Who says so? Whatever is written there."
+ ],
+ [
+  "k12",
+  "But I've cheated a little. I wrote add, and load, and branch. And there are no words on a shelf. There are patterns."
+ ],
+ [
+  "k13",
+  "Somebody must have decided which orders there are, and which wires mean what. So which lines should there be? And how are they spelled?"
+ ]
+]
