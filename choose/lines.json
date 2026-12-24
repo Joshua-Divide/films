@@ -5,7 +5,7 @@
  ],
  [
   "who",
-  "All three have an answer ready. But there is only one display. So which answer gets there? And who says so?"
+  "How those last two work comes in film nine. But all three have an answer ready, and there is only one display. So which answer gets there? And who says so?"
  ],
  [
   "two",
@@ -18,14 +18,6 @@
  [
   "stripe",
   "In this film, a high wire has a yellow core. A low one is plain."
- ],
- [
-  "cur",
-  "The push between the two ends is called voltage. We count it in volts. Give the electrons a way round, from one end to the other, and they flow. That's a current. We count it in amps."
- ],
- [
-  "swi",
-  "And we have switches. One wire, one gap, and one piece that fits the gap. Drop it in, and the switch is closed. Lift it out, and it's open."
  ],
  [
   "trans",
@@ -96,10 +88,6 @@
   "We've had two answers and one lamp too many before. In the first film, there was a five, a six, and a message. Each lamp had its own loop. In each loop, one gap."
  ],
  [
-  "pairb",
-  "The piece for the six rests outside. A high message drops it in. The piece for the five rests in its gap. A high message lifts it out."
- ],
- [
   "pairc",
   "Low. The five is lit. High. The six is lit. One message, and two plain switches that do the opposite of each other."
  ],
@@ -141,7 +129,7 @@
  ],
  [
   "tabset",
-  "A chip has no pieces of metal to lift. It has gates. So start with a list of every case. Three wires come in, X, Y and Z. One goes out. Three wires, each low or high. That's eight rows. A list like this is called a truth table."
+  "A chip has no pieces of metal to lift. It has gates. So start with the truth table. Three wires come in, X, Y and Z. One goes out. Each is low or high, so that's eight rows."
  ],
  [
   "tabz",
@@ -217,15 +205,7 @@
  ],
  [
   "whyweak",
-  "Why there? The channel is a thin layer of electrons, and the gate has to pull them in. For that, the gate must be ahead of the silicon beside it, here by about point four of a volt. That's its lead."
- ],
- [
-  "whyweakb",
-  "And the silicon beside it is joined to our wire. So as our wire climbs, the lead shrinks. One volt. Point eight. Point six. And at point four, the channel fades out. The transistor has shut itself off."
- ],
- [
-  "weak",
-  "That's called a weak one. It might still be read as a one. But put it on the gate of the next one like this, and that one gets stuck even lower. At point two."
+  "From film three. The gate has to be ahead of our wire, by about point four of a volt, to call the electrons in. That's its lead. As the wire climbs, the lead shrinks. One volt. Point eight. Point six. And at point four, the channel fades out. That's a weak one."
  ],
  [
   "twinp",
@@ -389,7 +369,7 @@
  ],
  [
   "felt",
-  "How much is that? Count one every second, day and night, and never sleep. You'd be done in a hundred and thirty-six years. And thirty-two wires can point at any single one of them."
+  "Film six counted that far. One every second, for a hundred and thirty-six years. And thirty-two wires can point at any single one of them."
  ],
  [
   "nobody",
