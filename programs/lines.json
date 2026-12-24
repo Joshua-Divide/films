@@ -1,0 +1,1030 @@
+[
+ [
+  "a01",
+  "There is an app on your phone that you haven't opened today. What is it doing right now?"
+ ],
+ [
+  "a02",
+  "Is it asleep? Is it waiting? Is it there at all? To answer that, we have to follow one program from the first typed line to the moment it runs. We'll use our own."
+ ],
+ [
+  "a03",
+  "Here it is, in memory. The tally. Ten numbers. Our processor walked through them, and added up a list. Seven, three, nine, four, two. Twenty-five."
+ ],
+ [
+  "a04",
+  "Look at the eighth one. F E zero three one eight E three. It says, go back up if you aren't done."
+ ],
+ [
+  "a04b",
+  "We cut three such numbers out by hand, field by field, and it took minutes. A program on your phone has millions of them. Nobody writes that."
+ ],
+ [
+  "a05",
+  "Last time, a page of text turned into gates, and a program did the turning. Our own programs are still cut by hand. So who cuts these? Think about what was hard. Not the thinking. We knew what we wanted. Add register seven and register twenty-eight. The hard part was looking up, every time, which pattern means add, and where in the thirty-two wires each number goes."
+ ],
+ [
+  "a06",
+  "And looking things up in a table is something a machine does well. So write the words, and let a program turn them into the numbers."
+ ],
+ [
+  "a07",
+  "What would that program do? It reads one line of text. Add. It finds add in a table, and gets three of the six fields."
+ ],
+ [
+  "a07b",
+  "Then x seven. That's a seven, five wires. x seven again. x twenty-eight. It puts the pieces side by side, and writes down one number."
+ ],
+ [
+  "a07c",
+  "Next line."
+ ],
+ [
+  "a08",
+  "A program that does this is called an assembler. The words it reads are called assembly."
+ ],
+ [
+  "a09",
+  "One line in, one instruction out. It doesn't improve anything, and it doesn't check whether your plan is clever. It only spells."
+ ],
+ [
+  "a10",
+  "Could we go the other way? Take the numbers, and get the words back? Yes. The table can be read from both sides. That's how people look into a program when nobody gives them the text. You get add and load back. But not the plan behind them."
+ ],
+ [
+  "a11",
+  "There's one place where it has to think a little. The branch says, go back to the loop. By hand, we had to count. The loop begins four lines up. That's minus sixteen. Put in one more line, and every count is wrong."
+ ],
+ [
+  "a12",
+  "So give the place a name. Write \"loop\", with a colon, in front of the line, and from then on say, branch to loop. A name for a place in the program is called a label."
+ ],
+ [
+  "a13",
+  "But now take our other program, the one that finds the largest. The assembler reads, if it isn't larger, go to skip. And it hasn't seen skip yet. It's further down. What number should it write?"
+ ],
+ [
+  "a14",
+  "It reads the text twice. The first time, it writes nothing. It only counts, four bytes a line, and notes every label. Loop, hex C. Skip, hex eighteen. End, hex twenty-eight."
+ ],
+ [
+  "a14b",
+  "The second time, it knows them all, and fills in the numbers."
+ ],
+ [
+  "a15",
+  "Remember those two passes. Leave a blank, write down what's missing, fill it in later. That trick comes back."
+ ],
+ [
+  "a16",
+  "But hold on. The assembler is a program. So it is made of numbers too. Who wrote those?"
+ ],
+ [
+  "a17",
+  "For the very first one, somebody did it the hard way. In Cambridge, in nineteen forty-nine, a machine called EDSAC had thirty-one instructions wired in for good."
+ ],
+ [
+  "a17b",
+  "They read a paper tape on which each order began with a letter. A for add. S for subtract. And they put together the numbers."
+ ],
+ [
+  "a18",
+  "You only have to do that once. After that, you write the next assembler in names, and let the first one translate it. Each tool is built with the one before. Nobody has gone back since."
+ ],
+ [
+  "b01",
+  "We've got names for instructions. But the lines are still full of numbers. x five. x seven. Hex forty. You have to keep in your head that x seven is the total. Why not call it total?"
+ ],
+ [
+  "b02",
+  "You can. Choose a name, and keep a table. Total lives in register seven. From then on you write total, and the translator writes seven. A name for a place where a value is kept is called a variable."
+ ],
+ [
+  "b03",
+  "Isn't that what x is in school? Not quite. In school, x is one number you don't know yet, and it stays the same through the whole exercise. Here, total is a place. It holds zero, then seven, then ten, then nineteen."
+ ],
+ [
+  "b04",
+  "So you may see a line that looks impossible. Total equals total plus x. In school, that's nonsense. Here, the equals sign is an order. Work out the right side. Then put it in the place on the left."
+ ],
+ [
+  "b05",
+  "There are only thirty-two registers. So most variables live on shelves in memory. Then the name stands for an address. And here is the difference that trips up more beginners than any other. We met it when we built the shelves."
+ ],
+ [
+  "b06",
+  "And then our impossible line is three instructions. Load the total from its shelf. Add. Store it again. The name was one word. The work is there and back."
+ ],
+ [
+  "b07",
+  "The address says where. The contents say what. The name total is tied to the where. When you write total in a sum, you mean the what."
+ ],
+ [
+  "b08",
+  "Our list is five values. Do we need five names? No. They stand next to each other, four bytes each. So one address is enough for all of them."
+ ],
+ [
+  "b08b",
+  "We've moved the list, to leave room for a longer program. The first is at hex one hundred now. For the next, four further on. For number i, start, plus four times i."
+ ],
+ [
+  "b09",
+  "So the first one is number zero. Because i isn't a rank. It's how far to walk. For the first one, you don't walk at all."
+ ],
+ [
+  "b10",
+  "Let's fetch the third one. That's number two. Two, shifted left by two places, is eight. Plus hex one hundred. Hex one hundred and eight. Load. Nine. Seven, three, nine. Yes."
+ ],
+ [
+  "b11",
+  "And number five? The list has five numbers, zero to four. There is no number five."
+ ],
+ [
+  "b11b",
+  "Try it. Five times four is twenty, hex fourteen. So, hex one hundred and fourteen. Load. It says five."
+ ],
+ [
+  "b12",
+  "That five isn't ours. Something else happens to live on the next shelf. And nobody complained. The shelves don't know where a list ends. Only we do. Keep that in the back of your mind."
+ ],
+ [
+  "b13",
+  "Now, where the list begins is itself a number. Hex one hundred. And a number can be kept anywhere. In a register. Or on another shelf."
+ ],
+ [
+  "b14",
+  "A shelf that holds the address of another shelf is called a pointer."
+ ],
+ [
+  "b15",
+  "So how does the machine know that this one is a pointer, and that one a plain number? It doesn't. Both are thirty-two bits. If an instruction adds it, it was a number. If an instruction goes there, it was an address."
+ ],
+ [
+  "b16",
+  "Why would anyone want that? Because the list may be long. If I ask another piece of program to add it up, I don't want to copy ten thousand numbers for it. I hand over one address. It's over there."
+ ],
+ [
+  "b17",
+  "But then it isn't a copy. If the other side changes the list, mine has changed too. It's the same list. Two that know where it is. Keep that in mind, it will come back in a nastier form."
+ ],
+ [
+  "b18",
+  "Now add four to the pointer, and it points at the three. Add four to what it points at, and the seven is an eleven. We had that in film eleven. Here, the pointer itself lies on a shelf, that's all that's new. So it has to be loaded first, both times."
+ ],
+ [
+  "c01",
+  "The total is there. Twenty-five, on shelf hex one twenty. Could we show it to somebody?"
+ ],
+ [
+  "c02",
+  "Look at what's in there. Hex nineteen. One, one, zero, zero, one. That's twenty-five as a count. But a person reads two signs. A two, and a five. And we agreed what numbers those signs have. The sign for seven was fifty-five. So the two is fifty, and the five is fifty-three."
+ ],
+ [
+  "c03",
+  "Couldn't we send the shelf as it is? Try it. Look up sign number twenty-five in the table of letters. There's no letter there. It's an old signal, from the days of tape. It means, the tape is full. Nobody would read twenty-five."
+ ],
+ [
+  "c04",
+  "Twenty-five, and the text \"twenty-five\", are two different patterns. One can be added. The other can be read. Something has to turn one into the other."
+ ],
+ [
+  "c05",
+  "How many tens are in twenty-five? We built a circuit that divides, two films ago. But this processor hasn't got one, and the sheet it obeys has no such instruction. We can take away."
+ ],
+ [
+  "c05b",
+  "Twenty-five, less ten. Fifteen. Less ten. Five. Now it's less than ten. So stop. It went in twice, and five is left."
+ ],
+ [
+  "c06",
+  "What's left over is the last digit. Five. Add forty-eight, and it's the sign. Fifty-three."
+ ],
+ [
+  "c06b",
+  "And the two that we counted? Do the same with it. Ten doesn't fit into two. So it went in zero times, and two is left. Fifty. And with zero to go, we're done."
+ ],
+ [
+  "c07",
+  "Did you notice the order? The last digit comes out first. So we write from right to left. That's why our program needs to know where the text ends, and walks backwards."
+ ],
+ [
+  "c08",
+  "And how will the reader know where the text stops? A letter takes one byte, and the next shelf may hold anything. So by agreement, we close it with a zero. Not the sign zero, that's forty-eight. A byte that is nothing at all."
+ ],
+ [
+  "c09",
+  "Here is the whole piece. Fourteen lines, and one to rest on. One of the instructions is new. It stores a single byte, and not four. And one we've built, but never used. It goes to a line, if one count is less than another."
+ ],
+ [
+  "c10",
+  "Storing one byte needs a little more circuit than we've built. A word lies on four shelves, and until now, all four took their part at once. So give each of the four its own write wire, and let the last two wires of the address say which one goes high."
+ ],
+ [
+  "c11",
+  "And the byte has to get there. It sits on the lowest eight wires, and those lead to the first shelf only. So when one byte is stored, a chooser puts the same eight wires in front of all four. Four shelves see the thirty-five. Only one opens."
+ ],
+ [
+  "c12",
+  "Register ten holds what's left. Register five counts the tens. Register eight knows where the next sign goes. Run it. Twenty-eight instructions later, there it is. Thirty-two, thirty-five, zero."
+ ],
+ [
+  "c13",
+  "What about the number zero? It should give one sign, and not an empty text. Look where our loop asks its question. At the bottom, after the first digit. So even nothing gets its zero."
+ ],
+ [
+  "c14",
+  "And is taking away slow? For twenty-five, no. For a hundred thousand, it takes away ten, eleven thousand one hundred and eleven times. Now you know why chips have a circuit for it."
+ ],
+ [
+  "c15",
+  "So text is a row of bytes, and a name for it is only the address of the first one. Everything you've ever read on a screen went through a little loop like this."
+ ],
+ [
+  "d01",
+  "Now we have two useful pieces. One adds up a list. One turns a number into text. And here comes a second list. Five, eight, one. It should be added up as well."
+ ],
+ [
+  "d02",
+  "We could write the adding loop again, with other addresses. That works. But then there are two copies. With fifty lists, fifty copies. Find a mistake in one of them, and you have to mend it fifty times."
+ ],
+ [
+  "d03",
+  "Better to have the loop once, and use it from two places. So lift it out. What did it need to know? Where the list begins, and how many there are. And what do we want from it? One number, the total."
+ ],
+ [
+  "d04",
+  "A piece of program that you can use from anywhere, that takes something in and gives something back, is called a function."
+ ],
+ [
+  "d05",
+  "Let's agree how things are handed over. The address goes into register ten. The count into register eleven. And the answer comes back in register ten. It could be any three, but both sides must know."
+ ],
+ [
+  "d06",
+  "Try it. Put hex one hundred in ten. Put five in eleven. And jump to sum. It adds. Twenty-five is in register ten."
+ ],
+ [
+  "d06b",
+  "And now? Where should it go?"
+ ],
+ [
+  "d07",
+  "We could end it with a jump. To the line after the first use, hex C. Good. Now the second list. Jump to sum. Fourteen. And it jumps to hex C again."
+ ],
+ [
+  "d07b",
+  "That's the wrong place. It stores fourteen where the twenty-five was, sets up the second list, and jumps to sum again. For ever."
+ ],
+ [
+  "d08",
+  "Of course. The way back depends on where you came from. And sum can't know that. Only the one who jumps knows it. So the one who jumps has to leave a note."
+ ],
+ [
+  "d09",
+  "And that's what one of our instructions was for. Jump and link. We built its wires, and it seemed odd. It jumps, and in the same tick, it puts the counter plus four into a register. Register one. That's the note."
+ ],
+ [
+  "d10",
+  "But how do we go back? Every jump we have carries its distance inside, cut into the instruction. This time, the place to go is in a register. Is there a road for that?"
+ ],
+ [
+  "d11",
+  "Not yet. But look how close we are. The first reader can fetch register one. The ALU can add a constant to it, here zero. So the address we want already comes out of the ALU. It has nowhere to go."
+ ],
+ [
+  "d12",
+  "So we draw the missing piece of road. Thirty-two wires, from the ALU's output, to the chooser in front of the counter. Film fourteen left the place free. That's its third input. And the control table gets one more row."
+ ],
+ [
+  "d13",
+  "This instruction is called jump and link register. Go to the address in a register. It can keep a note as well, like the other jump. On the way back, nobody needs one, so it goes to register zero, and is gone."
+ ],
+ [
+  "d14",
+  "And the other one, jump to what a register says. Put them together. Jump and link, to go. Jump to register one, to come back."
+ ],
+ [
+  "d15",
+  "Again. Line hex eight jumps to sum. The note says hex C. Sum runs, and jumps to the note. Hex C. Store twenty-five. Now line hex eighteen jumps to sum. The note says hex one C. Fourteen. Back to hex one C. Stored."
+ ],
+ [
+  "d16",
+  "So a jump goes somewhere, and doesn't look back. This one goes, and comes back. That's called a call. And the note is called the return address."
+ ],
+ [
+  "d17",
+  "Is it worth it? For two lists, the copied loop takes nineteen lines, and the function seventeen. For fifty lists, it's four hundred and fifty-one lines, against two hundred and nine. And the price? Three more instructions for every use. Go, bring the answer over, come back."
+ ],
+ [
+  "d18",
+  "In this film, I'll keep saying note."
+ ],
+ [
+  "e01",
+  "One function, used twice. Now let's do what everybody does next. Use a function inside a function."
+ ],
+ [
+  "e02",
+  "Each time, we add up a list, and then store the total. So make that a function too. Report. It gets the list, the count, and in register twelve, the place where the answer should go. It calls sum. It stores. It goes back. Three lines."
+ ],
+ [
+  "e03",
+  "Main is now nine lines. List one, call report. List two, call report. Stop. Every line of this is right. Watch it run."
+ ],
+ [
+  "e04",
+  "Line hex C calls report. The note in register one says, back to hex ten."
+ ],
+ [
+  "e05",
+  "Report's first line calls sum. And a call writes a note. Back to hex twenty-eight."
+ ],
+ [
+  "e06",
+  "Did you see it? Let's go on. Sum adds up the list. Twenty-five. It looks at the note. Hex twenty-eight. And that's right, it's back in report."
+ ],
+ [
+  "e07",
+  "Report stores the total. Twenty-five, on shelf hex one twenty. Right again. And now report is finished, and wants to go back to main. So it looks at the note."
+ ],
+ [
+  "e08",
+  "Hex twenty-eight. That's not in main. That's the line it did a moment ago."
+ ],
+ [
+  "e09",
+  "So it stores the total again. And goes back. To hex twenty-eight. Stores it again. And goes back."
+ ],
+ [
+  "e10",
+  "It took thirty-five instructions to get in there, and it will never come out. The second list is never touched. The way to hex ten was in one place in the whole machine, and we wrote over it."
+ ],
+ [
+  "e11",
+  "And nothing is broken. The processor did every line as promised. There's one register for the note, and there were two notes."
+ ],
+ [
+  "e12",
+  "So the note has to be put somewhere safe, before the next call. Where? First idea. Another register. Report copies the note into register five, and uses that to go back."
+ ],
+ [
+  "e13",
+  "That works. For one function in another. But sum might call something too, and it needs a register for its note. And the one below that. A few deep, and there are no registers left to work with."
+ ],
+ [
+  "e14",
+  "Second idea. Memory. Every function gets a shelf of its own for its note. Report's note at one place, sum's at another. There's plenty of memory. Early machines did it like that."
+ ],
+ [
+  "e15",
+  "It holds up surprisingly long. But there's one kind of function that breaks it, and we'll meet it soon. Then one shelf per function isn't enough, because the same function is in use several times at once."
+ ],
+ [
+  "e16",
+  "What do we really need? Look at the order. Main calls report. Report calls sum. Who finishes first? Sum. Then report. Then main. The last one called is always the first one done."
+ ],
+ [
+  "e17",
+  "So the note written last is needed first. We don't need a cupboard with a place for everybody. We need a pile."
+ ],
+ [
+  "e18",
+  "A pile of plates is a nice thought, but there's no pile in a computer. There are shelves with numbers. So how do you make a pile out of shelves?"
+ ],
+ [
+  "e19",
+  "Take a stretch of memory nobody is using. Ours ends at hex seven F F C. And take one register that says how far it is filled. Register two. Everything from there on is in use. Everything before it is free."
+ ],
+ [
+  "e20",
+  "That's all there is. The shelves don't know they're a pile. The pile is one number, and the habit of everybody to respect it."
+ ],
+ [
+  "e21",
+  "When a function needs room, it takes the number down by sixteen. That's four shelves, and now they're its own. When it's done, it puts the number up by sixteen again. That's the whole machinery."
+ ],
+ [
+  "e22",
+  "And who put seven F F C into register two in the first place? Whoever started the program, before its first line. We'll meet that somebody before this film is over."
+ ],
+ [
+  "e23",
+  "Now report, properly. First line. Take sixteen. Four shelves for one note? Three stay empty for now. We'll want a second one soon. And always taking the same size keeps it simple."
+ ],
+ [
+  "e24",
+  "Second line, put the note on shelf hex seven F F eight. Then call sum, and store the total. Then fetch the note back. Give the sixteen back. Return."
+ ],
+ [
+  "e25",
+  "Run it. Main calls. The note says hex ten. Report takes four shelves, and puts hex ten in memory."
+ ],
+ [
+  "e25b",
+  "Now it calls sum, and register one is overwritten, as before. Hex thirty. It doesn't matter. The old one is safe."
+ ],
+ [
+  "e26",
+  "Sum comes back to hex thirty. Store twenty-five. Now fetch. Register one says hex ten again. Give back the shelves. Return. Hex ten. We're in main."
+ ],
+ [
+  "e27",
+  "Second list. Fourteen. Done. Twenty-five, and fourteen, and the counter rests on the last line, where it should."
+ ],
+ [
+  "e28",
+  "Sum itself never did any of this. It calls nobody, so nobody overwrites its note. And that's why our jump puts the note in a register, and not straight into memory. Most calls go to small pieces like that. Other processors do write it into memory every time. We'll look at one later."
+ ],
+ [
+  "e29",
+  "Now go deeper. We want the total as text, not as a count. So report calls sum, and then it calls a function named text. And text has to divide by ten, more than once. So text calls divide."
+ ],
+ [
+  "e30",
+  "Stop it in the deepest place. We're in divide. Main is waiting for report. Report is waiting for text. Text is waiting for divide. Three calls are open. So there must be three notes."
+ ],
+ [
+  "e31",
+  "Here they are. Hex seven F F eight, back to hex ten. That's for report, to find main. Hex seven F E eight, back to hex forty."
+ ],
+ [
+  "e31b",
+  "That's for text, to find report. And the third one is still in register one. Hex eighty-eight. Divide calls nobody, so it stays there."
+ ],
+ [
+  "e32",
+  "Each function's own piece of the stack is called a frame."
+ ],
+ [
+  "e33",
+  "Now let it run on. Divide returns, to hex eighty-eight. Text does the next digit, and calls divide again."
+ ],
+ [
+  "e33b",
+  "Then text is done. It fetches hex forty, gives back its frame, and it's in report. Report fetches hex ten, gives back its frame, and it's in main. Register two stands at seven F F C, as if nothing had happened."
+ ],
+ [
+  "e34",
+  "So if a program is stopped in the middle, the stack tells you how it got there. Read the notes from the last to the first. We're in divide, called from text, called from report, called from main. When a program crashes and prints a long list of names, that's what you're looking at."
+ ],
+ [
+  "f01",
+  "There's a second accident waiting, and it's quieter. Report has to remember where the answer goes, while sum is working. Suppose it keeps that in register twenty-eight."
+ ],
+ [
+  "f02",
+  "It calls sum. And how does sum fetch each number from the list? Into register twenty-eight. We wrote it ourselves, a long time ago."
+ ],
+ [
+  "f03",
+  "Sum comes back. Twenty-five is right. But register twenty-eight says two. The last number in the list. And report stores the total at address two."
+ ],
+ [
+  "f04",
+  "Address two is in the middle of our own first instruction. A whole number that begins in the middle of a shelf. The sheet leaves it to the maker what happens then. A machine that writes it in two halves has just ruined two of its own instructions, without a word. Ours will learn to refuse. In the next film."
+ ],
+ [
+  "f05",
+  "Whose fault is it? Report could say, you ruined my register. Sum could say, how should I know you needed it? Both are right. There are thirty-two registers, and everybody shares them."
+ ],
+ [
+  "f06",
+  "Couldn't every function save all of them, each time? It could. That's thirty-odd stores and thirty-odd loads, for every small call. Most of them for nothing."
+ ],
+ [
+  "f07",
+  "So people made an agreement. Cut the registers into two groups. One group is for quick work. Anyone may write in them. If you call somebody, count them as lost. The other group is safe. If you want to use one of those, you must first save what's in it, on your frame, and put it back before you return."
+ ],
+ [
+  "f08",
+  "So sum was right. Twenty-eight is a quick one. And report must keep its address in a safe one. Register eight."
+ ],
+ [
+  "f09",
+  "But isn't register eight somebody else's then? Yes. Perhaps main had something in there. That's why report first puts the old one in its frame, and at the end puts it back."
+ ],
+ [
+  "f10",
+  "Watch it once. Main had a nine in register eight. Report puts the nine on its frame. Now eight is free, and the address goes in."
+ ],
+ [
+  "f11",
+  "Sum runs, and never touches it. Store the total, at hex one twenty. And then the nine goes back. Main looks, and finds its nine. It never knew."
+ ],
+ [
+  "f12",
+  "Text does the same. So there were two things in each frame. The note, and the old register eight."
+ ],
+ [
+  "f13",
+  "Why two groups, and not one? If all were quick ones, every caller would have to save everything it still needs, before every call. If all were safe ones, even the smallest function would have to save before it could begin. With both, sum works in quick ones, and saves nothing. Report keeps one thing in a safe one, and saves once."
+ ],
+ [
+  "f14",
+  "This is called the calling convention."
+ ],
+ [
+  "f15",
+  "The details differ from one kind of machine to the next. Ours is a small agreement, for this course. The one that real RISC-V programs keep has the same two groups. It also says that the pile must always stand at a multiple of sixteen. Our seven F F C doesn't."
+ ],
+ [
+  "f16",
+  "Is that part of the promise the processor makes? No. The processor only promises what each instruction does. This is a second promise, between people who write programs. Break it, and every single instruction still works. Only the program doesn't."
+ ],
+ [
+  "g01",
+  "We still owe the case where one fixed shelf for each function fails. Here's a strange way to add up a list. The total is the first number, plus the total of the rest."
+ ],
+ [
+  "g02",
+  "And the total of the rest? The same way. The first one, plus the total of its rest. And so on, until nothing is left. The total of an empty list is zero."
+ ],
+ [
+  "g03",
+  "So the function add calls add. That sounds like a circle. A thing explained by itself. But look, each time the list is one shorter. And for the empty list, it doesn't call anybody. So it must come to an end."
+ ],
+ [
+  "g04",
+  "Try it with one fixed shelf for the note, and one for the first number. The first call puts down a seven. The second call is the same function, so it has the same shelf. It puts down a three. The seven is gone."
+ ],
+ [
+  "g05",
+  "At the bottom, the empty list says zero. On the way back, each one wants its own first number. But there's only the last one. Two. And the note is the last one too, and leads back into the function. So it adds two. And two. And two."
+ ],
+ [
+  "g05b",
+  "Two, four, six, eight. For ever."
+ ],
+ [
+  "g06",
+  "Now with the stack. Every call takes a frame. The first one holds a seven, and the way back to main. The next, a three. Nine. Four. Two."
+ ],
+ [
+  "g06b",
+  "And then it calls itself once more, with nothing left. That sixth one takes no frame. It says zero, and goes back. Six calls of one function, five frames."
+ ],
+ [
+  "g07",
+  "And back. Zero and two is two. And four, six. And nine, fifteen. And three, eighteen. And seven. Twenty-five."
+ ],
+ [
+  "g08",
+  "A function that uses itself is called recursive."
+ ],
+ [
+  "g09",
+  "Would you add up a list like this? No. A loop is quicker, and takes no frames. But a folder has folders in it, which have folders in them. To count the files in one, count the files in each of its folders. There, it's the natural way to say it."
+ ],
+ [
+  "g10",
+  "And if we forget to stop? Leave out the line that asks whether the list is empty. Then add calls add, and add calls add. Each one takes sixteen bytes. Register two runs down through memory."
+ ],
+ [
+  "g11",
+  "Our stretch is about thirty-two thousand bytes long. After two thousand and thirty-one calls, a frame lands on our lists. And it doesn't stop there. It reaches the program itself, and writes notes over its own instructions."
+ ],
+ [
+  "g12",
+  "After two thousand and forty-six calls, the counter comes to a shelf that used to hold one of our lines. Go on to the next number. Now there's a zero there. That's no instruction at all. Our unfinished machine walks past it, and goes on, with holes in its own program."
+ ],
+ [
+  "g13",
+  "That's called a stack overflow. The pile has run into something else. It's the third use of that word, and it has nothing to do with a sum that is too large."
+ ],
+ [
+  "g13b",
+  "On a real computer, a program gets a longer stretch for all its frames. On the Mac these films are made on, it's about eight million bytes. And something stands guard at the end. How a guard can stand between shelves, film twenty-five shows."
+ ],
+ [
+  "g14",
+  "There's another way to ruin a note, and it needs only one line too many. A function has room for four numbers in its frame. And right behind the four, there's its note. It copies a list into that room."
+ ],
+ [
+  "g15",
+  "But the list has five. Seven, three, nine, four. And the two. The fifth shelf isn't part of the room. We've seen it. The shelves don't know where a list ends. It puts the two where it's told."
+ ],
+ [
+  "g16",
+  "The function ends, and looks at its note. Go to two. But instructions stand at zero, four, eight. None of them starts at two. The sheet says, such a jump must be refused. Our machine still needs a circuit for that, and a place to go instead. Both come in the next film."
+ ],
+ [
+  "g17",
+  "And that's the friendly case. Suppose the list came from a stranger, and the stranger knew about this. Then the fifth number isn't a two. It's an address. Hex forty. And the program returns, politely, to exactly where the stranger wanted."
+ ],
+ [
+  "g18",
+  "For decades, that was one of the main ways to break into a computer. It isn't a trick against the processor. The processor stored a number, and went to a number. What can be done about it takes a whole film of its own. Forty-seven."
+ ],
+ [
+  "h01",
+  "Let's step back, and look at all the memory a running program uses. We have three things in it by now, and each has its own reason to be there."
+ ],
+ [
+  "h02",
+  "At the bottom, the instructions. From zero to hex C F. They don't change while the program runs."
+ ],
+ [
+  "h03",
+  "Above it, what was there from the beginning. Our two lists. And places for the answers. Their number is fixed, and known before the program starts. So they can have fixed addresses."
+ ],
+ [
+  "h04",
+  "At the far end, the stack. It grows and shrinks with the calls. What lives there lives as long as the call. Why down, and not up? Either works. But this way the two ends grow towards each other, and share the free space between."
+ ],
+ [
+  "h05",
+  "Is that enough? Suppose a function makes a list, and wants to hand it to main. It builds the list in its own frame. Seven, three, nine, four, two. It gives back the address. And it returns."
+ ],
+ [
+  "h06",
+  "But when it returns, the frame is given back. The numbers are still there, but on the free side. Now main calls report, to add them up. And report takes a frame. It puts its note, hex ten, on the last number. And the old register eight, a zero, on the one before."
+ ],
+ [
+  "h07",
+  "The total is thirty-five. The four and the two are gone, and in their place, a zero and sixteen were added. That's the old register, and the note."
+ ],
+ [
+  "h08",
+  "That's the nastier form I warned you about. A pointer to a place that isn't yours any more. It doesn't look wrong. It even works, sometimes."
+ ],
+ [
+  "h09",
+  "So we need a fourth kind of room. For things whose size nobody knows beforehand, and which must outlive the function that made them. Every photo you open is like that."
+ ],
+ [
+  "h10",
+  "Take the space above the fixed data. On one shelf, keep the address of the first free place. Then a function of five lines is enough. Call it ask. Load the first free place. Add how many bytes are wanted. Store that as the new first free place. Hand over the old one. Return."
+ ],
+ [
+  "h11",
+  "Somebody asks for twenty bytes. Here you are, hex two hundred. The next one asks for twelve. Hex two hundred and fourteen."
+ ],
+ [
+  "h11b",
+  "Now put our list at hex two hundred. The function that made it returns, its frame is gone, other frames come and go. The list stays. Add it up. Twenty-five."
+ ],
+ [
+  "h12",
+  "That stretch is called the heap."
+ ],
+ [
+  "h13",
+  "So don't mix up the two. The stack is tidy. Last in, first out, and leaving is giving back. On the heap, things leave in any order, so somebody has to say, I'm done with this. Our five lines can't even listen to that. How pieces come back, and who hands out more when it's full, is film twenty-nine."
+ ],
+ [
+  "h14",
+  "So that's the map. Code, fixed data, heap, stack. The heap grows up. The stack grows down. And the space between belongs to nobody yet. Hold on to this picture. It comes back in many films from here."
+ ],
+ [
+  "h15",
+  "Here it is with our real numbers. The program ends at hex C F. The lists stand at hex one hundred. The heap has reached hex two hundred and twenty. And the stack, at its deepest, came down to seven F D C."
+ ],
+ [
+  "h15b",
+  "Between them, more than thirty-two thousand bytes are free. If one end grows too far, it meets the other."
+ ],
+ [
+  "i01",
+  "We can now write quite big programs. But look at what we write. Load this. Add that. Go back if not zero. Every line is about registers. We think about lists and totals."
+ ],
+ [
+  "i02",
+  "Here's the same thing in a language called C."
+ ],
+ [
+  "i03",
+  "Sum takes a list, and a count. Total starts at zero. Let i run from zero, as long as it's less than the count. Each time, total becomes total plus number i of the list. At the end, give back total."
+ ],
+ [
+  "i04",
+  "No register is mentioned. No address. No jump. And no processor knows this language. The processor knows add and load. So this has to be translated. And this time, one line isn't one instruction. Let's follow the busiest one. Total equals total plus list i."
+ ],
+ [
+  "i05",
+  "First, cut it into words. Total. Equals. Total. Plus. List. Bracket. i. Bracket. To the translator, the text is a row of letters, one byte each. It has to find where a word ends."
+ ],
+ [
+  "i06",
+  "Then find out what belongs to what. The equals sign is on top. On its left, a place. On its right, a sum."
+ ],
+ [
+  "i06b",
+  "The sum has two parts. Total, and one from the list. And that one needs two more. Which list, and how far."
+ ],
+ [
+  "i07",
+  "Does it matter which tree? Take ten, minus three, plus two. If the minus goes first, it's seven, plus two. Nine. If the plus goes first, it's ten, minus five. Five. One line, two trees, two answers."
+ ],
+ [
+  "i07b",
+  "So the language has a rule. From the left. Then every line has exactly one tree."
+ ],
+ [
+  "i08",
+  "Now work from the bottom up. You can't add what you haven't fetched. You can't fetch before you know where."
+ ],
+ [
+  "i08b",
+  "So first, four times i. Shift left by two. Then add the start of the list. That's the address. Then load. Then add to total."
+ ],
+ [
+  "i09",
+  "Four instructions, from one line. And the names have turned into places. Total is seven. i is five. The table of names again."
+ ],
+ [
+  "i10",
+  "The loop is a branch at the top, and a jump back at the bottom. The return is the note. We know all of these pieces. Assemble them, and run. Twenty-five."
+ ],
+ [
+  "i11",
+  "A translator like this is called a compiler."
+ ],
+ [
+  "i12",
+  "How does it differ from the assembler? The assembler swaps names for numbers, one line for one line. The compiler has to decide. Which registers. Which order. Which instructions at all."
+ ],
+ [
+  "i13",
+  "And because it decides, it can decide well. Our translation walks with i, and works out four times i in every round. With the call and everything, forty-four instructions for our list. The one we wrote by hand needed thirty-two, because it moved the address along."
+ ],
+ [
+  "i14",
+  "Can a compiler see that? I gave those five lines of C to the compiler on this Mac. I asked it to take its time, but to add one number after the other, and not several at once. It threw i away, and moved the address along. The same idea that we had. For another processor, with other instructions, from the same text."
+ ],
+ [
+  "i15",
+  "And that's the second gift. The text doesn't say which processor. Translate it for one, translate it again for another. The first translators of this family appeared around nineteen fifty-two. Many people didn't believe a program could write a program well enough."
+ ],
+ [
+  "i16",
+  "What if you make a mistake? Leave out a semicolon, and there's no tree for that line. So the compiler stops, and says where. Write totl instead of total, and there's no such name in the table. It stops again. It even asks, did you mean total?"
+ ],
+ [
+  "i17",
+  "And there's something else it watches. Remember the seven, and the sign seven. Two patterns, and in memory, nothing says which is which. In C, you have to say it. The word int in front of total means, read this place as a whole number. So the compiler keeps a second column in its table. What kind of thing lives here."
+ ],
+ [
+  "i18",
+  "That's called a type. It's why it can pick the right instruction. For a letter, load one byte. For a number, load four. And it's why it can object, if you try to call a number as if it were a function. In the finished program, the column is gone. The patterns are bare again."
+ ],
+ [
+  "i19",
+  "And it answers a question we skipped. Four times i. Nobody wrote a four. The word int did it. A whole number takes four bytes, so the next one is four further on. In a list of letters, the same line would go on by one."
+ ],
+ [
+  "i20",
+  "So does it understand what I want? No. It only checks that the line can be read. If I write minus where I meant plus, that's a perfectly good line. It translates it, without a word."
+ ],
+ [
+  "i21",
+  "And who compiled the compiler? You know this one. An older compiler. And the first one was written in assembly."
+ ],
+ [
+  "i22",
+  "And inside, the compiler does far more than these four moves. Film twenty-nine opens it, stage by stage."
+ ],
+ [
+  "j01",
+  "A real program isn't written in one piece. Many people work on it, in many files. What's a file? For now, only the everyday thing. A row of bytes with a name, that stays when the power goes. How a name finds its bytes is film twenty-six."
+ ],
+ [
+  "j02",
+  "Sum is in one file. Main is in another. And each file is translated alone."
+ ],
+ [
+  "j03",
+  "Why alone? Because if one line changes, you don't want to translate ten thousand files again. Only the one that changed."
+ ],
+ [
+  "j04",
+  "But now look at main. Line hex eight says, call sum. How far away is sum? The assembler has no idea. There is no sum in this file."
+ ],
+ [
+  "j05",
+  "We've been here before. Leave a blank, and write down what's missing. So it writes the call with a distance of zero. Five zeros, then zero, E F. And beside it, a slip. At hex eight, please fill in, sum."
+ ],
+ [
+  "j06",
+  "What if we ran it like that, blank and all? A jump of zero goes nowhere. It would call itself, for ever. So a file with an open slip isn't a program yet. It's a part."
+ ],
+ [
+  "j07",
+  "And the other file? Sum was translated as if it began at zero, because nobody could know better. It has a slip as well. I have something called sum. It's at my zero."
+ ],
+ [
+  "j08",
+  "Now a third program takes both. It puts them one behind the other. Main takes twenty bytes. So sum begins at hex fourteen."
+ ],
+ [
+  "j08b",
+  "Now everything has its place. Then it goes through the slips."
+ ],
+ [
+  "j08c",
+  "From hex eight to hex fourteen is twelve. Put twelve in the field. Zero zero C, three zeros, E F."
+ ],
+ [
+  "j09",
+  "Now run it. Thirty-three instructions. Twenty-five, on shelf hex one twenty. Two people, two files, and they never met."
+ ],
+ [
+  "j10",
+  "Does the order matter? Put sum first, and main behind it. Now the call stands at hex twenty-eight, and sum at zero. Forty back. The linker fills in minus forty, and it's twenty-five again. But something else has changed. The program no longer begins at its first line. So somebody has to write down where it begins."
+ ],
+ [
+  "j11",
+  "That program is called a linker."
+ ],
+ [
+  "j12",
+  "And if nobody has it? Then you get a message that's different from the ones before. I took the file with sum away, and tried. Undefined symbol. Sum. Every line could be read. But there's a call into nothing, so there's no program."
+ ],
+ [
+  "j13",
+  "And if two files both say, I have sum? Then it stops as well. Which one should it take? It refuses to guess. So a name that others may use has to be unique in the whole program."
+ ],
+ [
+  "j14",
+  "You don't have to write all the pieces yourself. Turning a number into text has been written once, well, by somebody else. So has drawing a letter. A collection of ready functions, translated already, is called a library."
+ ],
+ [
+  "j15",
+  "Most of any program you use was not written by the people whose name is on it."
+ ],
+ [
+  "j16",
+  "And if a hundred programs use the same library, does each carry a copy? They used to. Today, they usually carry only the slip. I need this one. And it's filled in when the program starts. That's film twenty-nine too."
+ ],
+ [
+  "k01",
+  "Now we have it. All pieces joined, all blanks filled. Report, sum, text and divide. Two hundred and eight bytes of instructions, and the two lists behind them. Write them to a file. Is that enough?"
+ ],
+ [
+  "k02",
+  "No. If somebody finds this strip, where should it go in memory? Where does it start? So put a few numbers in front. First, a mark that says, I'm a program. Then where to put me. How many bytes. And at which address to begin."
+ ],
+ [
+  "k03",
+  "That's a program file. And that's the answer to the question at the beginning. Look closely. This is an app that isn't open."
+ ],
+ [
+  "k04",
+  "What is it doing? Nothing. It's bytes, lying in storage, like a photo or a letter. No counter points at it. So nothing in it is an instruction yet. They're numbers that would be instructions, if somebody pointed."
+ ],
+ [
+  "k05",
+  "Is it waiting? Waiting is something you do. To wait, you have to look, again and again, whether it's time. That takes instructions, or somebody who does it for you. This does none. It isn't asleep. It isn't there as an activity at all. Only as a text that could be followed."
+ ],
+ [
+  "k06",
+  "Now open it. A piece of program that is already running reads the file. It looks at the mark. It looks where the bytes should go, and copies them there."
+ ],
+ [
+  "k06b",
+  "It sets register two to the top of a free stretch, for the stack. And then, one jump. To the start address."
+ ],
+ [
+  "k07",
+  "That's called a loader. The jump is the moment. Before it, bytes. After it, a program that runs."
+ ],
+ [
+  "k08",
+  "Put the two side by side. At rest, there's a file. Running, there's a copy in memory. But the running one has things the file never had. A counter, that says where it is. Registers. A stack, with frames of calls that are open right now. A heap. And a total, that's nineteen at this moment."
+ ],
+ [
+  "k09",
+  "None of that is in the file. When the program ends, it's all gone. The twenty-five is gone. The file hasn't changed by a single bit. Open it again, and it begins at the beginning, with a total of zero."
+ ],
+ [
+  "k10",
+  "But my apps do remember where I was. The page I was reading. The half-written message. If it's all gone, how can they know? Because before it ended, the program wrote it down. In another file. And when it's opened again, one of the first things it does is look for that file. If it didn't write it down, it's lost. You've probably lost a text like that."
+ ],
+ [
+  "k11",
+  "So could you open it twice? Yes. One file. Two copies in memory, two counters, two stacks, two totals. One at nineteen, one at seven. Which of them is the app? There's one text. There are two runnings of it."
+ ],
+ [
+  "k12",
+  "But my phone shows me a message, though the messenger isn't open. How can it, if it does nothing? Because something else is running. One small program, belonging to the phone, keeps a single line open for all apps. A message comes in there. That program shows it. And if needed, it starts your app, and hands it over."
+ ],
+ [
+  "k13",
+  "So whenever a closed app seems to do something, ask, who is running? There's always somebody."
+ ],
+ [
+  "k14",
+  "And on your own machine? We built the same tally on a Mac. The file has fifty thousand and eight bytes. Our own instructions in it take a hundred and eighty. The rest is a preface for the loader, signatures, and empty space, because pieces are laid out in large steps."
+ ],
+ [
+  "k15",
+  "It begins with a mark, like ours. On a Mac, C F, F A, E D, F E. On Linux, seven F, and the letters ELF. On Windows, the letters MZ."
+ ],
+ [
+  "k15b",
+  "That's why a program for one doesn't open on the other, even when the processor is the same. The loader looks at the first bytes, and sees a stranger. And the services the program would ask for are different too."
+ ],
+ [
+  "k16",
+  "So the question is settled. Not open means a file, and nothing else. It does nothing, it notices nothing, and it knows nothing."
+ ],
+ [
+  "k17",
+  "One more, before we go. Who loads the loader? Hm. It's a program. So something has to load it. And something has to load that. You can feel that this must stop somewhere. The next film shows where."
+ ],
+ [
+  "l01",
+  "There's another way to run what people write, and you've surely heard its name. Python. You write a file of text, and it runs. There's no compiler in sight. Does the processor understand Python?"
+ ],
+ [
+  "l02",
+  "No. The processor knows its few dozen instructions, load, add, branch, and not one of them is called Python. So look for who's running. It isn't your text. It's a program named Python. A program file, made of instructions, compiled from C, like any other. Your text is what it reads. Your text is data."
+ ],
+ [
+  "l03",
+  "Can we build one ourselves? A tiny one. Let's invent a language with three words. Plus, a number. Minus, a number. And stop. Here's a text in it."
+ ],
+ [
+  "l03b",
+  "Plus seven, plus three, minus four, stop. On the shelves, one means plus, two means minus, zero means stop."
+ ],
+ [
+  "l04",
+  "And here's the program that reads it. Load the next word. Load its number. Move on. Is it stop? Leave. Is it plus? Then add. Otherwise, take away. And back to the top."
+ ],
+ [
+  "l04b",
+  "Run it. Seven. Ten. Six."
+ ],
+ [
+  "l05",
+  "Eight instructions, to do one plus. The counter never points at our text. It only ever points at the reader. Python is the same thing, much larger."
+ ],
+ [
+  "l06",
+  "What does Python do with your text? First, it rewrites each line into small numbered steps, to save time later. For total equals total plus x, three of them. Fetch the two values. Add. Put it back under the name."
+ ],
+ [
+  "l07",
+  "And then there's a loop. Read the next step. Look up which one it is. Jump to the piece of program that does it. Move on by one. Read the next step."
+ ],
+ [
+  "l08",
+  "Don't you know that loop? Fetch, read the row, act, next. That's our processor. Somebody has built a machine out of instructions, that behaves as if it had other instructions."
+ ],
+ [
+  "l09",
+  "So ask our question again. Your Python program isn't open. What is it? A file, as before. But this time not even a file of instructions. The loader would find no mark for a program there. It has to open Python, and Python opens the text."
+ ],
+ [
+  "l10",
+  "What does it cost? Many instructions of the reader, for each step of yours. We counted to a hundred million on this Mac, and added up on the way. Compiled from C, a tenth of a second. In Python, three point six seconds."
+ ],
+ [
+  "l11",
+  "There's a second price. The compiler read every line before anything ran. It found the misspelled name on the first try. A reader comes to a line when it comes to it. If the mistake sits in a line that's rarely reached, you may find it a year later."
+ ],
+ [
+  "l12",
+  "Then why does anyone use it? Because you type a line, and see what it does, at once. Because the same text runs on any machine that has the reader. And because most programs spend their time waiting for something else."
+ ],
+ [
+  "m01",
+  "Our program is finished. It has given the right answer every time. Now hand it an empty list. How many? None. The total should be zero."
+ ],
+ [
+  "m02",
+  "Sum fetches a number anyway, and adds it. Then it takes one from the count. Minus one. Is that zero? No. So go back."
+ ],
+ [
+  "m02b",
+  "Minus two. Minus three. After three thousand instructions, it stands at minus five hundred and ninety-nine, and walks on through memory."
+ ],
+ [
+  "m03",
+  "But we've seen this. Our very first loop did it, films ago, and we knew the cure. Ask at the top. Then we copied the old loop into a new function, and the fault came along."
+ ],
+ [
+  "m04",
+  "Now give the same empty list to the version we wrote in C. As long as i is less than the count. Zero isn't less than zero. So it never starts. Zero."
+ ],
+ [
+  "m05",
+  "That's called a bug."
+ ],
+ [
+  "m06",
+  "The processor made no mistake. Not one instruction was done wrongly. It did exactly what we wrote. We'd written, take one away, then look whether it's zero."
+ ],
+ [
+  "m07",
+  "And how do you find such a place? You do what we've been doing the whole time. Stop it in the middle. Look at the registers. Go one line further. Look again. Until you see the first moment when something isn't what you thought. The mistake is there, or a little before."
+ ],
+ [
+  "m08",
+  "So now our machine keeps its promise, and people can write for it. And on three shelves lies an answer, ready to be read."
+ ],
+ [
+  "m09",
+  "Read by whom? It's charge, in cells too small to see. There's no key. There's no glass. Both lists were in there before we started. The machine can work out anything, and it's locked in. How does anything get in, or out?"
+ ]
+]
