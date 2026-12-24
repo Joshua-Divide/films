@@ -1,0 +1,1414 @@
+[
+ [
+  "a01",
+  "This door opens for a seven, and then a three. Press three alone, and nothing happens."
+ ],
+ [
+  "a02",
+  "The three was the same key both times. The same four wires, high and low in the same way. And yet, two different answers."
+ ],
+ [
+  "a03",
+  "So let's try to build it the way we built the control in the last film. A table. The key goes in, and the lamp comes out."
+ ],
+ [
+  "a04",
+  "Row seven, dark. Row three. What do we write here? After a seven, it's a one. After anything else, it's a zero. One row, and two wishes."
+ ],
+ [
+  "a05",
+  "A table looks at what is there now. The seven isn't there any more. So this circuit needs a memory, and that means flip-flops."
+ ],
+ [
+  "a06",
+  "How much should it remember? We could keep the last two keys, whole. Two registers of four wires. Eight flip-flops."
+ ],
+ [
+  "a07",
+  "But the lock doesn't care whether the key before was a five or an eight. It only cares about one thing. Where am I in the code?"
+ ],
+ [
+  "a08",
+  "And there are only three answers. At the start. A seven has been seen. Open."
+ ],
+ [
+  "a09",
+  "Remembering less is the whole art here. Not what was typed. Only what it means for the next key."
+ ],
+ [
+  "a10",
+  "Now the arrows. From each circle, every key must lead somewhere. At the start, a seven leads here. Any other key leaves us where we are."
+ ],
+ [
+  "a11",
+  "We've seen a seven. A three opens. A second seven? Then the first one is forgotten, but this one may be the beginning. So we stay. Anything else, back to the start."
+ ],
+ [
+  "a12",
+  "And from open, a seven begins again, and any other key shuts the door."
+ ],
+ [
+  "a13",
+  "There's a rule in this, and it's easy to forget. From every circle, every key has to go somewhere. If an arrow is missing on the paper, the circuit will still do something. We'd only not know what."
+ ],
+ [
+  "a14",
+  "Each circle is called a state. And the whole drawing is a state machine. We've met two of those in film twelve, the crossing light and the tally. There, we wrote the table straight down. Now we have a drawing that comes before it."
+ ],
+ [
+  "a15",
+  "How is that different from the last film's table? There, a row was a kind of instruction, and the answer was finished in the same tick. Here, a row is a place on the way, and it lasts until something moves us on."
+ ],
+ [
+  "a16",
+  "A circuit has no circles. It has wires that are high or low. So each circle gets a number."
+ ],
+ [
+  "a16b",
+  "Start is zero, zero."
+ ],
+ [
+  "a16c",
+  "Seen seven is zero, one."
+ ],
+ [
+  "a16d",
+  "Open is one, zero."
+ ],
+ [
+  "a17",
+  "Now we copy the arrows into a table."
+ ],
+ [
+  "a17b",
+  "On the left, where I am, and which key. On the right, where I'll be."
+ ],
+ [
+  "a17c",
+  "That's nine rows, one for each arrow."
+ ],
+ [
+  "a18",
+  "Why only three kinds of key, when there are four key wires? Because we let two small comparers look first. Is it a seven? Is it a three? With the bare wires, it would be forty-eight rows, and most of them would say the same."
+ ],
+ [
+  "a19",
+  "And from here on, it's film eight's work. Look at the flip-flop on the right. It must become a one in three rows, and those are the three where the key is a seven."
+ ],
+ [
+  "a20",
+  "So its door gets one wire. The key is a seven. A comparer from film seven makes that wire."
+ ],
+ [
+  "a21",
+  "The left one must become a one in a single row. Seven has been seen, and now it's a three. One AND."
+ ],
+ [
+  "a22",
+  "And the lamp? It's lit in the state one, zero. So it hangs on the left flip-flop. That's the lock."
+ ],
+ [
+  "a23",
+  "Follow one tick through it. The state is zero, one. The three arrives. Both answers run through the gates, to the doors. Zero on the right. One on the left. And there they wait."
+ ],
+ [
+  "a24",
+  "Then the tick. Both doors at once. What was waiting is now the state, and the gates start on the next answer."
+ ],
+ [
+  "a25",
+  "One thing is missing. A finger stays down for a tenth of a second. That's a hundred million ticks. One press of seven would be a hundred million sevens."
+ ],
+ [
+  "a26",
+  "That does no harm here, a seven after a seven stays. But hold the three, and the door opens for one tick, and shuts."
+ ],
+ [
+  "a27",
+  "So we need the wire from film ten that's called new. It's high for a single tick, once for each press. Do you remember how it was made? The finger goes through two flip-flops. And a third one holds what the second one held a tick ago."
+ ],
+ [
+  "a28",
+  "Down now, and not down a tick ago. That's a new key. We join that wire to the enable of our state register. Without a new key, it keeps what it has."
+ ],
+ [
+  "a29",
+  "Is that a state machine, too? It is. Two circles, finger up, finger down. And the arrow between them says, new. The same method, and it's so small that we didn't notice."
+ ],
+ [
+  "a30",
+  "How a real key chatters when it closes, that's film nineteen. Here the contact is clean."
+ ],
+ [
+  "a31",
+  "Now run it."
+ ],
+ [
+  "a31b",
+  "Seven. Zero, one."
+ ],
+ [
+  "a31c",
+  "Three. One, zero, and it's open."
+ ],
+ [
+  "a32",
+  "Nine. Shut."
+ ],
+ [
+  "a32b",
+  "Seven. Another seven, and we stay."
+ ],
+ [
+  "a32c",
+  "Three. Open."
+ ],
+ [
+  "a32d",
+  "The second press, and the sixth."
+ ],
+ [
+  "a33",
+  "You may say, we have a processor. Why not a program? Many locks do that. But the processor itself is full of little machines like this one, and so is every part that talks to it."
+ ],
+ [
+  "a34",
+  "Now somebody wants another code. Seven, three, seven. Do we start from nothing?"
+ ],
+ [
+  "a34b",
+  "We take the drawing. One circle more, seven and three have been seen."
+ ],
+ [
+  "a34c",
+  "That's four, and two flip-flops still do."
+ ],
+ [
+  "a35",
+  "And the drawing asks us something. It's open. The last key was a seven. Is that also the first seven of the next code? If I now press three, and seven, does it open again?"
+ ],
+ [
+  "a36",
+  "We never said. The wish in words had a hole in it, and nobody noticed. On paper, there's an arrow missing, and you can't miss that."
+ ],
+ [
+  "a37",
+  "Words, circles, table, numbers, gates, flip-flops. Nobody had to be clever. That's the method we didn't have when we filled in the last film's table."
+ ],
+ [
+  "b01",
+  "Let's look at the moment it opens. The three arrives. It's on the wires, our AND says yes. And the lamp is dark."
+ ],
+ [
+  "b02",
+  "It lights at the tick. The flip-flop has to let the answer in first. So we knew it, and we waited."
+ ],
+ [
+  "b03",
+  "Could the lamp light at once? Then it mustn't look only at the state. It has to look at the key as well."
+ ],
+ [
+  "b04",
+  "Seven has been seen, and a new three is here now. An AND of those, straight to the lamp."
+ ],
+ [
+  "b05",
+  "And look what happens to the drawing. We don't need the circle called open. After the three, we're only at the start again. The lamp is no longer written in a circle. It's written on an arrow."
+ ],
+ [
+  "b06",
+  "Two circles, and one flip-flop. Let's put the two locks side by side. And for this test, somebody types very fast. A new key at every tick."
+ ],
+ [
+  "b07",
+  "Seven."
+ ],
+ [
+  "b07b",
+  "Three. The small one lights, while the three is still there."
+ ],
+ [
+  "b07c",
+  "One tick later, the other one."
+ ],
+ [
+  "b08",
+  "And again at the end. The same answer, one tick apart."
+ ],
+ [
+  "b09",
+  "The small one costs thirty-four transistors, and the big one fifty-eight, beside the comparers that both need. Faster, and cheaper. So why would anybody build the other one?"
+ ],
+ [
+  "b10",
+  "Watch this. It's still our fast typist, with a new key at every tick. So the wire called new stays high the whole time."
+ ],
+ [
+  "b11",
+  "A seven has been seen. Now comes a nine. That's wrong, and the door must stay shut."
+ ],
+ [
+  "b12",
+  "Seven is low, high, high, high."
+ ],
+ [
+  "b12b",
+  "Nine is high, low, low, high."
+ ],
+ [
+  "b12c",
+  "Three wires must move. And one of them is quicker."
+ ],
+ [
+  "b13",
+  "Four has dropped. Two hasn't yet. Eight hasn't yet."
+ ],
+ [
+  "b13b",
+  "Low, low, high, high. For an instant, there's a three on these wires. And nobody pressed three."
+ ],
+ [
+  "b14",
+  "And the small lock flashes. Thirty trillionths of a second long, but it flashes."
+ ],
+ [
+  "b15",
+  "Thirty trillionths is nothing for a lamp, or for an eye. But if that wire goes to the clock of some flip-flop, it's long enough. Something gets kept that nobody ordered."
+ ],
+ [
+  "b16",
+  "And the write wire of our processor? That comes from gates, too. But our shelves only listen at the tick, as the registers do. By then, it's quiet."
+ ],
+ [
+  "b17",
+  "It's film eight's glitch. There, it did no harm, because nobody looked before everything had settled. Here, the lamp hangs right on the gates, and it shows everything."
+ ],
+ [
+  "b18",
+  "The other lock saw that three as well. But its AND leads to the door of a flip-flop, and that door only looks at the tick. By then, the three was gone."
+ ],
+ [
+  "b19",
+  "So there are two kinds, and they're named after two engineers. If the output comes from the state alone, it's a Moore machine. If it comes from the state and the input, it's a Mealy machine."
+ ],
+ [
+  "b20",
+  "There's another price for being early, and you only see it when two of these machines talk. One says, I'll go if you go. The other says, I'll go if you don't."
+ ],
+ [
+  "b21",
+  "If both answer within the tick, then the first one's answer needs the second one's, and that needs the first one's. That's a ring. There's no flip-flop anywhere in it."
+ ],
+ [
+  "b22",
+  "You go. Then I don't. Then you don't. Then I do."
+ ],
+ [
+  "b22b",
+  "It turns and turns, inside a single tick, and never gets to an answer. It's the odd ring from film ten, built by accident, out of two machines that are each correct."
+ ],
+ [
+  "b23",
+  "Give one of the two a flip-flop at its output, and the ring is cut. Its answer belongs to this tick, and the question to the next."
+ ],
+ [
+  "b24",
+  "Which one is right? If the output goes to another flip-flop with the same clock, the early one is fine, and a tick is saved. If it opens a door, take the calm one."
+ ],
+ [
+  "c01",
+  "But is the calm one really calm? Let's give it a second lamp. It says, ready. It should be lit at the start, and dark everywhere else."
+ ],
+ [
+  "c02",
+  "Start is zero, zero. So the lamp is lit when neither flip-flop is high. A NOR."
+ ],
+ [
+  "c03",
+  "Now the three is pressed. We go from zero, one, to one, zero. Two wires must change. And again, one is quicker."
+ ],
+ [
+  "c04",
+  "The one has fallen. The two hasn't risen. Zero, zero. The ready lamp flashes, in the middle of opening."
+ ],
+ [
+  "c05",
+  "And the input had nothing to do with it. This was the calm machine. Its output looks at the state alone, and even so, there are gates on the way, and they see the change before it's complete."
+ ],
+ [
+  "c06",
+  "So Moore isn't a promise of silence. It only says what the output depends on."
+ ],
+ [
+  "c07",
+  "And two wires that change together are nothing special. As soon as you count with more than one wire, it happens."
+ ],
+ [
+  "c08",
+  "There are two cures. The first one, give the lamp a flip-flop of its own."
+ ],
+ [
+  "c09",
+  "But then it would light a tick late. Unless we ask earlier. Don't look at where we are. Look at where we'll be after the tick. Those wires are already there, at the doors."
+ ],
+ [
+  "c10",
+  "Now everything goes through at the same edge. State, and lamp. And a flip-flop changes once, or not at all."
+ ],
+ [
+  "c11",
+  "The second cure is to ask why we chose those numbers. Zero, zero. Zero, one. One, zero. That was only a habit. We were counting."
+ ],
+ [
+  "c12",
+  "Couldn't we pick better ones? Call open one, one."
+ ],
+ [
+  "c12b",
+  "From the start to seven, one wire changes. From seven to open, one wire."
+ ],
+ [
+  "c12c",
+  "Back from open to seven, one."
+ ],
+ [
+  "c13",
+  "And from open to the start, one, one, to zero, zero. Two again. With this lock you can't walk round the drawing one wire at a time. Three circles in a ring, and only an even ring can do that."
+ ],
+ [
+  "c14",
+  "What if each circle gets a wire of its own? Three flip-flops. High for start. High for seen seven. High for open. Exactly one is high at any time."
+ ],
+ [
+  "c15",
+  "This is called one-hot. And the ready lamp needs no gate. It hangs on the first flip-flop."
+ ],
+ [
+  "c16",
+  "Reset has to be different, too. All zeros would mean, nowhere. It must put a one into the first."
+ ],
+ [
+  "c17",
+  "And what does it cost?"
+ ],
+ [
+  "c17b",
+  "For our lock with both lamps, sixty-two transistors with two flip-flops."
+ ],
+ [
+  "c17c",
+  "Eighty-eight with three."
+ ],
+ [
+  "c18",
+  "So here it's dearer. With three circles, you hardly notice the gates you save. With thirty, and every question needing a gate with five inputs, it can turn round. And there's a kind of chip where every table has a flip-flop beside it anyway. That's film seventeen."
+ ],
+ [
+  "c19",
+  "Let's count it for thirty. Five wires have thirty-two patterns, so five flip-flops are enough."
+ ],
+ [
+  "c19b",
+  "A hundred and thirty transistors."
+ ],
+ [
+  "c19c",
+  "One for each circle, seven hundred and eighty. That's a lot of flip-flops."
+ ],
+ [
+  "c20",
+  "But now ask, are we in circle thirteen? With five wires, that's a gate that reads all five, and every question of that kind needs its own. With one-hot, it's a wire you already have. And that gate doesn't only cost room. It costs time, in every single tick."
+ ],
+ [
+  "c21",
+  "So one saves flip-flops, and the other saves gates and time. The computer that turns the drawing into a circuit can try both, and that's what it does."
+ ],
+ [
+  "d01",
+  "Here is the same lock again, drawn by somebody who was more careful than we were."
+ ],
+ [
+  "d02",
+  "Nothing typed yet, that's one circle. Something wrong was typed, that's another. A seven. A second seven. And open. Five circles. That needs three flip-flops."
+ ],
+ [
+  "d03",
+  "It isn't wrong. But is it more than it needs to be? When are two circles really the same one?"
+ ],
+ [
+  "d04",
+  "Three flip-flops, where two would do. And every circle we drag along needs its arrows, and every arrow needs gates."
+ ],
+ [
+  "d05",
+  "When nobody outside could ever tell them apart. So begin with what you can see. The lamp. Open is lit. The other four are dark. Two heaps."
+ ],
+ [
+  "d06",
+  "Now press keys. From these two, a three leads to open. From those two, it leads to dark. So we can tell them apart after all. Split the heap."
+ ],
+ [
+  "d07",
+  "Again. In each heap, does the same key lead both into the same heap? Seven, yes. Three, yes. Any other, yes. Nothing splits any more. So each heap is one circle. Three. That's our lock."
+ ],
+ [
+  "d08",
+  "And look at open and the start. The arrows out of them are the same, key for key. Only the lamp keeps them apart. That's why the early lock, whose lamp hung on an arrow, could do with two."
+ ],
+ [
+  "d09",
+  "Notice how that went. We didn't look for things that are the same. We only looked for a reason to call them different. And when we ran out of reasons, what was still together, was one."
+ ],
+ [
+  "d10",
+  "So we have three circles. But two flip-flops have four patterns. What about one, one?"
+ ],
+ [
+  "d11",
+  "We never drew it. When we filled in the lamp, we hung it on the left flip-flop. That was film eight's trick. A row that never comes may be whatever is cheapest."
+ ],
+ [
+  "d12",
+  "Can it come? Say the builder was in a hurry, and left out the two flip-flops for the finger. Now the press can come at any moment. Even as the doors shut."
+ ],
+ [
+  "d13",
+  "We're at zero, one, and it's a three. The next one should be one, zero. The enable runs to both flip-flops, and one of the two wires is a little longer."
+ ],
+ [
+  "d14",
+  "For the left one, the press is in time. It takes the new bit. A one. For the right one, it's too late. It keeps the old bit. Also a one."
+ ],
+ [
+  "d15",
+  "One, one. And the lamp hangs on the left. The door is open."
+ ],
+ [
+  "d16",
+  "And how do we leave? With a new key. Until somebody presses one, nothing moves. It would stand open all night. And in the morning, someone presses a five, and the lock is perfectly healthy again."
+ ],
+ [
+  "d17",
+  "That's the computer that fails once, and never again. One of its kinds, anyway."
+ ],
+ [
+  "d18",
+  "There are other ways in. In film eleven, we saw a single bit flip by itself, in a memory cell. A flip-flop is a ring as well. It can happen here."
+ ],
+ [
+  "d19",
+  "But doesn't reset take care of that? When the power comes on, yes. Reset doesn't watch. A knock on a wire in the middle of the night, and nobody pulls it."
+ ],
+ [
+  "d20",
+  "Then why not reset it every second, to be safe? Because the lock can't tell a stray from someone who has pressed the seven, and is reaching for the three."
+ ],
+ [
+  "d21",
+  "So draw the circle. One, one. Lamp dark. And an arrow to the start, that waits for no key."
+ ],
+ [
+  "d22",
+  "One gate notices that both are high. First, it darkens the lamp."
+ ],
+ [
+  "d23",
+  "Then it holds a zero at both doors. That's the start, waiting to come in."
+ ],
+ [
+  "d24",
+  "And it opens the enable by itself, without a key. A tick later, we're home."
+ ],
+ [
+  "d25",
+  "Twenty-four transistors more. For a toy, you'd leave them out. For a lock, a free row was never free. We had only not asked what's in it."
+ ],
+ [
+  "d26",
+  "And it doesn't make the lock right. If a knock turns the start into seven seen, that's a circle we did draw. Nothing looks wrong, and nothing leads it home. We've only made sure that there's no place without a way out."
+ ],
+ [
+  "d27",
+  "And one wire for each circle? That has eight patterns, for three circles. Five that nobody drew."
+ ],
+ [
+  "d28",
+  "Two ones at once, or none at all. If two are lit, two parts of the machine both think it's their turn. So a one-hot machine that matters gets a gate as well, that asks, is it exactly one?"
+ ],
+ [
+  "e01",
+  "The keys are out at the door. The lock is inside, in a cupboard. How does the number get there?"
+ ],
+ [
+  "e02",
+  "Eight wires would do it. Eight wires, all along the wall, and they're used for one tick, now and then. Could it be one?"
+ ],
+ [
+  "e03",
+  "One wire carries one bit. But it can carry another one at the next tick. So the bits have to take turns."
+ ],
+ [
+  "e04",
+  "We have the part for that. Film ten's shift register. Each flip-flop hands its bit to the next one."
+ ],
+ [
+  "e05",
+  "Put one at each end. This one needs a way to take a whole number at once. So in front of every flip-flop, a chooser. Take your bit of the number, or take your neighbour's."
+ ],
+ [
+  "e06",
+  "Twenty-five."
+ ],
+ [
+  "e06b",
+  "Zero, zero, zero, one, one, zero, zero, one."
+ ],
+ [
+  "e06c",
+  "Load. And now, shift."
+ ],
+ [
+  "e07",
+  "The lowest one leaves first."
+ ],
+ [
+  "e07b",
+  "One. Zero. Zero. One."
+ ],
+ [
+  "e07c",
+  "One. Zero. Zero. Zero."
+ ],
+ [
+  "e08",
+  "Why the lowest first? Nobody says it has to be. Both ends must do it the same way, that's all."
+ ],
+ [
+  "e08b",
+  "If one end thinks the highest comes first, twenty-five arrives as a hundred and fifty-two."
+ ],
+ [
+  "e09",
+  "After eight ticks, the whole row over there says twenty-five."
+ ],
+ [
+  "e10",
+  "But over there, how do they know that it was eight? And when did it begin? The wire is always something. High, or low."
+ ],
+ [
+  "e11",
+  "Say it rests high. And the receiver looks one tick too late. It misses the first bit, and at the end takes in one quiet one. Now the row says a hundred and forty."
+ ],
+ [
+  "e12",
+  "So a number needs a beginning. The quiet wire is high. Then before each number, one low bit. It carries nothing. It only says, now."
+ ],
+ [
+  "e13",
+  "Why not the other way, no extra bit, and the first change is the start? Then send two hundred and fifty-five. Eight ones, on a wire that rests at one. Nobody would notice."
+ ],
+ [
+  "e14",
+  "And at the end, one high bit, so that the next now can be seen. Ten ticks, for eight bits."
+ ],
+ [
+  "e15",
+  "And who does the watching at the far end? A state machine. Quiet. A low bit comes. Taking. Eight bits later, done, and back to quiet."
+ ],
+ [
+  "e16",
+  "It says, take, only while it's taking. That wire is the enable of the row. So in the quiet, the row stands still."
+ ],
+ [
+  "e17",
+  "But when the next number comes, the row starts to move again. And twenty-five is gone after one bit. Whoever wants it has to come at once."
+ ],
+ [
+  "e18",
+  "So there's a second row behind the first. When the eighth bit is in, one tick copies all eight across, and there they rest, while the first row is already collecting the next number."
+ ],
+ [
+  "e19",
+  "In front, things arrive one after another. Behind, a whole number appears at once. You could call it a translator between two shapes. The same bits, in ticks on this side, and in wires on that side."
+ ],
+ [
+  "e20",
+  "Let it run."
+ ],
+ [
+  "e20b",
+  "Twenty-five. Two hundred and fifty-five. Zero. And twenty-five again."
+ ],
+ [
+  "e20c",
+  "All four arrive."
+ ],
+ [
+  "e21",
+  "One thing we've taken for granted. Both rows have the same clock, so each bit lasts as long on this side as on that side. In a cupboard down the hall, that's fine. Between two machines, it isn't, and then the far end has to find the beat by itself. That belongs to film thirty-one."
+ ],
+ [
+  "e22",
+  "And if a knock on the wire turns one of the bits over? Then a wrong number arrives, in perfect order. One more bit could tell. Film eight's odd or even, sent along behind the eight. We leave it out here. Real lines often don't."
+ ],
+ [
+  "e23",
+  "Isn't this slower? Ten ticks, where eight wires need one. And yet nearly every cable that carries bits for you sends them one after another. Some have a few such lines, side by side. That turnaround is film thirty-one."
+ ],
+ [
+  "f01",
+  "On one of those arrows it says, eight taken. So this little machine has to count. We know a counter. A register, and an adder that adds one."
+ ],
+ [
+  "f02",
+  "But is there a cheaper one? Look at how the lowest wire behaves, when you count. Zero, one, zero, one. It turns over every tick. The next one turns over whenever the lowest falls."
+ ],
+ [
+  "f03",
+  "So no adder at all. One flip-flop, fed with its own opposite. Its output is the clock of the next one. And so on."
+ ],
+ [
+  "f04",
+  "It's called a ripple counter. And here is what it does, on the way from seven to eight."
+ ],
+ [
+  "f05",
+  "Seven. The first one falls."
+ ],
+ [
+  "f05b",
+  "Six. That makes the second one fall."
+ ],
+ [
+  "f05c",
+  "Four. That one, the third."
+ ],
+ [
+  "f05d",
+  "Zero. And the last one rises. Eight."
+ ],
+ [
+  "f06",
+  "Three numbers that were never meant, and somebody reading in between gets one of them. So it's no good for asking, are we at zero?"
+ ],
+ [
+  "f07",
+  "And it gets worse with every place. With thirty-two of them, the last one waits for all the others. Six hundred and forty. That's most of our tick, only to count one further."
+ ],
+ [
+  "f08",
+  "But when you only need the last wire, it's lovely. Remember the quartz in a watch. Thirty-two thousand, seven hundred and sixty-eight swings a second. That's two, fifteen times doubled."
+ ],
+ [
+  "f09",
+  "Fifteen flip-flops, each beating half as often as the one before."
+ ],
+ [
+  "f09b",
+  "And the last one beats once a second. Most of them hardly ever move, so it needs next to no energy."
+ ],
+ [
+  "f10",
+  "How seldom? The first turns every time. The second, every other time. A half, a quarter, an eighth. All fifteen together, about two changes for each swing. In film three, we saw that every change costs energy. So this is what you want beside a battery the size of a coin."
+ ],
+ [
+  "f11",
+  "The counter from film ten has one clock for everybody. All its wires change together. That's the one to choose when gates look at the number."
+ ],
+ [
+  "f12",
+  "And it can stop wherever you like. It goes round after sixteen, but suppose we want ten."
+ ],
+ [
+  "f12b",
+  "Then a comparer looks for nine. When it says yes, a chooser at the door lets in a zero, and not the next number."
+ ],
+ [
+  "f13",
+  "Zero to nine, and round. That's how you get a counter for any number at all, and in the last chapter we'll need one for a hundred and sixty."
+ ],
+ [
+  "f14",
+  "The third one doesn't count in numbers at all. Eight flip-flops in a ring, and a single one goes round."
+ ],
+ [
+  "f15",
+  "Eight taken? That's a wire. No gate, no waiting. It costs eight flip-flops in place of three. And if the one gets lost, or there are two, it goes round like that for ever. We know that trouble."
+ ],
+ [
+  "f16",
+  "And the last one looks like a mistake. A shift register, that feeds itself. The two highest wires go through an XOR, and the result comes in at the bottom."
+ ],
+ [
+  "f17",
+  "Start with one."
+ ],
+ [
+  "f17b",
+  "Two. Four. Nine."
+ ],
+ [
+  "f17c",
+  "So far, it nearly doubles."
+ ],
+ [
+  "f18",
+  "Then three. Six. Thirteen."
+ ],
+ [
+  "f18b",
+  "Ten. Five. Eleven. Seven."
+ ],
+ [
+  "f19",
+  "Fifteen. Fourteen. Twelve. Eight."
+ ],
+ [
+  "f19b",
+  "And one again."
+ ],
+ [
+  "f20",
+  "All fifteen, each of them once, and in an order that looks like chance. For one XOR. It isn't chance. Start again, and you get the same list."
+ ],
+ [
+  "f21",
+  "And why is zero missing? Two zeros into an XOR give a zero. From zero, it would never get away."
+ ],
+ [
+  "f22",
+  "Make it longer, and it gets stranger. With thirty-two places, and the XOR on the right wires, it goes through four billion patterns before it comes back. At our speed, that takes four seconds. A list of them would fill seventeen billion bytes."
+ ],
+ [
+  "f23",
+  "Who wants a counter that can't count? Somebody who must try many patterns, quickly, without a list of them. When a chip is fresh from the factory, that's exactly what's needed. We'll see it in film seventeen."
+ ],
+ [
+  "f24",
+  "For our eight bits, we take film ten's. Three flip-flops, and no surprises."
+ ],
+ [
+  "g01",
+  "On the lid of our processor we wrote a number. One tick, one thousand trillionths of a second. Everything must be ready by then. Is it?"
+ ],
+ [
+  "g02",
+  "The slowest instruction was the load. So let one signal loose, at the tick, and follow it."
+ ],
+ [
+  "g03",
+  "The counter shows its value, and the instruction is fetched. Two hundred and fifty."
+ ],
+ [
+  "g03b",
+  "The registers are read. A hundred and fifty more."
+ ],
+ [
+  "g03c",
+  "The ALU makes the address."
+ ],
+ [
+  "g03d",
+  "Memory answers."
+ ],
+ [
+  "g03e",
+  "And the number goes back, to the door of a register."
+ ],
+ [
+  "g04",
+  "In the first stretch are the twenty that a flip-flop needs to show what it holds. And in the last one, the fifteen it wants the wire to stand still before the door shuts."
+ ],
+ [
+  "g05",
+  "And something isn't on this ruler. The glitches. They run through all these boxes, all the time. Nobody minds, because the only one who looks is the door at the end."
+ ],
+ [
+  "g06",
+  "It fits. If every box keeps its word. So open this one. Two hundred and fifty, for the ALU."
+ ],
+ [
+  "g07",
+  "There's an adder in there. Thirty-two columns, and each one waits for the carry of the one before. Ten each. That's three hundred and twenty."
+ ],
+ [
+  "g08",
+  "But our addresses are small. The carry never walked that far, did it? In our tally, no. But the clock doesn't know which numbers will come."
+ ],
+ [
+  "g08b",
+  "Take one away from one, the way we do it, and the carry goes through all thirty-two."
+ ],
+ [
+  "g09",
+  "So the road is one thousand and seventy, at the least. And the door shuts at one thousand."
+ ],
+ [
+  "g10",
+  "Where does it go wrong first? Not at the door."
+ ],
+ [
+  "g10b",
+  "At six hundred and fifty, the memory should be told which shelf."
+ ],
+ [
+  "g10c",
+  "Take one, plus minus one. That's shelf zero."
+ ],
+ [
+  "g11",
+  "But only twenty-five columns have had their carry. Seven are still waiting."
+ ],
+ [
+  "g11b",
+  "The address says, hex F E, and six zeros."
+ ],
+ [
+  "g12",
+  "So the memory starts looking in the wrong place. Seventy later, the address is right, and it starts again."
+ ],
+ [
+  "g13",
+  "Its answer is seventy late. And at one thousand, the door shuts on whatever is on the wires. It looks like a number, and it's wrong."
+ ],
+ [
+  "g14",
+  "This kind of fault has a plain cure. A slower clock. Give it one thousand and seventy, and everything arrives."
+ ],
+ [
+  "g15",
+  "That's why a computer that fails when it's pushed too fast becomes healthy when it's slowed down. The road was too long for the tick."
+ ],
+ [
+  "g16",
+  "Is one road enough? No. Every road from a flip-flop to a flip-flop has to be added up. Add needs less than load, and branch less again. But it's enough for one of them, anywhere, to be too long. The slowest road speaks for the whole machine."
+ ],
+ [
+  "g17",
+  "And add them up for the worst day. A warm chip, a weak supply, the slowest gates that the factory lets through. A road that only fits on a cool morning doesn't fit."
+ ],
+ [
+  "g18",
+  "So if in doubt, slow down. Is that always right? Let's look at the shortest road there is."
+ ],
+ [
+  "g19",
+  "Between these two, there's nothing. The first one shows its bit, and it's at the second one's door. At the next tick, the second takes it."
+ ],
+ [
+  "g20",
+  "But the tick itself has to get here. The clock is a wire, and it goes to thousands of flip-flops. It's split and split again, through inverters that make it strong. No two of its roads are exactly alike."
+ ],
+ [
+  "g21",
+  "Say, at the second one, the tick arrives forty late. That sounds harmless. Watch."
+ ],
+ [
+  "g22",
+  "For a long road, it even helps. If the last door shuts forty later, the signal has forty more to get there. One road's gain."
+ ],
+ [
+  "g23",
+  "At zero, the first one opens. It takes the next bit in. Twenty later, the new bit is showing, and there's nothing in the way. So it's already at the second one's door."
+ ],
+ [
+  "g24",
+  "And that one hasn't had its tick yet. It comes now, at forty. And takes the new bit. The old one, that it should have taken, is gone."
+ ],
+ [
+  "g25",
+  "One tick, and the bit fell through two doors."
+ ],
+ [
+  "g26",
+  "Wait, didn't film ten promise that this can't happen? One place each tick, and no more. It did, for one clock that reaches everybody at once. The two doors inside a flip-flop still never stand open together. But the second flip-flop's first door is still open when the first one already shows its new bit."
+ ],
+ [
+  "g27",
+  "Send twenty-five through a row like that. The second place always shows what the first one shows."
+ ],
+ [
+  "g27b",
+  "The row is one shorter than it looks."
+ ],
+ [
+  "g27c",
+  "After eight ticks it says twelve."
+ ],
+ [
+  "g28",
+  "And now the cure. Slow the clock. Ten times slower."
+ ],
+ [
+  "g29",
+  "Twenty-five goes in. And twelve comes out. Look at the two events. The new bit at twenty. The late edge at forty. Neither of them has moved."
+ ],
+ [
+  "g30",
+  "Of course not. They both belong to the same tick. How far away the next one is, neither of them knows."
+ ],
+ [
+  "g31",
+  "So no clock is slow enough. This machine fails at any speed. In the factory, on the test bench, always."
+ ],
+ [
+  "g32",
+  "What does help? The short road must be longer. Put two inverters in it. They turn the bit over, and back again. Twenty more."
+ ],
+ [
+  "g33",
+  "Then the bit arrives at forty. The very moment when that door shuts. That's the worst of all. Now the flip-flop may not decide."
+ ],
+ [
+  "g34",
+  "Four inverters. Now the new bit comes at sixty."
+ ],
+ [
+  "g34b",
+  "The door shut at forty, and it wanted five more of quiet. The old bit was there all the time."
+ ],
+ [
+  "g35",
+  "So a machine can be too slow, and it can be too quick. And they're not the same fault with two names. One is about this tick, and the next. The other one happens inside a single edge."
+ ],
+ [
+  "g36",
+  "That's why designers pad the short roads, on purpose, with gates that do nothing but wait."
+ ],
+ [
+  "g37",
+  "And you can't see it coming from the slowest road. You have to look at the quickest one, from every flip-flop to every other. So it's two lists. In the first, everything must be quick enough. In the second, everything must be slow enough."
+ ],
+ [
+  "g38",
+  "Which list would you rather find a mistake in? The first. That chip can be sold as a slower one. A chip with a mistake in the second is a piece of sand."
+ ],
+ [
+  "h01",
+  "In film ten, we had a wire that follows no clock. A finger. If it moves in the very moment the door shuts, the flip-flop is left on its point. We gave it a second one behind the first, and said, very rare. How rare?"
+ ],
+ [
+  "h02",
+  "First, why does it matter so much? Because of what comes behind. A wire that is half high goes to several gates. One of them reads it as a one, and another as a zero. We've seen where that leads. The lock stood in a place that nobody drew."
+ ],
+ [
+  "h03",
+  "Let's work it out. And let's say aloud what we're assuming, because with this one, everything hangs on it."
+ ],
+ [
+  "h04",
+  "First. The wire may change at any moment, all moments alike."
+ ],
+ [
+  "h04b",
+  "And ten trillionths around the edge are dangerous. Our tick has a thousand."
+ ],
+ [
+  "h04c",
+  "So one change in a hundred lands there."
+ ],
+ [
+  "h05",
+  "Second. The ring pulls away from the middle. Every ten trillionths, the distance is five times larger. That's from film ten."
+ ],
+ [
+  "h06",
+  "So who is still undecided after ten?"
+ ],
+ [
+  "h06b",
+  "Only those who started five times closer to the middle. That's one in five."
+ ],
+ [
+  "h06c",
+  "After twenty, one in twenty-five."
+ ],
+ [
+  "h07",
+  "You see how it goes. We don't wait for it to be over. We wait, and the waiting divides by five, over and over."
+ ],
+ [
+  "h08",
+  "And it isn't that these few are slow by nature. Each of them is on its way, as fast as the others. They only had further to go."
+ ],
+ [
+  "h09",
+  "Now one flip-flop alone. Behind it, there are gates, and they need most of the tick."
+ ],
+ [
+  "h09b",
+  "Say, a hundred are left over for waiting."
+ ],
+ [
+  "h09c",
+  "Ten times a fifth. One in ten million."
+ ],
+ [
+  "h09d",
+  "With the one in a hundred, about one in a billion."
+ ],
+ [
+  "h10",
+  "A billion to one. For a finger, that's plenty. Press a key ten times a second, and you'd go on for years."
+ ],
+ [
+  "h11",
+  "But a wire from another machine may change a hundred million times a second. A billion meetings is ten seconds."
+ ],
+ [
+  "h12",
+  "The same circuit. The same chance. And now it fails six times a minute. So a chance alone says nothing. You have to know how often you meet it."
+ ],
+ [
+  "h13",
+  "So, the second flip-flop. There's no gate between them. The first one gets the whole tick to fall over, less the thirty-five the two doors need."
+ ],
+ [
+  "h13b",
+  "Nine hundred and sixty-five."
+ ],
+ [
+  "h13c",
+  "That's ninety-six more times a fifth."
+ ],
+ [
+  "h14",
+  "One chance in a number with seventy-seven digits."
+ ],
+ [
+  "h15",
+  "How many years is that? We could say a number, and it would sound wonderful. Better not. Say the ring grew four times, and not five."
+ ],
+ [
+  "h16",
+  "After ten rounds, our number would be nine times too good. After a hundred, billions of times."
+ ],
+ [
+  "h17",
+  "And none of these numbers is a property of the world. They come from our list. If somebody shows you such a number, ask for the list."
+ ],
+ [
+  "h18",
+  "So the size isn't what to take home. Two things are. Every bit of waiting divides. And it never divides down to nothing."
+ ],
+ [
+  "h19",
+  "But why not catch it? Build a circuit that notices when a wire is in the middle, and then waits a little longer. People have tried. Look at what that circuit must do. It has to say, is this wire in the middle, yes or no."
+ ],
+ [
+  "h20",
+  "And there's a border there, too. Between clearly high, and a little bit in the middle. A wire that sits on that border leaves the watcher undecided. You haven't got rid of the point. You've moved it."
+ ],
+ [
+  "h21",
+  "As long as something smooth has to become a yes or a no, by a fixed moment, there's a point in between."
+ ],
+ [
+  "h22",
+  "On purpose, rare enough. Engineers do this sum with values measured on the real part, and for a dear machine they add a third flip-flop."
+ ],
+ [
+  "h23",
+  "Each one costs a tick of waiting. The news arrives later. Remember that for the next chapter."
+ ],
+ [
+  "i01",
+  "One wire can cross now, from a part with one clock to a part with another. Can a whole number?"
+ ],
+ [
+  "i02",
+  "We need it. Here numbers come in bursts, one at every tick. And over there, somebody takes them when he has time. So between them there should be a place to wait."
+ ],
+ [
+  "i03",
+  "A small memory with eight places. The left side has a counter, that says where the next number goes. The right side has one, that says which is the next to take. After place seven comes place zero."
+ ],
+ [
+  "i04",
+  "Whoever came first, leaves first. It's called a queue. And no number ever moves. Only the two counters do."
+ ],
+ [
+  "i05",
+  "Isn't that a shift register? There, every bit moves at every tick, whether anyone takes it or not. Here, they stay where they were put."
+ ],
+ [
+  "i06",
+  "When is it empty? When both counters point to the same place. And when is it full? When the left one has gone all the way round. And points to the same place."
+ ],
+ [
+  "i07",
+  "Empty and full look alike. So give each counter one wire more than it needs. Four, for eight places."
+ ],
+ [
+  "i07b",
+  "Now they count to fifteen."
+ ],
+ [
+  "i07c",
+  "The same, that's empty."
+ ],
+ [
+  "i07d",
+  "Eight apart, that's full."
+ ],
+ [
+  "i08",
+  "So the left must know the right one's counter, and the right must know the left one's. Four wires, across the border, with two flip-flops on each. Shall we?"
+ ],
+ [
+  "i09",
+  "Why not one counter for both, how many are in there? Because two would write to it. One adds, one takes away, and they don't even tick together. Whose tick should its flip-flops follow? Two counters, and each has one owner. The other side only reads."
+ ],
+ [
+  "i10",
+  "Try it. The left goes from three to four."
+ ],
+ [
+  "i10b",
+  "Zero, zero, one, one. Zero, one, zero, zero."
+ ],
+ [
+  "i10c",
+  "Three wires change. And the right clock ticks in the middle of it."
+ ],
+ [
+  "i11",
+  "Each flip-flop decides by itself, the old bit or the new one. All of them clean, not one undecided. And you can get zero. Or seven. Or anything between."
+ ],
+ [
+  "i12",
+  "Seven, and there were four. The right side goes and takes three numbers that nobody has put there."
+ ],
+ [
+  "i13",
+  "The two flip-flops did their job. The trouble is that three wires changed at once. So let them not. Do you remember the order from film eight?"
+ ],
+ [
+  "i14",
+  "Zero, zero, zero. Zero, zero, one."
+ ],
+ [
+  "i14b",
+  "Zero, one, one. Zero, one, zero."
+ ],
+ [
+  "i14c",
+  "From each to the next, a single wire changes."
+ ],
+ [
+  "i14d",
+  "It was good for finding neighbours on a sheet. Here it is again. Gray order."
+ ],
+ [
+  "i15",
+  "From three to four now, it's one wire."
+ ],
+ [
+  "i15b",
+  "Catch it in the middle, and you get three, or four. The old number, or the new one. Never a stranger."
+ ],
+ [
+  "i16",
+  "On the other side, a few XORs turn it back into a plain number. Then we can count how far apart the two are."
+ ],
+ [
+  "i17",
+  "That alone isn't enough. There are three more things, and we need all of them."
+ ],
+ [
+  "i18",
+  "The Gray number must come straight from flip-flops, not from gates. Gates flicker, and we've seen what a flicker does."
+ ],
+ [
+  "i19",
+  "The four wires must be about equally long. If one were later than the rest by a whole tick, the other side could see two changes at once."
+ ],
+ [
+  "i20",
+  "And the number goes onto its shelf first. Only then may the counter say so."
+ ],
+ [
+  "i21",
+  "But wait. The seven has many wires, and it crosses, too. With no flip-flops, and no Gray order. Why is that allowed?"
+ ],
+ [
+  "i22",
+  "Because it has been lying still. The right side doesn't look at that shelf until the news has come through. And by then, the seven has been there for more than a tick."
+ ],
+ [
+  "i23",
+  "It was the same with our lock. The four wires of the key had no flip-flops, only the finger had. When new goes high, the key has been still for two ticks."
+ ],
+ [
+  "i24",
+  "Now let it run, with both clocks. The left puts a number at every tick."
+ ],
+ [
+  "i24b",
+  "Seven, three, nine, four, two. Seven, three, nine."
+ ],
+ [
+  "i25",
+  "The right one is busy. Look what it believes. There are two in there, and it thinks there are none. What it sees of the left counter is two of its own ticks old."
+ ],
+ [
+  "i26",
+  "Is that bad? It would be, if it thought there were more than there are. But the left has only ever put more in, since then. So an old number is always too small. The right side may wait too long. It never takes from an empty shelf."
+ ],
+ [
+  "i27",
+  "Eight. The queue is full, and the left stops."
+ ],
+ [
+  "i27b",
+  "Four ticks, five."
+ ],
+ [
+  "i27c",
+  "Then the right side wakes, and takes the seven."
+ ],
+ [
+  "i28",
+  "There's a free place now. And the left doesn't move. It looks at its copy, and its copy says, eight. Full."
+ ],
+ [
+  "i29",
+  "Another tick. By now, there are two free places. It still thinks it's full."
+ ],
+ [
+  "i30",
+  "And now the news is through. It puts the four on shelf zero. There was room for nearly three ticks before it knew."
+ ],
+ [
+  "i31",
+  "Late, but never wrong. That's the price of the border. You pay in ticks, and you don't pay in numbers."
+ ],
+ [
+  "i32",
+  "Does a queue make the slow side faster? No. If the left puts in a number at every one of its ticks, for ever, then the right can't keep up. Eight places, or a thousand, one day they're full, and then the left goes at the speed of the right."
+ ],
+ [
+  "i33",
+  "It helps when the left comes in bursts. A lot at once, then nothing. The shelves fill, and in the quiet, they empty. It evens things out. It can't add anything."
+ ],
+ [
+  "i34",
+  "And if the left can't be told to wait? A line from outside doesn't ask. Then a number is lost, or the queue must be long enough for the longest burst. So its size is a guess about the world."
+ ],
+ [
+  "i35",
+  "Each side is wrong about the other, nearly all the time. And both are wrong in the direction that does no harm. That's not luck. It's why there are two counters, and why each of them can only go forwards."
+ ],
+ [
+  "i36",
+  "Your phone is full of borders like this. Wherever two parts beat at different speeds, there's a little queue between them."
+ ],
+ [
+  "i37",
+  "And a queue that's kept by a program, in ordinary memory? That's film nineteen."
+ ],
+ [
+  "j01",
+  "We've talked about the clock all this time, and never asked who makes it. In film ten there were two. The quartz, that keeps time. And the ring of inverters."
+ ],
+ [
+  "j02",
+  "The quartz is steady, but slow. Say, twenty-five million a second. A quick chip wants four billion."
+ ],
+ [
+  "j03",
+  "Why not a quartz for four billion? It's a piece of stone that really swings. To swing faster, it would have to be thinner and thinner. For billions a second, nobody can cut that slice."
+ ],
+ [
+  "j04",
+  "The ring is quick enough. But it runs as fast as the weather lets it. Warm it, and it drifts."
+ ],
+ [
+  "j05",
+  "One knows the time, and the other one has the speed. So let the slow one lead the fast one."
+ ],
+ [
+  "j06",
+  "They can't be compared as they are. But we've seen how to make a beat slower. A counter. It lets one beat in a hundred and sixty through."
+ ],
+ [
+  "j07",
+  "Now there are two slow beats. One from the quartz. One from the ring, thinned out. If the ring were right, they'd come at the same moment."
+ ],
+ [
+  "j08",
+  "So a small circuit watches both, and asks two questions. Who came first? And by how much?"
+ ],
+ [
+  "j09",
+  "The quartz came first? Then the ring is too slow. Give it a little more voltage. Inverters are quicker with more push."
+ ],
+ [
+  "j10",
+  "The ring came first? A little less. And the size of the push follows the size of the gap. Far apart, a large one. Nearly together, a tiny one."
+ ],
+ [
+  "j11",
+  "Again and again, twenty-five million times a second. It overshoots, and comes back. And after twenty or thirty times, the two beats fall together, and stay together."
+ ],
+ [
+  "j12",
+  "And until then? When the machine is switched on, the ring is anywhere. Nothing may run on such a beat. So the chip starts on the slow one, and waits. The small circuit says, together, for a good while. Only then does the clock change over."
+ ],
+ [
+  "j13",
+  "A hundred and sixty times twenty-five million."
+ ],
+ [
+  "j13b",
+  "Four billion."
+ ],
+ [
+  "j14",
+  "And if the chip grows warm, the ring wants to slow down. The two beats begin to part, and the voltage goes up. It's never left alone long enough to drift."
+ ],
+ [
+  "j15",
+  "Where you are within a beat is called the phase. So this is a loop that's locked to the phase of the quartz."
+ ],
+ [
+  "j16",
+  "Want another speed? Change the number in the counter. That's how a laptop goes faster and slower all day, with one crystal."
+ ],
+ [
+  "j17",
+  "And not everything in a chip needs the same speed. So there are several such rings, often on the same quartz, each with a number of its own. That's where the red borders of the last chapter come from."
+ ],
+ [
+  "j18",
+  "A small one that you can look up is the chip on a Raspberry Pi Pico Two."
+ ],
+ [
+  "j18b",
+  "A crystal with twelve million a second."
+ ],
+ [
+  "j18c",
+  "The ring makes a hundred and twenty-five times that, one and a half billion."
+ ],
+ [
+  "j18d",
+  "Then it's divided by ten."
+ ],
+ [
+  "j18e",
+  "A hundred and fifty megahertz."
+ ],
+ [
+  "j19",
+  "What turns the voltage so finely is a circuit of another kind, with levels between high and low. We stop here. It isn't on our map."
+ ],
+ [
+  "j20",
+  "So the lock is right. The clock is right. And our tick is seventy too short."
+ ],
+ [
+  "j21",
+  "All that because of one part. Thirty-two columns, each waiting for a carry. How do real chips do sums?"
+ ]
+]
