@@ -33,27 +33,15 @@
  ],
  [
   "piece",
-  "A switch is a small piece of metal, that fits into that gap. Drop it in, and the loop is closed. Lift it out, and the loop is broken."
- ],
- [
-  "wirex",
-  "What moves the piece? Another wire. We call it X. It never touches the lamp's loop. It only says, in, or out."
- ],
- [
-  "high",
-  "Join X to the plus end of the battery, and X is high. We write one. The piece drops in. Join it to the minus end, and X is low. Zero. The piece lifts out."
+  "Drop a small piece of metal into the gap, and the loop is closed. Another wire moves that piece. We call it X. When X is high, we write one, and the piece drops in. When X is low, zero, and it lifts out."
  ],
  [
   "chip",
-  "On a chip, nothing really lifts. A transistor does this job, and X is the wire to its gate. But for us, it comes to the same. A gap that is bridged, or isn't."
+  "On a chip, a transistor does this job, and X is the wire to its gate. A gap that is bridged, or isn't."
  ],
  [
   "barx",
   "There's a second kind. This piece rests in the gap, and lifts out when X is high. So it's closed when X is zero. On the card, we put a bar over the letter. Not X."
- ],
- [
-  "barxb",
-  "Now one wire works both. X is one. This one is in, and that one is out. X is zero. This one is out, and that one is in. They never agree."
  ],
  [
   "rowx",
@@ -65,11 +53,7 @@
  ],
  [
   "signs",
-  "These signs come from school, so be careful. In school, plus counts. One plus one is two. Here, plus only asks, is there a road? With both pieces in, the answer is yes. And yes is one."
- ],
- [
-  "signsb",
-  "And times? Nobody multiplies anything here. But look. One gap, and the whole row is cut. One zero, and the whole product is zero. The same pattern, so we borrow the sign."
+  "The two signs come from film three. Plus only asks, is there a road? One, or two, the answer is yes. And yes is one. So one plus one is one. And times? One gap cuts the whole row, the way one zero makes a whole product zero."
  ],
  [
   "short",
@@ -481,7 +465,7 @@
  ],
  [
   "demt",
-  "These are De Morgan's laws. Augustus De Morgan wrote them down in eighteen forty-seven. And he wasn't thinking of wires. He was thinking of sentences. Not both, means, this one isn't, or that one isn't. Not either, means, this one isn't, and that one isn't."
+  "These are De Morgan's laws, from film three. And he wasn't thinking of wires. He was thinking of sentences. Not both, means, this one isn't, or that one isn't. Not either, means, this one isn't, and that one isn't."
  ],
  [
   "versus",
@@ -545,7 +529,7 @@
  ],
  [
   "xort",
-  "One gate does have a way back. Exclusive or. Plus says yes to one, or the other, or both. This one shuts out both. That's what exclusive means. Its sign is a plus, in a circle."
+  "One gate does have a way back. Film four's exclusive or. One, or the other, but not both. Its sign is a plus, in a circle."
  ],
  [
   "xorq",
