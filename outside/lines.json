@@ -1,0 +1,878 @@
+[
+ [
+  "a01",
+  "You press a key while your computer is busy with something else. And the letter still appears. Who was listening?"
+ ],
+ [
+  "a02",
+  "Our machine can't even be busy with somebody. It's a closed box. It can load from a shelf, and store to a shelf. That's all it can do with the world."
+ ],
+ [
+  "a03",
+  "So should we give it a second set of wires, and new instructions, one for the key, one for the glass? We could. Some machines did. But look at what a load is. A number goes out on the address wires. Something answers. Who says that it has to be a shelf?"
+ ],
+ [
+  "a04",
+  "Behind that curtain, there's a decoder. It looks at the address, and wakes one shelf. So take some addresses away from it. If the address begins with hex one, zero, zero, wake no shelf. Wake the keyboard."
+ ],
+ [
+  "a05",
+  "How does it tell them apart? It only needs the first hex digit. Zero, that's memory. One, that's a device. Two, we'll need that one soon. The program never says, I'd like the keyboard. It says a number, and the number leads there."
+ ],
+ [
+  "a06",
+  "We give the keyboard two addresses. Load the first, and it says whether a key is waiting. One, or zero. Load the second, and it says which."
+ ],
+ [
+  "a07",
+  "Try it. Is there a key? One. Which? Thirty-six. Is there a key? Zero."
+ ],
+ [
+  "a08",
+  "Did you see that? We only looked, and it was gone. A shelf never does that. You can read a shelf a thousand times. Here, reading takes the key away. It has to. Otherwise, the same seven would still be there at the next look, and we'd take it for a second one."
+ ],
+ [
+  "a09",
+  "How does it do that? Look inside the box. Eight flip-flops hold the number. And one more says, there's something here."
+ ],
+ [
+  "a10",
+  "Our load asks for, which? The number goes out on the wires. And at the tick, that one flip-flop goes back to zero. Nobody wipes the thirty-six. It's only marked as taken."
+ ],
+ [
+  "a11",
+  "And don't mix it up with the other registers. Register five is inside the processor. An add can reach it. This one is outside, behind an address. Only a load or a store gets there. So every key has to come in through a load."
+ ],
+ [
+  "a12",
+  "And that makes one small wire important. Here's a harmless instruction. An add. Its sum happens to be hex one, six zeros, four. It isn't meant as an address. It's only a number. But in our machine, the ALU's answer goes to the memory's address wires too. Always."
+ ],
+ [
+  "a13",
+  "So the keyboard sees its own address go by. And it hands over its key. To nobody. We ran it. After that add, the key was gone."
+ ],
+ [
+  "a14",
+  "With shelves, it never mattered. An answer nobody asked for did no harm. Now it does. That's why our control table has a column called read. It's high for a load, and for nothing else. And the keyboard only answers when read is high. Run the add again. The key is still there."
+ ],
+ [
+  "a15",
+  "So that's the window we need. A few addresses that aren't shelves. But thirty-six? We pressed a seven."
+ ],
+ [
+  "b01",
+  "Lift the cap off a key, and there are two pieces of metal that nearly touch. Press, and they touch. That's a switch. It's the first thing we ever drew."
+ ],
+ [
+  "b02",
+  "A keyboard has about a hundred of them. Shall we run a wire from each one? A hundred and four keys, a hundred and four wires. There's a cheaper way."
+ ],
+ [
+  "b03",
+  "Lay the wires in a grid. Eight lines across, thirteen down. At every crossing sits one key. Pressed, it joins its line to its column. Eight and thirteen. Twenty-one wires, for a hundred and four keys."
+ ],
+ [
+  "b04",
+  "But which key is it? Column ten goes high. That could be any of eight keys."
+ ],
+ [
+  "b05",
+  "So don't drive all lines at once. Put a high on line zero only, and let go of the others. Nobody holds them. And each column is pulled down, very weakly, so it's low unless a key lifts it."
+ ],
+ [
+  "b06",
+  "Now look at the columns. All low. Then line one. Low. Then line two. Now column ten answers. Line two, column ten."
+ ],
+ [
+  "b07",
+  "Two times thirteen, plus ten. Thirty-six. That's the number we got. It isn't a seven, and it isn't the sign for a seven. It's a place. The key in that place."
+ ],
+ [
+  "b08",
+  "So who turns thirty-six into a seven? The program. It keeps a small table. Key thirty-six, sign fifty-five. That's why the same keyboard can type other letters after you change a setting. The keys send the same numbers. Another table reads them."
+ ],
+ [
+  "b09",
+  "What if two keys are down? Then two crossings answer, one after the other, and both can be sent. But press three, at three corners of a rectangle. Line two, columns four and ten. Line five, column ten. Now drive line five. The high goes through the first key into column ten, up through the second into line two, which nobody holds, and across through the third into column four."
+ ],
+ [
+  "b10",
+  "The circuit sees key sixty-nine. Nobody touched it. Good keyboards put a one-way part at each crossing, so nothing can run backwards. Others notice the rectangle, and keep quiet. That's why some keyboards ignore a third or fourth key in a game."
+ ],
+ [
+  "b11",
+  "There's one more thing under the cap, and you'd never guess it by looking. Metal is springy. When the two pieces meet, they don't stay together. They bounce. For a few thousandths of a second, the switch closes, opens, closes, opens."
+ ],
+ [
+  "b12",
+  "In our example, the metal touches five times for one press. The circuit looks once every thousandth of a second. It sees closed, open, closed, closed, open, closed, and then it stays. Count every change to closed, and that's three presses. Three plus seven plus seven plus seven. Twenty-four."
+ ],
+ [
+  "b13",
+  "We could ask people to press more carefully. Or we could wait. Don't believe a change, until you've seen it five times in a row. We know a machine for that. Film fifteen's lock, with its circles. Up. Perhaps down. Down. Perhaps up."
+ ],
+ [
+  "b14",
+  "Run the same press. Closed, one. Open, back to zero. Closed, one, two. Open, zero. Closed, one, two, three, four, five. Now it's down. And only now, once, the circuit sends thirty-six."
+ ],
+ [
+  "b15",
+  "Keep holding it. Two whole seconds. Two thousand looks. Nothing more is sent, because nothing has changed. Let go. It bounces again, five times open in a row, and it's up. One press. One key."
+ ],
+ [
+  "b16",
+  "But when I hold a key, I get a whole row of sevens. Yes. That isn't the metal. That's a program, which knows the key is still down, and looks at a clock. We'll have such a clock soon."
+ ],
+ [
+  "b17",
+  "In a real keyboard, all this is done by a tiny processor of its own, inside the keyboard. In ours, it's a circuit. Either way, one number arrives behind hex one, six zeros, four. And thirty-six for the seven isn't our invention. It's the number a USB keyboard sends."
+ ],
+ [
+  "c01",
+  "Now the way out. Look at a screen from very close."
+ ],
+ [
+  "c02",
+  "It's a grid of dots. We said once that a picture is a grid of numbers. Now we need a place for those numbers. One thousand nine hundred and twenty dots in a row. One thousand and eighty rows. Two million dots, and a little more. Each gets one word, four bytes. One for red, one for green, one for blue, and one is left over."
+ ],
+ [
+  "c03",
+  "Three numbers for one dot? Look closer still. Each dot is three small lamps, side by side. All three full, from a distance, that's white. Red and green, no blue, that's yellow. All at zero, black. We've had this in film nine. Now you see where the numbers end up."
+ ],
+ [
+  "c04",
+  "Eight point three million bytes. Put them on ordinary shelves. We choose the place. Hex two, seven zeros. The first shelf is the dot in the upper left corner. The next word, the dot to its right. After one row, the next one begins."
+ ],
+ [
+  "c05",
+  "And how do they get from the shelves to the glass? Not by the processor. A circuit does nothing else. It has a counter. It loads one word, sends it to the screen, and goes on to the next. All the way to the last dot. Then it starts again."
+ ],
+ [
+  "c06",
+  "Sixty times every second. That's nearly five hundred million bytes a second, read from memory, again and again, even if nothing on the glass changes."
+ ],
+ [
+  "c07",
+  "Why not only once? Because the glass doesn't remember the picture for you. Each dot is told again and again how bright to be. So whatever stands on those shelves is what you see, a moment later. To change the picture, change the shelves."
+ ],
+ [
+  "c08",
+  "So let's draw a seven. Where do we get the shape? Somebody has to draw it once. Eight rows, eight dots each. Lit is a one, dark is a zero. Eight bits are one byte. So this whole letter is eight bytes."
+ ],
+ [
+  "c09",
+  "And the program copies it. For every row, it fetches the byte. For every bit, it asks, one or zero? A one becomes a white dot, four bytes of ones. A zero becomes a black dot. After eight dots, go one row down. That's not one shelf further. It's a whole row of the screen, less the eight dots we've just done."
+ ],
+ [
+  "c10",
+  "But wait. It fetches one byte? Our machine can't. A load brings a whole word. That's four rows of the letter at once. When we built the processor, we left some pieces out, and said, we'll add them when a program asks. This one asks."
+ ],
+ [
+  "c11",
+  "So build it. Behind memory, we put a chooser. The word has four bytes, and the last two wires of the address say which of them we want."
+ ],
+ [
+  "c12",
+  "Try it on the second row. The address ends in zero, one. So, byte number one. Hex six. It goes to the lowest eight wires. And the other twenty-four? Zeros."
+ ],
+ [
+  "c13",
+  "One more row in the control table, load one byte. And does it still fit into the tick? The load was our slowest road. But film sixteen's adder has left us room for one more chooser."
+ ],
+ [
+  "c14",
+  "How do you ask about a single bit? Take the row. Zero, one, one, one, one, one, one, zero. And a mask, with a single one at the left. AND the two. Zero, so the first dot is dark. Move the mark one to the right. Pushing to the right, that's what film sixteen's shifter gave us. AND again. Not zero. Lit. After eight moves, the one has fallen out, and the row is done."
+ ],
+ [
+  "c15",
+  "And from there to white? We need a word full of ones. Take nothing, less one. Do you remember? Minus one is thirty-two ones. So nothing, less the answer, is black for a zero, and white for a one. No branch at all."
+ ],
+ [
+  "c16",
+  "In our program, the seven goes here. Dot eighty, row forty. Row forty begins forty times one thousand nine hundred and twenty words in. Add eighty words. That's a shelf address, like any other."
+ ],
+ [
+  "c17",
+  "Eighteen white dots. Forty-six black ones. Five hundred and twenty instructions, for one small seven. A real letter on your screen is smoother, larger, and has shades of grey at its edges. But somebody works out every single dot."
+ ],
+ [
+  "c18",
+  "How much work is a whole screen? Start with the simplest picture there is. One plain colour. Two million and seventy-three thousand six hundred stores. Even with a tight loop of three instructions a dot, it's more than six thousandths of a second. The glass wants a new picture every sixteen or seventeen."
+ ],
+ [
+  "c19",
+  "And that's only a wall of grey. No letters, no shadows, no photo. More than a third of the time is already gone."
+ ],
+ [
+  "c20",
+  "Now letters. Each takes eight by eight dots. So two hundred and forty fit in a row, and there are a hundred and thirty-five rows of them. Thirty-two thousand four hundred letters."
+ ],
+ [
+  "c21",
+  "Times five hundred and twenty instructions. Sixteen point eight thousandths of a second. And the sweep comes round after sixteen point seven. We're just too late, and that's with text only."
+ ],
+ [
+  "c22",
+  "And there's no other magic behind the glass. Every byte you see on a screen was worked out by somebody, and stored."
+ ],
+ [
+  "c23",
+  "And what if we change the shelves while the sweep is passing? Say a white bar moves to the right. We've moved the upper half of it. The bright point comes by. It shows the upper half in the new place, and the lower half in the old. For one sixtieth of a second, the bar is broken."
+ ],
+ [
+  "c24",
+  "The cure is a second picture. Paint it on other shelves, where nobody is looking. When it's finished, tell the circuit one number. Begin over there from now on. It listens to that only at the end of a sweep. So you always see a whole picture. The price is another eight million bytes."
+ ],
+ [
+  "c25",
+  "Who does that quickly enough for a game? Not a processor like ours. That's a different kind of machine. It begins in film forty-one, and in film forty-four it paints. And when many programs want to paint the same glass, somebody has to lay their pictures together. That's twenty-seven."
+ ],
+ [
+  "d01",
+  "So the machine has a window, and a door for keys. Now the tally should add a number, whenever one is typed. How does the program find out that there's a key?"
+ ],
+ [
+  "d02",
+  "It asks. Is there a key? No. Is there a key? No. Two instructions. Load, and go back if zero."
+ ],
+ [
+  "d03",
+  "It works. Press, and it has the key at once. But people are slow. A fast typist makes ten keys a second. Our machine does a billion instructions a second. So between two keys, it asks fifty million times."
+ ],
+ [
+  "d04",
+  "And it can't do anything else. If your computer did that, it would be fully busy, and warm, only waiting for you to type."
+ ],
+ [
+  "d05",
+  "Then let it work, and look from time to time. Say it adds up a long list, again and again. Two hundred million additions. Five instructions each. That's a second. Afterwards, it looks for keys."
+ ],
+ [
+  "d06",
+  "In that second, you press a seven, and then a three. The keyboard has one place. The seven is in it. Then the three comes. And when the program finally looks, it finds a three. The seven never happened."
+ ],
+ [
+  "d07",
+  "So ask inside the loop. Every round, look for a key. That's two more instructions for each addition. Seven where there were five. The work takes one point four seconds, and nearly every look is for nothing."
+ ],
+ [
+  "d08",
+  "Then look only every thousandth round. The cost nearly vanishes, and no key is lost, because five thousand instructions pass in no time. That isn't stupid at all. Small machines with a single program do exactly that."
+ ],
+ [
+  "d09",
+  "But it holds only as long as every loop comes round quickly. Now the program needs a list put in order. We don't write that ourselves. We call a function out of a library, and that one works for three seconds."
+ ],
+ [
+  "d10",
+  "In our loop, there's a line that looks for keys. But we aren't in our loop. We're in there. And whoever wrote that function has never heard of our keyboard."
+ ],
+ [
+  "d11",
+  "Three seconds. A quick typist makes thirty keys in that time. The keyboard has one place. When the function comes back, we find one key. The last one. Twenty-nine are gone."
+ ],
+ [
+  "d12",
+  "Could we put our two lines into that function? We only have its numbers, not its text. And if we could, then the next program that uses it might have no keyboard at all."
+ ],
+ [
+  "d13",
+  "Then give the keyboard more places. Room for sixteen keys. That's good, and we'll want it. Now fourteen are gone, and not twenty-nine. But it only moves the trouble. Somebody still has to come and fetch them, and nobody tells the program when."
+ ],
+ [
+  "d14",
+  "And that's only our own loop. Every program would have to remember it, in every loop, for ever. One programmer forgets, and your keys are lost. You've turned the question into everybody's job."
+ ],
+ [
+  "d15",
+  "The mistake is who has to act. We make the busy one ask. But it's the key that knows when something has happened. Shouldn't the key do the calling?"
+ ],
+ [
+  "e01",
+  "Then give it a wire. One wire, from the keyboard straight into the processor. High means, I have something."
+ ],
+ [
+  "e02",
+  "And where does it go inside? What does the processor do at every tick? It chooses the next address. There's a chooser in front of the counter. Usually it takes the counter plus four. Sometimes the branch's address, or the one from the ALU. So give that chooser one more input. A fixed address. Hex eight thousand."
+ ],
+ [
+  "e03",
+  "When the wire is high, the counter doesn't get its next address. It gets hex eight thousand. And from there on, stand the instructions that deal with a key."
+ ],
+ [
+  "e04",
+  "Nobody asked for it. SUM was in the middle of its work. Somebody just turned its head. That's called an interrupt. And I'll call the piece of program at hex eight thousand the visitor. It comes in, does one thing, and must leave again."
+ ],
+ [
+  "e05",
+  "Does SUM survive that? Let's be careless first. The key comes when SUM has done twelve instructions. Seven and three are added. The visitor fetches the key, and puts it away. For that it needs registers. It takes five, six, seven and twenty-eight."
+ ],
+ [
+  "e06",
+  "And back to SUM. How? It doesn't matter yet, say we've found a way. SUM looks into its registers. Where am I in the list? Register five should say. But the visitor used it for the start of a stretch. Hex one, four zeros. We've moved SUM up there, because the lowest shelves are needed for something else. So that's where its own instructions stand."
+ ],
+ [
+  "e07",
+  "How many are left? There should be four. It says thirty-six. That's the key. Take one away, thirty-five. Not zero, so go back. And the total isn't ten. It's four, the visitor's mark."
+ ],
+ [
+  "e08",
+  "Now it loads from hex one, four zeros. That's its own first line. As a number, sixty-six thousand two hundred and thirty-one. It adds that. And the next line. And the next."
+ ],
+ [
+  "e09",
+  "Thirty-five rounds. Then it's satisfied, and stores eighty million on some shelf far away. Where the total should be, there's a zero."
+ ],
+ [
+  "e10",
+  "SUM did nothing wrong. It doesn't even know that anyone was here. When you call a function, you know what you may lose. Here, nobody called. So the visitor must leave everything exactly as it was. Every register it touches."
+ ],
+ [
+  "e11",
+  "We know where to put things. On the stack. Below register two, everything is free. Take sixteen, store four registers. Do the work. Fetch them back, give the sixteen back."
+ ],
+ [
+  "e12",
+  "But there's one thing no instruction can save. The counter. By the time the first line of the visitor runs, the counter already says hex eight thousand. Where was SUM?"
+ ],
+ [
+  "e13",
+  "So the wires have to do it, in the same tick. We add a register, that only exists for this. In the moment the counter gets hex eight thousand, this one gets what the counter would have got. Call it, came from."
+ ],
+ [
+  "e14",
+  "And a new instruction, that puts it back. The return of the visitor. It takes the address from there, and into the counter it goes."
+ ],
+ [
+  "e15",
+  "Why not register one, like a call? Because SUM may have a note in register one. We'd write over it, and that's the lost note again."
+ ],
+ [
+  "e16",
+  "And register two itself? The visitor uses the stack of whoever is running. That's fine, as long as everybody keeps the agreement. Above register two, things are in use. Below, there's nothing you may count on. Now you know why. Somebody may come by at any moment, and use it."
+ ],
+ [
+  "e17",
+  "So what does the visitor do in between? Load the key. Load the put-in mark. Go to that place, and store the key there. Move the mark on. Eleven lines, and not one more than needed. The shorter the visit, the sooner everyone else goes on."
+ ],
+ [
+  "e18",
+  "Now again, with care. The key comes after twelve instructions. The visitor saves four, takes the key, puts it away, brings four back, returns. Twenty-two instructions. And SUM goes on. Four left. Nine more. Twenty-five."
+ ],
+ [
+  "e19",
+  "Was that luck? Perhaps there's a bad moment for it. So we tried them all. The key before the first instruction. After one. After two. Up to thirty. Thirty-one runs. Twenty-five, every time."
+ ],
+ [
+  "e20",
+  "One of those moments is worth a closer look. After nine instructions, SUM has just reached the branch, and the branch says, go back. The next address isn't the next line. It's hex one, zero, zero, one, zero, at the top of the loop."
+ ],
+ [
+  "e21",
+  "Slowly, that one tick. The branch has made its choice, and hex one, zero, zero, one, zero stands at the counter's door. The keyboard's wire is high."
+ ],
+ [
+  "e22",
+  "Now the clock strikes. Two things, at once. The number that stood at the door goes into came from, and not into the counter. And the counter takes hex eight thousand."
+ ],
+ [
+  "e23",
+  "What if we'd kept the counter plus four, as a call does? Then the visitor would return to the line after the loop. We ran that as well. SUM thinks it's finished, after one number. It stores a seven, right on top of the three."
+ ],
+ [
+  "e24",
+  "That's why the wire comes from behind the chooser. Not the line after this one. The line that would have been next, whatever it is."
+ ],
+ [
+  "e25",
+  "And what if the wire goes high in the middle of an instruction? Half a load, half an add? It can't. The counter is loaded only on the tick. So the visitor comes in between two instructions, and never inside one. Either the whole instruction is done, or it hasn't begun. We've had that before. All, or nothing."
+ ],
+ [
+  "e26",
+  "There's still a trap. The wire is high, because there's a key. The visitor's first line runs. And on the next tick, the wire is still high. Nobody has taken the key yet. So we'd be called in again. And again. The visitor would never get past its first line."
+ ],
+ [
+  "e27",
+  "So the wire needs a switch. One bit. On, we may be called. Off, not now. Coming in turns it off, in that same tick. Now the wire may stay high as long as it likes."
+ ],
+ [
+  "e28",
+  "In its seventh line, the visitor takes the key, and the keyboard's wire drops by itself. Then it returns, and the return turns the switch back."
+ ],
+ [
+  "e29",
+  "Back to on? Not quite. Back to what it was. So there's a second bit, that remembers how the switch stood. Because later, somebody will come through this door while the switch is off. And then he must leave it off."
+ ],
+ [
+  "e30",
+  "These two bits are a second special register. It's called status."
+ ],
+ [
+  "e31",
+  "And there's a third. Because more than one thing may want to call. So the wires leave a number, that says who it was. Cause."
+ ],
+ [
+  "e32",
+  "Three small registers, beside the thirty-two. An add can't name them. Now look at our one tick again, complete. The counter takes hex eight thousand. Came from takes the next address. Status goes from on to off. Cause gets its number. Four things, on one edge of the clock."
+ ],
+ [
+  "e33",
+  "And if the visitor forgets to take the key? Then it returns, the wire is still high, and it's called in at once. For ever. SUM never does another line. We tried that too."
+ ],
+ [
+  "e34",
+  "So where does the visitor put the key? The tally is busy. It'll come later, perhaps after three more keys. So we need a row, where keys wait in order."
+ ],
+ [
+  "e35",
+  "We've built one out of flip-flops. Eight places, a write counter, a read counter. This time, no new circuit. Sixteen shelves, and two more. One says where to put the next one. One says where to take the next one."
+ ],
+ [
+  "e36",
+  "A key comes. The put-in mark says zero. So it goes on the first shelf, and the mark moves on. Four. Another key goes on the second shelf. Eight."
+ ],
+ [
+  "e37",
+  "Now the tally has time. Are the marks different? Eight, and zero. So there's something in there. It takes from the first shelf, and moves its own mark. Four. Still different. It takes the next one. Eight."
+ ],
+ [
+  "e38",
+  "Eight and eight. The marks are the same. So it's empty. And notice, the visitor only ever moves the one mark, and the tally only the other."
+ ],
+ [
+  "e39",
+  "Isn't that slow, for sixteen keys? No. And think who needs it. The keyboard holds one key. The visitor comes within a few ticks, and empties it. So the keyboard is free again long before the next finger lands. The waiting happens in memory, where there's room."
+ ],
+ [
+  "e40",
+  "And after the sixteenth shelf? The mark goes back to the first. It's a circle. In instructions, that's one line, an AND with hex three C."
+ ],
+ [
+  "e41",
+  "Watch it go round. The mark says sixty. That's the last place. A key goes in there. Sixty and four is sixty-four. In binary, that's a one, and six zeros. Hex three C lets only four wires through, and that one isn't among them. Zero. The next key goes to the first place again."
+ ],
+ [
+  "e42",
+  "And if nobody takes anything out? Fifteen keys are in. A sixteenth would bring the put-in mark round to the take-out mark. The same. And the same means empty. Fifteen keys, and the tally would think there are none."
+ ],
+ [
+  "e43",
+  "So the visitor looks first. If the marks would meet, it doesn't move its own. One place stays free, and the sixteenth key is dropped."
+ ],
+ [
+  "e44",
+  "Now press seven, then three, while SUM is adding. Two visits, forty-four instructions. SUM ends with twenty-five. And in the ring stand thirty-six and thirty-two, in the right order. Nothing lost."
+ ],
+ [
+  "e45",
+  "Isn't an interrupt just a call? It looks like one. Save, work, return. But a call is written in the program. You can point at the line. An interrupt is written nowhere in SUM. It can fall after any line, and SUM can't tell."
+ ],
+ [
+  "e46",
+  "And what does it cost? Twenty-two ticks for a key. At ten keys a second, two hundred and twenty ticks, out of a billion. Asking all the time would have cost the whole billion. Asking inside the loop, two in every seven. This costs nothing until something happens."
+ ],
+ [
+  "e47",
+  "Two questions stay open. When there are two programs, who may stand at hex eight thousand? That's film twenty-four. And our tally changes a mark with three instructions. Load, add, store. What if somebody comes in between those? That's thirty-seven."
+ ],
+ [
+  "f01",
+  "Not everything that happens is a key. Sometimes what happens is time. Make a dot blink, twice a second. How does a program know when half a second is over?"
+ ],
+ [
+  "f02",
+  "It could count. Take one away from a big number, until it's zero. Two hundred and fifty million rounds. But a key comes, and the visitor takes a few ticks. On a faster chip, the count is over sooner. So counting instructions isn't a clock."
+ ],
+ [
+  "f03",
+  "Then build one. A counter, that goes up by one every millionth of a second, whatever the processor does. A register beside it. And a comparator, film seven's. When the counter reaches the register, a wire goes high. That's all of it."
+ ],
+ [
+  "f04",
+  "Load now. Add five hundred thousand. Store it in, wake me at. In half a second, the wire goes high."
+ ],
+ [
+  "f05",
+  "And for the blink after that? You could load now again, and add. But we never get there exactly on time. We asked for two million five hundred thousand. Perhaps now says three more. Add to that, and the next blink is three late from the start."
+ ],
+ [
+  "f06",
+  "Do that a thousand times, and the blinking is three thousandths behind. So don't add to now. Add to the time we had asked for. Three million, exactly. Then being late once doesn't push the rest."
+ ],
+ [
+  "f07",
+  "And until then? Looking is a waste. There's nothing to do. So there's an instruction for that too. Wait for an interrupt. The counter stands still. No fetch, no add. The processor does nothing at all, until a wire goes high."
+ ],
+ [
+  "f08",
+  "Blinking takes six instructions for each change. Twelve in a second. Out of a billion ticks. The rest is dark."
+ ],
+ [
+  "f09",
+  "Now the tally can sleep, whenever the ring is empty. But careful. It looks at the ring. Empty. And exactly now, the key comes. The visitor puts it in, and returns. And the tally does what it had just decided. It goes to sleep. With a key in the ring."
+ ],
+ [
+  "f10",
+  "Isn't that very unlikely? Two bad moments, among a billion a second. Yes. It happens once in a month, perhaps, and nobody can ever repeat it. Those are the worst mistakes there are. So don't hope. Close the gap."
+ ],
+ [
+  "f11",
+  "So first, switch the calls off. Then look. Then sleep."
+ ],
+ [
+  "f12",
+  "How does a program reach that switch? It isn't one of the thirty-two, and no add can get there. So there's an instruction for it. It writes an ordinary register into a special one, and hands back what was in there before."
+ ],
+ [
+  "f13",
+  "Write a zero into status, and nobody can call. Write a two, and they can. We don't need the old value here, so it goes to register zero."
+ ],
+ [
+  "f14",
+  "Now the bad moment again. The switch is off. The tally looks. Empty. And exactly now, the key comes. Its wire goes high. But nobody may call, so the key stays in the keyboard."
+ ],
+ [
+  "f15",
+  "The tally says, sleep. And here's the trick. The switch keeps the visitor out. But it doesn't keep the wire from waking a sleeper. The wire is high already, so it doesn't fall asleep at all."
+ ],
+ [
+  "f16",
+  "Next line. Switch on. Now the visitor comes in, and puts the key into the ring. Back at the top, the tally looks again. Not empty. We tried every moment. The first way sleeps through a key in two of them. The second way, never."
+ ],
+ [
+  "f17",
+  "And whoever turns it off, must turn it on again. On every way out. If the tally finds a key and forgets the switch, no key will ever call again. The machine isn't broken. It doesn't listen any more."
+ ],
+ [
+  "g01",
+  "A key and the timer, in the very same tick. Two wires, one counter. We've met this. Film seven's keys, where the highest one won. So a priority encoder stands at the border. The key first. The timer waits."
+ ],
+ [
+  "g02",
+  "And both lead to hex eight thousand. So the visitor's first question is, who is it? That's what cause is for. The wires put a number in there. Nine, for a device. Five, for the timer. And the highest wire goes high, to say, this came from outside."
+ ],
+ [
+  "g03",
+  "It's a special register too. So the same kind of instruction brings it over. Read cause, into register five. Then it's a number like any other, and we can branch."
+ ],
+ [
+  "g04",
+  "Run it. Both wires rise. The visitor comes in, saves its four registers, and reads nine. So, to the lines for a key. It takes the key, and that wire drops. Four registers back. Return."
+ ],
+ [
+  "g05",
+  "Return, to where? Came from still says where the work stopped. But the timer's wire is high, and the switch is on again. So before a single line of work is done, we're in again."
+ ],
+ [
+  "g06",
+  "This time, it reads five. So it puts a new time into wake me at, far away. And the wire drops. If it forgot that, it would be called for ever, like the visitor who never took the key."
+ ],
+ [
+  "g07",
+  "And then the work goes on, seventeen and nineteen instructions later. It never noticed either of them."
+ ],
+ [
+  "g08",
+  "And what if the key had come one tick after the timer? Then the timer's visitor is already in, and the switch is off. First isn't a matter of rank any more. The key waits until that visit is over. A few billionths of a second. So a visitor must be quick, and never wait for anything itself."
+ ],
+ [
+  "h01",
+  "There's an old debt. Some patterns are no instruction at all. Until now, our machine walked past them, as if nothing had happened. It's time to finish that."
+ ],
+ [
+  "h02",
+  "Here's SUM again, and somebody has spoiled one line. Where the add stood, there's now a plain seven. The table finds no row for it. That's a wire as well. No row. So take that wire to the same place as the keyboard's."
+ ],
+ [
+  "h03",
+  "In the same tick, the counter goes to hex eight thousand. Cause says, two. That's the number for, no such instruction. And came from says, hex one, zero, zero, one, four."
+ ],
+ [
+  "h04",
+  "Look at that address. It isn't the next line. It's this one. For a key, we keep what comes next, because the last instruction was fine. Here, the instruction itself is what went wrong. It wasn't done. So we keep the guilty one."
+ ],
+ [
+  "h05",
+  "And we have to make sure of that. It wasn't done. Think of a load from nowhere. Its row in the table says, keep. So at the tick, some rubbish would land in a register. So the same wire does one thing more. It holds keep and write down, in that tick. No register changes, and no shelf."
+ ],
+ [
+  "h06",
+  "That's called an exception."
+ ],
+ [
+  "h07",
+  "What should the visitor do now? Just return? Then the same line runs again, and it's no better than before. In a thousand ticks, four hundred and ninety-eight visits, for one bad line."
+ ],
+ [
+  "h08",
+  "Then add four to came from, and step over it? It works. SUM runs to the end. And says, zero. Nothing was ever added. Before, that was our machine's habit, and it called that finished. A wrong answer, in a calm voice."
+ ],
+ [
+  "h09",
+  "So the best this visitor can do is to stop, and say which line it was, and why. When a program crashes on you, that's what you're seeing. Not the machine falling over. The machine refusing to go on."
+ ],
+ [
+  "h10",
+  "But why did our machine stop at the bad line, and not somewhere later? Because every instruction is finished in its own tick, before the next one starts. Everything above it is done. Nothing below it has begun. Remember how easy that was. Faster machines will have to work hard for it."
+ ],
+ [
+  "h11",
+  "The other debts go through the same door. A load from an address where nobody lives. Cause five. The timer had a five, too. But here the highest wire is low, so it came from inside. A jump to address two. Cause zero. A whole number stored in the middle of a shelf. Cause six."
+ ],
+ [
+  "h12",
+  "Do you see where the jump's address points? To the jump. Not to two. Two never got into the counter. So film eighteen's lost program stops at the line that wanted to leave."
+ ],
+ [
+  "h13",
+  "So now we've got four ways for the counter to leave its line. Put them side by side. A jump goes, and forgets. A call goes, and leaves a note in register one. Both are written in the program. An interrupt is written nowhere, and keeps the next line. An exception is caused by a line, and keeps that one."
+ ],
+ [
+  "h14",
+  "One door, and two sides. From outside, it's an interrupt, and it can fall anywhere. From inside, it's an exception, and it falls where it must. Could a program pull it on purpose, to ask for something? Hold that thought. Film twenty-four is built on it."
+ ],
+ [
+  "i01",
+  "A key brings one number. But a drive brings four thousand and ninety-six bytes at a time. If it had one address, like the keyboard, we'd have to carry them. Load, store, step on, count, go back. Five instructions for every four bytes."
+ ],
+ [
+  "i02",
+  "Five thousand one hundred and twenty instructions. And not one of them works anything out. The numbers come in, and go out again unchanged. What do we need a processor for?"
+ ],
+ [
+  "i03",
+  "The device could put them on the shelves itself. It needs what we have. Address wires, data wires, and the write wire. So give it those. And a chooser, so that only one of the two holds the memory's wires in any tick."
+ ],
+ [
+  "i04",
+  "Look at the first few words. Address counter, hex nine thousand. Length, four thousand and ninety-six. A word arrives from the drive. Write goes high, tick, it's on the shelf. Nine thousand and four. Four thousand and ninety-two left. It's film twelve's tally machine again. One job, wired in for ever. For carrying, that's enough."
+ ],
+ [
+  "i05",
+  "Doesn't it get in our way? Sometimes both want the shelves in the same tick. Then one has to stand still. We let the drive go first."
+ ],
+ [
+  "i06",
+  "And how does a processor stand still? We hold keep and write down, and the counter keeps its number. One tick later, it does the same instruction again, as if nothing had happened."
+ ],
+ [
+  "i07",
+  "But the drive brings a thousand and twenty-four words, and they come over a long time. Even if we lost a tick for every single one, that's a thousand, where we used to spend five."
+ ],
+ [
+  "i08",
+  "Now we only have to say, put it there, and this much. A store or two. Then the device walks along the shelves by itself, and we go on working. When the last byte is there, it lifts its wire."
+ ],
+ [
+  "i09",
+  "And until the wire goes high, keep your hands off. The shelves may be half filled. We looked too early once, on purpose. Block in, first number wanted, seven. We got zero. No error, no warning. Just what had been lying there before."
+ ],
+ [
+  "i10",
+  "But what if we give it a wrong address? Then it writes there, all the same. Over our lists, or our program. It doesn't run our instructions, so nothing we've built today would notice. That gets a fence, in film thirty-one."
+ ],
+ [
+  "j01",
+  "So here is the thing that needs this. Memory forgets, when the power goes. A drive keeps. How do you ask one for something?"
+ ],
+ [
+  "j02",
+  "It has no shelves, like memory. It has blocks. Four thousand and ninety-six bytes each, and each has a number. From zero, to many millions. You can't ask for one byte. Only for a whole block."
+ ],
+ [
+  "j03",
+  "And it has four addresses of its own. Which block. Where to put it. Go. And, done?"
+ ],
+ [
+  "j04",
+  "Let's have block eighty-eight thousand four hundred and twelve. The first store says which block. The second says where it should go. Hex nine thousand. And the third says, go. What we store there doesn't matter. The drive only listens for its address. Three stores. And now?"
+ ],
+ [
+  "j05",
+  "Why such large pieces? Because the waiting is the same for one byte or for four thousand. If you've gone all that way, bring a whole load back."
+ ],
+ [
+  "j06",
+  "Now we wait. A quick drive needs about a hundred millionths of a second. That sounds like nothing. It's a hundred thousand of our ticks. In that time, SUM would be done more than three thousand times."
+ ],
+ [
+  "j07",
+  "So we go to sleep. Or, if there's another job, we do that. When the wire rises, we wake. One load asks, done? One. And asking takes the one away, as with the key. Nine instructions of ours, and a hundred thousand ticks. On hex nine thousand stands a seven. After it, a three."
+ ],
+ [
+  "j08",
+  "Can we feel that? Make each tick last a second. An add takes one second. The key's visit takes twenty-two. And the block from the drive comes tomorrow, in the late morning. More than a day. No wonder the machine does something else."
+ ],
+ [
+  "j09",
+  "And if you want to change one byte in a block? You can't reach it. Fetch the whole block. Change the byte on its shelf. Send the whole block back. Four thousand and ninety-six bytes there, and as many back, for one."
+ ],
+ [
+  "j10",
+  "And which of the block's bytes do I want? That's our business, not the drive's. The block stands on hex nine thousand and up. So number i of the list is on hex nine thousand, plus four times i. From here on, it's shelves again."
+ ],
+ [
+  "j11",
+  "But how should I know that my list is in eighty-eight thousand four hundred and twelve, and not in some other block? You'd have to write it down. The drive has no names. Only numbers. Who turns a name into numbers is film twenty-six."
+ ],
+ [
+  "k01",
+  "Now we can answer something we've put off for a long time. We've always said, the program is in memory. Who put it there? In film twelve, we did it by hand, with switches. And film eighteen ended with a loader. But a loader is a program. Who loads the loader?"
+ ],
+ [
+  "k02",
+  "Turn on the power. Memory wakes up with anything at all in it. Noise. Every flip-flop too. If the counter began with noise, it would point anywhere."
+ ],
+ [
+  "k03",
+  "But one wire is ready for this. Reset. It's held high, until the power is steady, and it forces the counter to zero. And it switches the calls off, so nobody can come in before there's a visitor. Then reset lets go. The first fetch goes to address zero."
+ ],
+ [
+  "k04",
+  "So something has to stand at address zero, before anybody has loaded anything. It can't be ordinary memory. That one has just woken up as noise. It must be memory that keeps. Film eleven's kind. Filled once, in the factory. The decoder sends the lowest addresses there."
+ ],
+ [
+  "k05",
+  "That's where the row of loaders stops. The first one isn't loaded. It's there."
+ ],
+ [
+  "k06",
+  "Who wrote it? Somebody at a computer that was already running. With an assembler and a linker, like ours. It's twenty-one instructions."
+ ],
+ [
+  "k07",
+  "Follow it. Ask the drive for block zero, and put it at hex nine thousand."
+ ],
+ [
+  "k08",
+  "Why zero? Somebody had to write a number down, and it's this one. It's fixed in the factory. Whoever wants to be started puts his program there."
+ ],
+ [
+  "k09",
+  "Then ask, done? No. Done? No. We've just learnt that asking is a waste. But there's nothing else to do yet, and no one to call."
+ ],
+ [
+  "k10",
+  "Now look at what came. The first word should be our mark. T, A, L, Y. If it isn't, stay here for ever. Better to stand still than to run noise."
+ ],
+ [
+  "k11",
+  "Why not simply put the tally itself into the factory memory? Then we'd need no drive, and no copying. For a toaster, that's exactly what people do. One program, for ever. But here you'd have a computer that can only be a tally. We want the factory to know as little as possible. Only how to fetch the next thing."
+ ],
+ [
+  "k12",
+  "It's right. The next three words say, where to, how many bytes, and where to begin. Hex one, four zeros. Eight hundred and forty-eight. And hex one, four zeros again."
+ ],
+ [
+  "k13",
+  "So copy. Load a word from behind those four. Store it at hex one, four zeros. Both addresses four on, the count four less. Eight hundred and forty-four. Not zero, so once more. Two hundred and twelve rounds."
+ ],
+ [
+  "k14",
+  "And then the last line. Jump to the start. What was a row of numbers a moment ago is now a program that runs."
+ ],
+ [
+  "k15",
+  "And if the program is larger than one block? Ours fits. If it doesn't, put a small program in block zero, that knows how to fetch a larger one. You see where that leads."
+ ],
+ [
+  "k16",
+  "And if the drive never answers? Then this small program asks for ever, and the glass stays dark. That's what some dead machines look like from inside. The processor is fine. It's running. There's only nobody there."
+ ],
+ [
+  "k17",
+  "A hundred and one thousand two hundred and eighty-seven ticks after the power came, the tally runs. One ten-thousandth of a second. Nearly all of it was waiting for the drive."
+ ],
+ [
+  "k18",
+  "And what's the first thing the tally does? It sets register two, so there's a stack. Then it copies its own visitor to hex eight thousand, twenty-two lines. Only then does it switch the calls on. In any other order, a key could call somebody who isn't there yet."
+ ],
+ [
+  "k19",
+  "Your own machine begins the same way. A chip in most Windows laptops starts at a fixed address too, just below the four-gigabyte mark. And there, memory that keeps is waiting. But between that and your apps, there are many more steps than ours. That's film twenty-seven."
+ ],
+ [
+  "l01",
+  "Everything is in place now. Grid, wire, visitor, ring, dots. So let's stop explaining, and press a key. The tally already has a three. It's asleep."
+ ],
+ [
+  "l02",
+  "A finger comes down. Two pieces of metal touch, and bounce. Ten looks, ten thousandths of a second. Then the circuit is sure. Down. Line two, column ten. Thirty-six."
+ ],
+ [
+  "l03",
+  "The wire goes high. The processor wakes. Its switch is still off, so it does one line of its own. Switch on. And now the call gets through."
+ ],
+ [
+  "l04",
+  "The visitor. Four registers onto the stack. Which key? Thirty-six. And the keyboard is free again. Into the ring. Move the mark. Four registers back. Return."
+ ],
+ [
+  "l05",
+  "The tally picks up where it was, and looks at the ring. Take out, four. Put in, eight. Different. So there's something on the second shelf."
+ ],
+ [
+  "l06",
+  "It switches the calls on, so the next key can come. It takes thirty-six from the shelf, and moves its mark. Eight and eight. The ring is empty again."
+ ],
+ [
+  "l07",
+  "Thirty-six is a key, not a number. So look it up. The table begins at hex one, zero, two, eight, zero. Thirty-six further on, one byte. Our new load. Fifty-five, the sign for seven."
+ ],
+ [
+  "l08",
+  "Take away forty-eight. Seven. And three and seven is ten. The total goes back to its shelf."
+ ],
+ [
+  "l09",
+  "And if it had been the key for A? The table has nothing in that place. A zero. Then the tally goes back to sleep. The key was real, the call was real, twenty-two instructions were spent. It means nothing to this program."
+ ],
+ [
+  "l10",
+  "Now the glass. Each sign has eight bytes. So the shape of the seven begins seven times eight further on than the zero. Fifty-six."
+ ],
+ [
+  "l11",
+  "First row. Hex seven E. Dark. Lit, lit, lit, lit, lit, lit. Dark. Step down a row. Hex six. Five dark, two lit, one dark. Eight rows like that. Sixty-four stores."
+ ],
+ [
+  "l12",
+  "It isn't on the glass yet. It's on the shelves. The sweep has to come round. There it is, dot by dot, row by row."
+ ],
+ [
+  "l13",
+  "Notice what we drew. The key. Not the ten. The glass says three, seven, like a strip from a till. The total is in memory. To show it, we'd have to turn ten into two signs, one and zero. We can. Film eighteen wrote that piece. We'll see the ten on the glass in the last film of all."
+ ],
+ [
+  "l14",
+  "And what if a second key comes while the first is being drawn? No finger is that fast, but suppose. The visitor comes in, in the middle of a row of dots. It puts the key in the ring, and leaves. The drawing goes on with the very next dot. When it's finished, the tally looks at the ring before it sleeps. There's another one. It draws that too."
+ ],
+ [
+  "l15",
+  "How long did it take? From the wire until the seven is drawn and the tally is back, five hundred and sixty-two instructions. Half a millionth of a second. Before that, ten thousandths for the metal to calm down. After it, up to seventeen thousandths, until the sweep came by."
+ ],
+ [
+  "l16",
+  "So most of what you feel as quick is waiting. And in between, the tally is asleep again. Of the four hundred thousand ticks since we switched on, it slept three quarters."
+ ],
+ [
+  "l17",
+  "What about a number with two signs? Type two, then five. Our tally adds a two, and then a five. Seven. We meant twenty-five. The machine isn't wrong. Nobody told it that signs can belong together. For that, keep what you have, take it ten times, and add the next one. Two, times ten, plus five."
+ ],
+ [
+  "l18",
+  "And if we pull the plug now? The ten is gone. The ring is gone, and the dots. On the drive, the tally's file is as it was, and doesn't know that a seven was ever pressed. Switch on again, and the total is zero."
+ ],
+ [
+  "l19",
+  "And on your own computer? The keyboard has no wire of its own into the processor. A USB keyboard speaks only when it's asked. The computer asks, at a steady beat that the keyboard has told it. But not the processor. A circuit does the asking, and calls only when there's an answer."
+ ],
+ [
+  "l20",
+  "Back to our machine. There's one place where we cheated, and we've done it all along. Every instruction was fetched from memory. Every load came back in the same tick. As if memory answered at once. We drew it like that, in film fourteen."
+ ],
+ [
+  "l21",
+  "Real memory, the large kind, takes about a hundred billionths of a second. That's a hundred of our ticks, for one single load. So our machine would mostly stand and wait. Why doesn't yours?"
+ ]
+]
