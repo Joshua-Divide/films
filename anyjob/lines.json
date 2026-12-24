@@ -421,11 +421,11 @@
  ],
  [
   "d12",
-  "Any two read, and any one written, all in the same tick. Even the same one? Take left. It's read, one is taken away, and the answer goes back into left. Doesn't it chase itself?"
+  "Even the same one, in the same tick? Take left. Five comes out, and four goes back in. Doesn't it chase itself?"
  ],
  [
   "d13",
-  "No. That's what flip-flops are for. The old five stands at the exit during the whole tick. The four waits at the door. Only at the tick itself does it step in, and then the door is shut again."
+  "No, as in film ten. The old five stands at the exit during the whole tick. The four waits at the door, until the tick lets it in."
  ],
  [
   "d14",
