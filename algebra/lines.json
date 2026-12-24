@@ -1,486 +1,474 @@
 [
-[
-"ask",
-"Seven plus three is ten. You know that. But a wire doesn't know anything. So what would it even mean, for wires to add?"
-],
-[
-"want",
-"It means this. Four wires bring in a seven. Four more bring in a three. And on the other side, some wires must go high by themselves, in the pattern for ten."
-],
-[
-"blind",
-"Nothing in there has to understand a number. The right pattern goes in, and the right pattern has to come out."
-],
-[
-"plan",
-"That leaves us two questions. How can wires be a number at all? And which switches turn two patterns into the right third one? We'll start from nothing."
-],
-[
-"rail",
-"Here is one wire, and here is what holds it. A supply, with two ends, one volt apart. This switch joins the wire to the upper end. This one, to the lower end. And from that lower end, we count the volts. We call it ground."
-],
-[
-"pull",
-"Upper one closed, lower one open. The wire is at one volt. High. Now trade them. The wire is at zero. Low."
-],
-[
-"tenl",
-"We have ten figures, zero to nine. So why not ten voltages? Cut that volt into nine equal steps. Then a seven is a little under point eight of a volt."
-],
-[
-"noise",
-"But nothing on a chip is alone. The wire next to this one switches, and gives it a push. Say, a tenth of a volt. And now our seven reads as an eight."
-],
-[
-"noisep",
-"A push that nobody asked for is called noise. The two wires don't touch. But charge pulls and pushes across the gap between them. So when one changes, the other feels it."
-],
-[
-"twol",
-"Now use only two marks. Each one gets half of the volt to itself. The same push arrives. And it's still a one. It would take about half a volt to spoil it."
-],
-[
-"fresh",
-"And the next gate doesn't pass the wobble on. It asks, high or low, and sends out a clean one, from its own supply. So small wobbles never pile up."
-],
-[
-"tenok",
-"Ten levels isn't impossible. Some memory chips keep eight, or even sixteen, in one tiny cell. But reading them is slower, and it takes extra circuits to repair the mistakes. For a wire that changes billions of times a second, two is the safe choice."
-],
-[
-"bitp",
-"One such choice, a zero or a one, is called a bit. That's short for binary digit."
-],
-[
-"bitdiff",
-"So keep three things apart. The wire is the metal. The switch is what pulls it up, or down. And the bit is what you read there. One, or zero."
-],
-[
-"price",
-"There's a price. One wire can only say zero or one. For a bigger number, we need more wires. Just as you need more than one figure, to write ten."
-],
-[
-"heap",
-"So how does a row of marks become a number? Here's a heap. How many are there? You can't see it at a glance. So tie them up in tens. Three full tens, and four left over."
-],
-[
-"write",
-"Now write down only the counts. Three, for the tens. Four, for the ones. The place tells you how big the groups are. The digit tells you how many of them there are."
-],
-[
-"digit",
-"Three words, then, that are easy to mix up. This is a digit. One mark. This is what it's worth, in its place. Thirty. And this is the number. All the things together."
-],
-[
-"hund",
-"When you have ten tens, tie those together too. A hundred. And ten hundreds make a thousand. So every place is worth ten of the one on its right."
-],
-[
-"zero",
-"And if there are no loose tens? Three hundreds, and four ones. Something has to keep that place, or this would read as thirty-four. That's the zero's job."
-],
-[
-"placep",
-"This is called place value. The same mark is worth more, the further left it stands."
-],
-[
-"whyten",
-"But why ten? Most likely, because we have ten fingers. Nothing in the idea needs a ten. And a wire has only two marks. So let's tie up in twos."
-],
-[
-"twos",
-"Here are thirteen. Make pairs. Six pairs, and one left over. Now pair the pairs. Three fours, and no pair left over. Pair those too. One eight, and one four left over."
-],
-[
-"twor",
-"Write down what's left. One eight. One four. No pair. One single. One, one, zero, one. That's thirteen, in two marks."
-],
-[
-"twow",
-"So here, the places are worth eight, four, two, and one. Each is worth double the next, because each group is two of the last. And you never need a digit above one. Two of anything already make a bigger group."
-],
-[
-"binp",
-"Writing a number like this is called binary. From a Latin word, for two at a time."
-],
-[
-"tent",
-"So watch out for these two marks. One, zero. If we tie in tens, that's one ten, and nothing more. If we tie in twos, it's one pair, and nothing more. They look the same. So when it matters, we'll hang a sign on it."
-],
-[
-"count",
-"Now count. Zero. One. And two? The last tile is full. So it goes back to zero, and the next one turns to one. One, zero."
-],
-[
-"countb",
-"Three. One, one. And four? Both are full. So both go back, and the third one turns. One, zero, zero."
-],
-[
-"wave",
-"And so it goes on. The last tile turns at every step. The next, at every second step. Then every fourth. Then every eighth. Four tiles reach fifteen. Not sixteen, because zero needs a pattern too."
-],
-[
-"back",
-"Reading one is easy. Zero, one, one, one. No eight. But a four, and a two, and a one. Seven."
-],
-[
-"to",
-"And the other way? Take two hundred and one. What's the biggest place that fits? A hundred and twenty-eight. Seventy-three left. Sixty-four fits. Nine left. Thirty-two is too big. Sixteen is too big. Eight fits. One left. And one."
-],
-[
-"bytep",
-"Eight bits together are called a byte. It holds any number, from zero to two hundred and fifty-five."
-],
-[
-"far",
-"How far do more wires take us? Say you count one number every second. Eight wires are used up after about four minutes. Sixteen wires last eighteen hours. Thirty-two wires last a hundred and thirty-six years."
-],
-[
-"farb",
-"And sixty-four? About five hundred and eighty-five billion years. That's more than forty times the age of the universe. Because we didn't just double the count. Every single wire doubles it."
-],
-[
-"tens",
-"Now add. Twenty-seven, and fifteen. First, the loose ones. Seven and five. Twelve. But ten of those are a full group. So tie them up, and move them over to the tens. Two stay."
-],
-[
-"tensb",
-"Now the tens. Two, and one, and the one that just arrived. Four. Forty-two."
-],
-[
-"carryp",
-"That move is called a carry. A full group goes one place to the left. Nothing is lost. Ten ones have become one ten."
-],
-[
-"cdig",
-"So every column gives you two things. The digit stays here, and is part of the answer. The carry leaves, and is part of the next column's work."
-],
-[
-"pair2",
-"In twos, a group is full much sooner. One and one. That's already a pair. So zero stays, and a one moves on."
-],
-[
-"foursum",
-"And that leaves very little to learn. At school, you learned a hundred little sums by heart. Here there are four. Zero and zero is zero. One and zero, one. Zero and one, one. And one and one is one, zero."
-],
-[
-"hand",
-"Try a whole one. Seven, and three. One and one. Zero stays, and one moves on. One, one, and the one that came. That's three. One stays, and one moves on. One, zero, and the one that came. Two. Zero stays, and one moves on. And here, only the carry. One."
-],
-[
-"ten2",
-"One, zero, one, zero. An eight, and a two. It doesn't look like the ten we write. But it's the same number of things."
-],
-[
-"plusw",
-"One warning, about that sign. In the last films, plus stood between switches, and it meant or. Is there any road? One or one, yes. So the answer is one. Here it stands between numbers, and it means adding. How many together? Two. That's one, zero."
-],
-[
-"list",
-"So now, the switches. A first idea. Write down every possible input, with its answer beside it. Then build that whole list out of switches."
-],
-[
-"huge",
-"For eight wires, the list has two hundred and fifty-six rows. That's possible. But inside a computer, a number is often sixty-four wires wide. Add two of those, and the list has more rows than there are atoms in all the people alive."
-],
-[
-"paper",
-"But you just added by hand, and you never made a list like that. You looked at one column. Then the next. And every column followed the same rule. So we build one column, and make copies."
-],
-[
-"job",
-"Start at the right end. Two wires come in. X, from the first number. Y, from the second. And two wires go out. S, for sum. That's the digit that stays. And C, for the carry that moves on."
-],
-[
-"tab",
-"Here are the four cases again, as a table. Each answer is a wire of its own. So each one needs its own circuit. S first."
-],
-[
-"how",
-"So how does a table become a circuit? Row by row. Where S is zero, we need no road at all. So look only at the rows that say one. There are two of them."
-],
-[
-"rone",
-"Take this one. X is one, and Y is zero. Here's a battery, and a lamp, with a gap between them. We want a road that closes in this case, and in no other. X is high. So put in a switch that drops into its gap when X is high."
-],
-[
-"ronet",
-"Is that enough? Try one, one. It closes there as well. But in that row, S should be zero. Nobody told this road about Y."
-],
-[
-"roneb",
-"It must also insist that Y is low. That takes the other kind of switch. Not Y. It rests in its gap, and it lifts out when Y goes high. Put it in a row with X, and the current has to cross both."
-],
-[
-"ronec",
-"Now try all four. Dark. Light. Dark. Dark. So this road belongs to its own row, and to no other. X, not Y."
-],
-[
-"rtwo",
-"Now the second row. X is zero, and Y is one. So X gets the kind that rests closed. And Y gets the kind that rests open. Not X, Y."
-],
-[
-"join",
-"Two rows, two roads. Put them side by side, between the same battery and the same lamp. If either road closes, S is one. And side by side is the plus that means or."
-],
-[
-"sopp",
-"It works for every table. One road for each row that says one. In that road, one switch for every letter. And a bar, wherever the row has a zero. Books call it a sum of products."
-],
-[
-"xor",
-"And you've met this one before. It says one when the two are different. It's the exclusive or. Each road is an AND. Side by side is an OR. And one shape, with a double back, stands for all of it."
-],
-[
-"carry1",
-"Now C. Only one of its rows says one. X and Y, both high. So there's one road, with two switches. X Y. And that's an AND."
-],
-[
-"halfp",
-"Put the two together, on the same two wires, and you have a half adder. S says what stays. C says what moves on."
-],
-[
-"third",
-"But look at the next column. A one. A one. And the carry, from the column before. Three wires come in, and we've only built room for two. That's why it's only half."
-],
-[
-"zed",
-"So give the column a third wire. Z. X and Y come from the two numbers. Z comes from the neighbour on the right. It's the neighbour's C, under a new name."
-],
-[
-"cases",
-"Three wires, each one low or high. That gives eight cases, and there are no others. For each case, just count the ones."
-],
-[
-"count3",
-"None. Nothing stays, nothing moves on. One. One stays. Two. Zero stays, and one moves on. Three. One stays, and one moves on."
-],
-[
-"max",
-"Could it ever be more? No. Three ones at most, and three is one, one. So two wires going out are always enough."
-],
-[
-"recip",
-"Then the same method. C first. It says one in four rows. So, four roads. Zero, one, one. Not X, Y, Z. One, zero, one. X, not Y, Z."
-],
-[
-"recipb",
-"One, one, zero. X, Y, not Z. And one, one, one. X, Y, Z. Side by side, between one battery and one lamp. And it's right in all eight cases."
-],
-[
-"bill",
-"Twelve switches. But on a chip, each of those is two transistors. One pulls the output low, and its mirror pulls it high. That's twenty-four. Two more, to turn the answer the right way up. And six, for the three letters with a bar. Thirty-two transistors, for one carry."
-],
-[
-"slow",
-"And every one of them has a plate that must be filled with charge, each time its wire changes. More plates, more waiting. So let's make it smaller. The laws tell us how, without breaking the table."
-],
-[
-"hunt",
-"What do we hunt for? Two roads that are the same, except for one bar. The first, and the last. Both need Y and Z. Only X is different. Two like that can melt into one."
-],
-[
-"stuck",
-"But the second road fits the last one too. And so does the third. All three need it, and there's only one."
-],
-[
-"copy",
-"So copy it. X plus X is X, and that's true for a whole road as well. The same road again, beside itself, changes nothing. So take it three times."
-],
-[
-"climb",
-"That's eighteen switches. It got worse. But now everyone has a partner."
-],
-[
-"melta",
-"First pair. Share out Y and Z. That leaves not X, plus X. One of those is always closed. So together, they're a plain wire. It's gone."
-],
-[
-"meltb",
-"Second pair. Share out X and Z. Not Y, plus Y. Gone."
-],
-[
-"meltc",
-"Third pair. Share out X and Y. Not Z, plus Z. Gone."
-],
-[
-"sense",
-"And that makes sense. If X and Y are both high, there's a carry, whatever Z is doing. So asking about Z was a waste. Any two of the three are enough."
-],
-[
-"five",
-"Six switches. And Z stands in two of the roads. Share it out. Z, then X or Y. And beside it, X then Y. Five."
-],
-[
-"check",
-"Is it still the same table? There are only eight cases. Run them through both."
-],
-[
-"saved",
-"No bars are left, so those three inverters are gone. Five switches, five mirrors, and two to turn it over. Thirty-two transistors became twelve."
-],
-[
-"stays",
-"Now S. It says one when there's one high wire, or three. Four rows again, so twelve switches. Can any two of them melt?"
-],
-[
-"nopair",
-"No. Any two of these rows differ in two places. And there's a reason. Change any one wire, and S always flips. So there's never a wire you may leave out."
-],
-[
-"flip",
-"Always flips. We know a gate that does that. Exclusive or. X with Y. Then the result, with Z. One high wire flips it on. A second flips it back. A third, and it's on again."
-],
-[
-"gates",
-"So here's the whole column, in gates. X and Y go into a half adder. Its S goes into a second one, together with Z. And what comes out there is our digit."
-],
-[
-"orc",
-"That gives us two carries. Can both be one? If the first pair made a carry, its digit is zero. And zero and Z can't make another. So it's one at most, and an OR can join them."
-],
-[
-"fullp",
-"This is the full adder. Three wires come in, and it counts how many are high. The answer goes out on two wires. C is worth two. S is worth one."
-],
-[
-"hvf",
-"So a half adder takes two, and counts to two. A full adder takes three, and counts to three. The first column could be a half. All the others must be full."
-],
-[
-"gbill",
-"What does it cost? Twelve transistors for each exclusive or. Six for each AND, and six for the OR. Forty-two. But we already have a carry for twelve. So let's see how chips have really built this."
-],
-[
-"supply",
-"Set it up slowly. First, the supply. One volt along the top. Ground along the bottom. Whatever comes out has to be joined to one of these two."
-],
-[
-"morph",
-"Now, our switch. It was a gap in a wire, with a piece that drops in. In a transistor, the gap is still there. But the piece is a channel, and a plate beside the gap calls it. X high, it conducts. That's n-MOS. With a ring, it's the other kind. It conducts while X is low. p-MOS."
-],
-[
-"low",
-"So here are our five switches, standing up, between this wire and ground. Z, then X or Y. And beside it, X then Y. When there's a carry, they pull the wire low."
-],
-[
-"up",
-"And when there's no carry, something must pull it high. That's the mirror. If two wires aren't high, then at least two are low. So it's the same drawing again, with p-MOS. Any two of the three, but counting zeros."
-],
-[
-"notc",
-"So this wire says the opposite. High, when there's no carry. Not C. An inverter turns it over. And out comes C. Ten transistors, and two."
-],
-[
-"sone",
-"Now S. When is it one? When something is high, and there's no carry. Or, when all three are high. And not C is lying right here, already made."
-],
-[
-"sfour",
-"So below, X or Y or Z, and then a switch that not C works. Beside it, X, Y, Z, in a row. Seven. Seven mirrors above. And an inverter, that gives us S."
-],
-[
-"total",
-"Twelve, and sixteen. Twenty-eight transistors, for one column. It's a real design, called the mirror adder."
-],
-[
-"runit",
-"Run it once. One, one, zero. X then Y conducts, and this wire goes low. So C is one. And not C is low now, so this road is cut. S stays zero. One, zero. That's two."
-],
-[
-"lid",
-"Now close the lid. Three wires in. Two wires out. One volt and ground are still behind it. We just stop drawing them."
-],
-[
-"line",
-"We have a column. Now make four. The C of each one is the Z of the next. The first has nothing before it, so its Z is joined to ground."
-],
-[
-"load",
-"Now put in a seven. And a three."
-],
-[
-"run",
-"And the columns do what your hand did. Zero stays, one moves on. One stays, one moves on. Zero stays, one moves on. One stays."
-],
-[
-"result",
-"One, zero, one, zero. An eight, and a two. Ten."
-],
-[
-"allsums",
-"And not only this one. Two numbers on four wires make two hundred and fifty-six different sums. For this film, a computer tried every one of them. They were all right, as long as you count the last carry too."
-],
-[
-"atonce",
-"But I told that too neatly. No column waits for its turn. All four start at the same moment, with whatever is on their wires."
-],
-[
-"whyt",
-"And none of them is instant. To change a wire, charge has to flow onto it, or off it. And it flows through a transistor, which resists. So it takes a moment, before the next gate can notice."
-],
-[
-"early",
-"So run it again, and call the time one column needs a step. After one step, no column has heard about its neighbour's carry. The wires say four. After two steps, they say two. After three, ten."
-],
-[
-"clean",
-"If you looked too early, you got a wrong number, and it looked just as good as a right one. Real columns don't move in such neat steps, but the danger is the same."
-],
-[
-"ripplep",
-"The carry runs along from column to column, like tiles turning over in a row. So this is called a ripple-carry adder."
-],
-[
-"worst",
-"What's the slowest case? A carry that has to cross every column. Fifteen, plus one. It says fourteen. Then twelve. Then eight. Then zero."
-],
-[
-"critp",
-"That road is called the critical path. In at the first column, through every carry, and out at the last. No other road through here takes longer. So this one decides when the answer is safe to use."
-],
-[
-"sixty",
-"How long is that? Say one column needs ten trillionths of a second. In that time, light travels three millimetres. Sixty-four columns need six hundred and forty. But a laptop chip takes a step every two hundred and fifty. So this adder comes too late."
-],
-[
-"ahead",
-"So fast adders spend extra switches. For a whole group of columns, they work out at once whether a carry will come through. And then it can jump, group by group. Fewest switches isn't always fastest."
-],
-[
-"over",
-"But wait. Fifteen and one is zero? Look at the left end. A carry did come out. It's worth sixteen. But the answer has only four wires. So the sixteen drops off the end, and zero is what's left."
-],
-[
-"fifth",
-"Give it a fifth wire, and the answer is right. One, zero, zero, zero, zero. Sixteen."
-],
-[
-"overp",
-"When the right answer needs more wires than there are, that's called an overflow. The count goes past its last number, and starts again from zero."
-],
-[
-"broken",
-"It isn't a broken circuit. In a broken one, a column gives a wrong digit. Here, every digit is right. The last carry just has no place to go."
-],
-[
-"gps",
-"And it happens. The oldest GPS signal numbers the weeks with ten bits. That's enough for one thousand and twenty-four weeks. In April twenty nineteen, the count went back to zero. And some old receivers showed a date almost twenty years in the past."
-],
-[
-"flag",
-"So many chips don't throw that last carry away. They keep it, on a wire of its own. Then a program can look. Did it fit, or didn't it?"
-],
-[
-"end",
-"Seven plus three. No part of this knows what a seven is. Each column only has roads, that close for the right rows."
-],
-[
-"always",
-"And it never stops. Whatever is on those wires, it adds, whether anyone asked or not. Beside it, on the same wires, another circuit compares the two numbers. Another one ANDs them."
-],
-[
-"next",
-"They all answer at once. But only one answer may go on. So who chooses?"
-]
+ [
+  "ask",
+  "Seven plus three is ten. You know that. But a wire doesn't know anything. So what would it even mean, for wires to add?"
+ ],
+ [
+  "want",
+  "It means this. Four wires bring in a seven. Four more bring in a three. And on the other side, some wires must go high by themselves, in the pattern for ten."
+ ],
+ [
+  "blind",
+  "Nothing in there has to understand a number. The right pattern goes in, and the right pattern has to come out."
+ ],
+ [
+  "plan",
+  "That leaves us two questions. How can wires be a number at all? And which switches turn two patterns into the right third one? We'll start from nothing."
+ ],
+ [
+  "rail",
+  "Here is one wire, and here is what holds it. A supply, with two ends, one volt apart. This switch joins the wire to the upper end. This one, to the lower end. And from that lower end, we count the volts. We call it ground."
+ ],
+ [
+  "pull",
+  "Upper one closed, lower one open. The wire is at one volt. High. Now trade them. The wire is at zero. Low."
+ ],
+ [
+  "tenl",
+  "We have ten figures, zero to nine. So why not ten voltages? Cut that volt into nine equal steps. Then a seven is a little under point eight of a volt."
+ ],
+ [
+  "noise",
+  "But nothing on a chip is alone. The wire next to this one switches, and gives it a push. Say, a tenth of a volt. And now our seven reads as an eight."
+ ],
+ [
+  "noisep",
+  "A push that nobody asked for is called noise. The two wires don't touch. But charge pulls and pushes across the gap between them. So when one changes, the other feels it."
+ ],
+ [
+  "twol",
+  "Now use only two marks. Each one gets half of the volt to itself. The same push arrives. And it's still a one. It would take about half a volt to spoil it."
+ ],
+ [
+  "fresh",
+  "And the next gate doesn't pass the wobble on. It asks, high or low, and sends out a clean one, from its own supply. So small wobbles never pile up."
+ ],
+ [
+  "tenok",
+  "Ten levels isn't impossible. Some memory chips keep eight, or even sixteen, in one tiny cell. But reading them is slower, and it takes extra circuits to repair the mistakes. For a wire that changes billions of times a second, two is the safe choice."
+ ],
+ [
+  "bitp",
+  "One such choice, a zero or a one, is called a bit. That's short for binary digit."
+ ],
+ [
+  "bitdiff",
+  "So keep three things apart. The wire is the metal. The switch is what pulls it up, or down. And the bit is what you read there. One, or zero."
+ ],
+ [
+  "price",
+  "There's a price. One wire can only say zero or one. For a bigger number, we need more wires. Just as you need more than one figure, to write ten."
+ ],
+ [
+  "heap",
+  "So how does a row of marks become a number? Here's a heap. How many are there? You can't see it at a glance. So tie them up in tens. Three full tens, and four left over."
+ ],
+ [
+  "write",
+  "Now write down only the counts. Three, for the tens. Four, for the ones. The place tells you how big the groups are. The digit tells you how many of them there are."
+ ],
+ [
+  "digit",
+  "Three words, then, that are easy to mix up. This is a digit. One mark. This is what it's worth, in its place. Thirty. And this is the number. All the things together."
+ ],
+ [
+  "hund",
+  "When you have ten tens, tie those together too. A hundred. And ten hundreds make a thousand. So every place is worth ten of the one on its right."
+ ],
+ [
+  "zero",
+  "And if there are no loose tens? Three hundreds, and four ones. Something has to keep that place, or this would read as thirty-four. That's the zero's job."
+ ],
+ [
+  "placep",
+  "This is called place value. The same mark is worth more, the further left it stands."
+ ],
+ [
+  "whyten",
+  "But why ten? Most likely, because we have ten fingers. Nothing in the idea needs a ten. And a wire has only two marks. So let's tie up in twos."
+ ],
+ [
+  "twos",
+  "Here are thirteen. Make pairs. Six pairs, and one left over. Now pair the pairs. Three fours, and no pair left over. Pair those too. One eight, and one four left over."
+ ],
+ [
+  "twor",
+  "Write down what's left. One eight. One four. No pair. One single. One, one, zero, one. That's thirteen, in two marks."
+ ],
+ [
+  "twow",
+  "So here, the places are worth eight, four, two, and one. Each is worth double the next, because each group is two of the last. And you never need a digit above one. Two of anything already make a bigger group."
+ ],
+ [
+  "binp",
+  "Writing a number like this is called binary. From a Latin word, for two at a time."
+ ],
+ [
+  "tent",
+  "So watch out for these two marks. One, zero. If we tie in tens, that's one ten, and nothing more. If we tie in twos, it's one pair, and nothing more. They look the same. So when it matters, we'll hang a sign on it."
+ ],
+ [
+  "count",
+  "Now count. Zero. One. And two? The last tile is full. So it goes back to zero, and the next one turns to one. One, zero."
+ ],
+ [
+  "countb",
+  "Three. One, one. And four? Both are full. So both go back, and the third one turns. One, zero, zero."
+ ],
+ [
+  "wave",
+  "And so it goes on. The last tile turns at every step. The next, at every second step. Then every fourth. Then every eighth. Four tiles reach fifteen. Not sixteen, because zero needs a pattern too."
+ ],
+ [
+  "back",
+  "Reading one is easy. Zero, one, one, one. No eight. But a four, and a two, and a one. Seven."
+ ],
+ [
+  "to",
+  "And the other way? Take two hundred and one. What's the biggest place that fits? A hundred and twenty-eight. Seventy-three left. Sixty-four fits. Nine left. Thirty-two is too big. Sixteen is too big. Eight fits. One left. And one."
+ ],
+ [
+  "bytep",
+  "Eight bits together are called a byte. It holds any number, from zero to two hundred and fifty-five."
+ ],
+ [
+  "far",
+  "How far do more wires take us? Say you count one number every second. Eight wires are used up after about four minutes. Sixteen wires last eighteen hours. Thirty-two wires last a hundred and thirty-six years."
+ ],
+ [
+  "farb",
+  "And sixty-four? About five hundred and eighty-five billion years. That's more than forty times the age of the universe. Because we didn't just double the count. Every single wire doubles it."
+ ],
+ [
+  "tens",
+  "Now add. Twenty-seven, and fifteen. First, the loose ones. Seven and five. Twelve. But ten of those are a full group. So tie them up, and move them over to the tens. Two stay."
+ ],
+ [
+  "tensb",
+  "Now the tens. Two, and one, and the one that just arrived. Four. Forty-two."
+ ],
+ [
+  "carryp",
+  "That move is called a carry. A full group goes one place to the left. Nothing is lost. Ten ones have become one ten."
+ ],
+ [
+  "cdig",
+  "So every column gives you two things. The digit stays here, and is part of the answer. The carry leaves, and is part of the next column's work."
+ ],
+ [
+  "pair2",
+  "In twos, a group is full much sooner. One and one. That's already a pair. So zero stays, and a one moves on."
+ ],
+ [
+  "foursum",
+  "And that leaves very little to learn. At school, you learned a hundred little sums by heart. Here there are four. Zero and zero is zero. One and zero, one. Zero and one, one. And one and one is one, zero."
+ ],
+ [
+  "hand",
+  "Try a whole one. Seven, and three. One and one. Zero stays, and one moves on. One, one, and the one that came. That's three. One stays, and one moves on. One, zero, and the one that came. Two. Zero stays, and one moves on. And here, only the carry. One."
+ ],
+ [
+  "ten2",
+  "One, zero, one, zero. An eight, and a two. It doesn't look like the ten we write. But it's the same number of things."
+ ],
+ [
+  "plusw",
+  "One warning, about that sign. In the last films, plus stood between switches, and it meant or. Is there any road? One or one, yes. So the answer is one. Here it stands between numbers, and it means adding. How many together? Two. That's one, zero."
+ ],
+ [
+  "list",
+  "So now, the switches. A first idea. Write down every possible input, with its answer beside it. Then build that whole list out of switches."
+ ],
+ [
+  "huge",
+  "For eight wires, the list has two hundred and fifty-six rows. That's possible. But inside a computer, a number is often sixty-four wires wide. Add two of those, and the list has more rows than there are atoms in all the people alive."
+ ],
+ [
+  "paper",
+  "But you just added by hand, and you never made a list like that. You looked at one column. Then the next. And every column followed the same rule. So we build one column, and make copies."
+ ],
+ [
+  "job",
+  "Start at the right end. Two wires come in. X, from the first number. Y, from the second. And two wires go out. S, for sum. That's the digit that stays. And C, for the carry that moves on."
+ ],
+ [
+  "tab",
+  "Here are the four cases again, as a table. Each answer is a wire of its own. So each one needs its own circuit. S first."
+ ],
+ [
+  "how",
+  "So how does a table become a circuit? Film four did it row by row. Where S is zero, we need no road at all. So look only at the rows that say one. There are two of them."
+ ],
+ [
+  "rone",
+  "Take this one. X is one, and Y is zero. A switch for X alone isn't enough, because it closes at one, one as well. So Y goes in the same road, as the kind that rests closed, and lifts out when Y is high. X, not Y."
+ ],
+ [
+  "rtwo",
+  "Now the second row. X is zero, and Y is one. So X gets the kind that rests closed. And Y gets the kind that rests open. Not X, Y."
+ ],
+ [
+  "join",
+  "Two rows, two roads. Put them side by side, between the same battery and the same lamp. If either road closes, S is one. And side by side is the plus that means or."
+ ],
+ [
+  "sopp",
+  "It works for every table. One road for each row that says one. In that road, one switch for every letter. And a bar, wherever the row has a zero. Books call it a sum of products."
+ ],
+ [
+  "xor",
+  "And you know this one. It says one when the two are different. It's film four's exclusive or."
+ ],
+ [
+  "carry1",
+  "Now C. Only one of its rows says one. X and Y, both high. So there's one road, with two switches. X Y. And that's an AND."
+ ],
+ [
+  "halfp",
+  "Put the two together, on the same two wires, and you have a half adder. S says what stays. C says what moves on."
+ ],
+ [
+  "third",
+  "But look at the next column. A one. A one. And the carry, from the column before. Three wires come in, and we've only built room for two. That's why it's only half."
+ ],
+ [
+  "zed",
+  "So give the column a third wire. Z. X and Y come from the two numbers. Z comes from the neighbour on the right. It's the neighbour's C, under a new name."
+ ],
+ [
+  "cases",
+  "Three wires, each one low or high. That gives eight cases, and there are no others. For each case, just count the ones."
+ ],
+ [
+  "count3",
+  "None. Nothing stays, nothing moves on. One. One stays. Two. Zero stays, and one moves on. Three. One stays, and one moves on."
+ ],
+ [
+  "max",
+  "Could it ever be more? No. Three ones at most, and three is one, one. So two wires going out are always enough."
+ ],
+ [
+  "recip",
+  "Then the same method. C first. It says one in four rows. So, four roads. Zero, one, one. Not X, Y, Z. One, zero, one. X, not Y, Z."
+ ],
+ [
+  "recipb",
+  "One, one, zero. X, Y, not Z. And one, one, one. X, Y, Z. Side by side, between one battery and one lamp. And it's right in all eight cases."
+ ],
+ [
+  "bill",
+  "Twelve switches. But on a chip, each of those is two transistors. One pulls the output low, and its mirror pulls it high. That's twenty-four. Two more, to turn the answer the right way up. And six, for the three letters with a bar. Thirty-two transistors, for one carry."
+ ],
+ [
+  "slow",
+  "And every one of them has a plate that must be filled with charge, each time its wire changes. More plates, more waiting. So let's make it smaller. The laws tell us how, without breaking the table."
+ ],
+ [
+  "hunt",
+  "What do we hunt for? Two roads that are the same, except for one bar. The first, and the last. Both need Y and Z. Only X is different. Two like that can melt into one."
+ ],
+ [
+  "stuck",
+  "But the second road fits the last one too. And so does the third. All three need it, and there's only one."
+ ],
+ [
+  "copy",
+  "So copy it. X plus X is X, and that's true for a whole road as well. The same road again, beside itself, changes nothing. So take it three times."
+ ],
+ [
+  "climb",
+  "That's eighteen switches. It got worse. But now everyone has a partner."
+ ],
+ [
+  "melta",
+  "First pair. Share out Y and Z. That leaves not X, plus X. One of those is always closed. So together, they're a plain wire. It's gone."
+ ],
+ [
+  "meltb",
+  "Second pair. Share out X and Z. Not Y, plus Y. Gone."
+ ],
+ [
+  "meltc",
+  "Third pair. Share out X and Y. Not Z, plus Z. Gone."
+ ],
+ [
+  "sense",
+  "And that makes sense. If X and Y are both high, there's a carry, whatever Z is doing. So asking about Z was a waste. Any two of the three are enough."
+ ],
+ [
+  "five",
+  "Six switches. And Z stands in two of the roads. Share it out. Z, then X or Y. And beside it, X then Y. Five."
+ ],
+ [
+  "check",
+  "Is it still the same table? There are only eight cases. Run them through both."
+ ],
+ [
+  "saved",
+  "No bars are left, so those three inverters are gone. Five switches, five mirrors, and two to turn it over. Thirty-two transistors became twelve."
+ ],
+ [
+  "stays",
+  "Now S. It says one when there's one high wire, or three. Four rows again, so twelve switches. Can any two of them melt?"
+ ],
+ [
+  "nopair",
+  "No. Any two of these rows differ in two places. And there's a reason. Change any one wire, and S always flips. So there's never a wire you may leave out."
+ ],
+ [
+  "flip",
+  "Always flips. We know a gate that does that. Exclusive or. X with Y. Then the result, with Z. One high wire flips it on. A second flips it back. A third, and it's on again."
+ ],
+ [
+  "gates",
+  "So here's the whole column, in gates. X and Y go into a half adder. Its S goes into a second one, together with Z. And what comes out there is our digit."
+ ],
+ [
+  "orc",
+  "That gives us two carries. Can both be one? If the first pair made a carry, its digit is zero. And zero and Z can't make another. So it's one at most, and an OR can join them."
+ ],
+ [
+  "fullp",
+  "This is the full adder. Three wires come in, and it counts how many are high. The answer goes out on two wires. C is worth two. S is worth one."
+ ],
+ [
+  "hvf",
+  "So a half adder takes two, and counts to two. A full adder takes three, and counts to three. The first column could be a half. All the others must be full."
+ ],
+ [
+  "gbill",
+  "What does it cost? Twelve transistors for each exclusive or. Six for each AND, and six for the OR. Forty-two. But we already have a carry for twelve. So let's see how chips have really built this."
+ ],
+ [
+  "supply",
+  "Set it up slowly. First, the supply. One volt along the top. Ground along the bottom. Whatever comes out has to be joined to one of these two."
+ ],
+ [
+  "morph",
+  "Now, our switch. In film two's transistor, the piece is a channel, and a plate beside the gap calls it. X high, it conducts. That's n-MOS. With a ring, it's the other kind. It conducts while X is low. p-MOS."
+ ],
+ [
+  "low",
+  "So here are our five switches, standing up, between this wire and ground. Z, then X or Y. And beside it, X then Y. When there's a carry, they pull the wire low."
+ ],
+ [
+  "up",
+  "And when there's no carry, something must pull it high. That's the mirror. If two wires aren't high, then at least two are low. So it's the same drawing again, with p-MOS. Any two of the three, but counting zeros."
+ ],
+ [
+  "notc",
+  "So this wire says the opposite. High, when there's no carry. Not C. An inverter turns it over. And out comes C. Ten transistors, and two."
+ ],
+ [
+  "sone",
+  "Now S. When is it one? When something is high, and there's no carry. Or, when all three are high. And not C is lying right here, already made."
+ ],
+ [
+  "sfour",
+  "So below, X or Y or Z, and then a switch that not C works. Beside it, X, Y, Z, in a row. Seven. Seven mirrors above. And an inverter, that gives us S."
+ ],
+ [
+  "total",
+  "Twelve, and sixteen. Twenty-eight transistors, for one column. It's a real design, called the mirror adder."
+ ],
+ [
+  "runit",
+  "Run it once. One, one, zero. X then Y conducts, and this wire goes low. So C is one. And not C is low now, so this road is cut. S stays zero. One, zero. That's two."
+ ],
+ [
+  "lid",
+  "Now close the lid. Three wires in. Two wires out. One volt and ground are still behind it. We just stop drawing them."
+ ],
+ [
+  "line",
+  "We have a column. Now make four. The C of each one is the Z of the next. The first has nothing before it, so its Z is joined to ground."
+ ],
+ [
+  "load",
+  "Now put in a seven. And a three."
+ ],
+ [
+  "run",
+  "And the columns do what your hand did. Zero stays, one moves on. One stays, one moves on. Zero stays, one moves on. One stays."
+ ],
+ [
+  "result",
+  "One, zero, one, zero. An eight, and a two. Ten."
+ ],
+ [
+  "allsums",
+  "And not only this one. Two numbers on four wires make two hundred and fifty-six different sums. For this film, a computer tried every one of them. They were all right, as long as you count the last carry too."
+ ],
+ [
+  "atonce",
+  "But I told that too neatly. No column waits for its turn. All four start at the same moment, with whatever is on their wires."
+ ],
+ [
+  "whyt",
+  "And none of them is instant. To change a wire, charge has to flow onto it, or off it. And it flows through a transistor, which resists. So it takes a moment, before the next gate can notice."
+ ],
+ [
+  "early",
+  "So run it again, and call the time one column needs a step. After one step, no column has heard about its neighbour's carry. The wires say four. After two steps, they say two. After three, ten."
+ ],
+ [
+  "clean",
+  "If you looked too early, you got a wrong number, and it looked just as good as a right one. Real columns don't move in such neat steps, but the danger is the same."
+ ],
+ [
+  "ripplep",
+  "The carry runs along from column to column, like tiles turning over in a row. So this is called a ripple-carry adder."
+ ],
+ [
+  "worst",
+  "What's the slowest case? A carry that has to cross every column. Fifteen, plus one. It says fourteen. Then twelve. Then eight. Then zero."
+ ],
+ [
+  "critp",
+  "That road is called the critical path. In at the first column, through every carry, and out at the last. No other road through here takes longer. So this one decides when the answer is safe to use."
+ ],
+ [
+  "sixty",
+  "How long is that? Say one column needs ten trillionths of a second. In that time, light travels three millimetres. Sixty-four columns need six hundred and forty. But a laptop chip takes a step every two hundred and fifty. So this adder comes too late."
+ ],
+ [
+  "ahead",
+  "So fast adders spend extra switches. For a whole group of columns, they work out at once whether a carry will come through. And then it can jump, group by group. Fewest switches isn't always fastest."
+ ],
+ [
+  "over",
+  "But wait. Fifteen and one is zero? Look at the left end. A carry did come out. It's worth sixteen. But the answer has only four wires. So the sixteen drops off the end, and zero is what's left."
+ ],
+ [
+  "fifth",
+  "Give it a fifth wire, and the answer is right. One, zero, zero, zero, zero. Sixteen."
+ ],
+ [
+  "overp",
+  "When the right answer needs more wires than there are, that's called an overflow. The count goes past its last number, and starts again from zero."
+ ],
+ [
+  "broken",
+  "It isn't a broken circuit. In a broken one, a column gives a wrong digit. Here, every digit is right. The last carry just has no place to go."
+ ],
+ [
+  "gps",
+  "And it happens. The oldest GPS signal numbers the weeks with ten bits. That's enough for one thousand and twenty-four weeks. In April twenty nineteen, the count went back to zero. And some old receivers showed a date almost twenty years in the past."
+ ],
+ [
+  "flag",
+  "So many chips don't throw that last carry away. They keep it, on a wire of its own. Then a program can look. Did it fit, or didn't it?"
+ ],
+ [
+  "end",
+  "Seven plus three. No part of this knows what a seven is. Each column only has roads, that close for the right rows."
+ ],
+ [
+  "always",
+  "And it never stops. Whatever is on those wires, it adds, whether anyone asked or not. Beside it, on the same wires, another circuit compares the two numbers. Another one ANDs them."
+ ],
+ [
+  "next",
+  "They all answer at once. But only one answer may go on. So who chooses?"
+ ]
 ]
