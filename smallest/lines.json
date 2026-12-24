@@ -1,0 +1,806 @@
+[
+ [
+  "a01",
+  "Three, take away seven. We have wires, and there's no minus on a wire. That question is still open."
+ ],
+ [
+  "a02",
+  "And there's an older one. We once took ten switches down to four. And nobody could say if four was the bottom."
+ ],
+ [
+  "a03",
+  "Let's take the older one first. Because the circuit that takes away will be copied, one column for every wire. A switch too many in it is a switch too many sixty-four times."
+ ],
+ [
+  "a04",
+  "So we'd like to see the bottom. Not hope for it. See it."
+ ],
+ [
+  "a05",
+  "And there's a second reason. That digit on your oven has a circuit too, and it's much smaller than its table says it should be. Somebody saved switches, by betting on something. I want to know what the bet was, and what happens when it's lost."
+ ],
+ [
+  "a06",
+  "Here are the ten switches, and their table. Three wires, X, Y and Z. Eight rows. And in four of them, a one."
+ ],
+ [
+  "a07",
+  "Throw the switches away, and keep only the table. Can we get a circuit back, without being clever at all?"
+ ],
+ [
+  "a08",
+  "Yes. We've done it before. Take the first row with a one. Zero, zero, one. Not X, not Y, Z. Those three in a row conduct in this row, and in no other."
+ ],
+ [
+  "a09",
+  "The next one. Not X, Y, Z. Then X, Y, not Z. And X, Y, Z. Four rows, four roads, side by side."
+ ],
+ [
+  "a10",
+  "Three switches in each. Twelve. That always works. For any table, and nobody has to think."
+ ],
+ [
+  "a11",
+  "This way has a name. A sum of products. One product for each row with a one, and a plus between them."
+ ],
+ [
+  "a12",
+  "There's a mirror of that, and we'll need it soon. This time, look at the zeros. And don't ask, when may it conduct? Ask, when must it not?"
+ ],
+ [
+  "a13",
+  "Take one, zero, zero. I want something that's shut for exactly this row. So, a bracket. Not X, or Y, or Z."
+ ],
+ [
+  "a14",
+  "Side by side, because it should let us through in every other row. One closed switch in the bracket is enough for that."
+ ],
+ [
+  "a15",
+  "Put in the row. X is one, so not X is open. Y is zero, open. Z is zero, open. No way through. Now change any one of the three wires, and one of them closes."
+ ],
+ [
+  "a16",
+  "See how the letters have turned over? In a product, a one in the table is a plain letter. In a bracket, a one is a letter with a bar. Because the bracket has to fail there."
+ ],
+ [
+  "a17",
+  "One bracket for each zero. And now one after the other, in one long row. Each is a gate in the road, and each one knows a single row it must stop."
+ ],
+ [
+  "a18",
+  "Follow a row through it. Zero, one, one. First bracket, the Y lets us in. Second, there's a bar on the Y, but Z is one. In. Third, not X. In. Fourth, not X again. We're through, and the lamp is on."
+ ],
+ [
+  "a19",
+  "Now one, zero, zero. First bracket, X. Second, X. Third. X is one, so not X is open. Y, open. Z, open. The end. It doesn't matter what the fourth one would have said."
+ ],
+ [
+  "a20",
+  "Four brackets, three switches in each. Twelve again. Run all eight rows through both."
+ ],
+ [
+  "a21",
+  "And this side is called a product of sums. One bracket for each row with a zero, and all of them in one line."
+ ],
+ [
+  "a22",
+  "Why both? Because a table with many ones has few zeros. If there are fewer zeros, start with the zeros."
+ ],
+ [
+  "a23",
+  "Here it's a tie. Twelve switches either way. And we came from ten. How do we get down to four?"
+ ],
+ [
+  "b01",
+  "How did we get smaller before? We hunted for two roads that are the same, except for one bar. Those melt into one."
+ ],
+ [
+  "b02",
+  "So hunt in the table. Six and seven. One, one, zero. One, one, one. They differ in the last wire. Melt."
+ ],
+ [
+  "b03",
+  "One and three. Zero, zero, one. Zero, one, one. They differ in the middle wire. Melt. But look where they are. They're not even next to each other."
+ ],
+ [
+  "b04",
+  "And three and four are neighbours, and they differ in all three."
+ ],
+ [
+  "b05",
+  "So a list is a bad place to look. Standing side by side means nothing in it. With three wires you can still check every pair. With four wires, sixteen rows, you'll miss one."
+ ],
+ [
+  "b06",
+  "What if we could lay it out so that side by side does mean something? Two cells touch, whenever they differ in one wire. Then you wouldn't search. You'd see it."
+ ],
+ [
+  "b07",
+  "Let's fold the list. The upper half has X at zero. The lower half has X at one. Put them one above the other."
+ ],
+ [
+  "b08",
+  "Up and down is good already. These two differ only in X. And so do these. All four pairs."
+ ],
+ [
+  "b09",
+  "Now from left to right. Zero, zero. Zero, one. One wire changed. Good. Zero, one, to one, zero. Stop. Two wires changed."
+ ],
+ [
+  "b10",
+  "That's plain counting, and counting does that. Going from one to two, the one goes out, and the two comes on. So our pair, one and three, is torn apart."
+ ],
+ [
+  "b11",
+  "You may think, then our counting is badly made. No. It's made for adding, where every wire has a worth. Here nobody adds. We only want to see who is close to whom."
+ ],
+ [
+  "b12",
+  "So don't count. We're free to write the columns in any order we like. Swap the last two."
+ ],
+ [
+  "b13",
+  "Zero, zero. Zero, one. One, one. One, zero. Go through it again. One change. One change. One change."
+ ],
+ [
+  "b14",
+  "Do you have to learn that order by heart? No, you can grow it. Begin with one wire. Zero, one. Now hold a mirror under it. One, zero."
+ ],
+ [
+  "b15",
+  "Put a zero in front of the upper half, and a one in front of the lower half. Zero, zero. Zero, one. One, one. One, zero. There it is."
+ ],
+ [
+  "b16",
+  "Why does that work? Inside each half, only one wire changed before, and it still does. And at the mirror, the two halves show the same thing. Only the new wire differs."
+ ],
+ [
+  "b17",
+  "Do it again, and you have the order for three wires. Eight patterns, and one change at every step."
+ ],
+ [
+  "b18",
+  "And from the last back to the first? One, zero, to zero, zero. One change as well. So the left edge and the right edge are neighbours too. Bend the sheet round, and they touch."
+ ],
+ [
+  "b19",
+  "Now look at our ones. Here's a pair. Here's a pair. Nobody hunted."
+ ],
+ [
+  "b20",
+  "And let's test the sheet the other way. Is there any pair that can melt, and that doesn't touch here? Every cell has three wires, so it should have three neighbours. This one. Left, right, and below. Three. This one at the edge. Right, below, and round the back. Three. Nobody is missing."
+ ],
+ [
+  "b21",
+  "There's a shape behind this. Take a cube. Three directions, for three wires. Along the first one, X changes. Along the second, Y. Along the third, Z."
+ ],
+ [
+  "b22",
+  "Eight corners, eight rows. And two corners are joined by an edge, if they differ in one wire. Now cut it open and press it flat. That's our sheet. The edges we had to cut are the ones that go round the back."
+ ],
+ [
+  "b23",
+  "This order has a name. Frank Gray wrote it down at Bell Labs in the nineteen forties, for sending voices as pulses. It's called Gray order. It isn't a new way to write numbers here. It's only the order in which we put the columns."
+ ],
+ [
+  "b24",
+  "One wire at a time is good for something else as well. If a number has to cross from one machine to another, and is caught in the middle of a change, then at most one wire is in doubt. We'll come back to that, in film fifteen."
+ ],
+ [
+  "b25",
+  "And the sheet itself. Edward Veitch drew one in nineteen fifty-two, with the columns in counting order. A year later, Maurice Karnaugh swapped two of them. That swap is the whole trick, and the sheet got his name."
+ ],
+ [
+  "b26",
+  "In books, it's called a Karnaugh map. We'll just say, the sheet. It's a table, folded, so that rows that can melt lie side by side."
+ ],
+ [
+  "c01",
+  "So what does a pair save us? Take the blue one. The upper row, so X is zero. In both cells, Z is one. But Y is zero here, and one there. Y doesn't matter. Not X, Z."
+ ],
+ [
+  "c02",
+  "And the yellow. X is one. Y is one in both. Z changes. X Y."
+ ],
+ [
+  "c03",
+  "Two patches, and every one is under ink. X Y, plus not X, Z. Four switches. That's the circuit it took us three laws to find. Here it took two glances."
+ ],
+ [
+  "c04",
+  "And could three do it? Look at this one, here, at the end. It has only one neighbour to go with. So we must have the blue pair. And this one at the other end forces the yellow pair."
+ ],
+ [
+  "c05",
+  "Two letters each. Four. There's our bottom, for products joined by a plus."
+ ],
+ [
+  "c06",
+  "One patch of two loses one letter. So what about four? Fill in some more ones. All of this row."
+ ],
+ [
+  "c07",
+  "X is one. Y does everything it can. Z does everything it can. So the patch is called X. One letter, for four cells."
+ ],
+ [
+  "c08",
+  "A square works too. These four. Y is one in all of them, and the rest runs through every case. Y."
+ ],
+ [
+  "c09",
+  "And eight cells, the whole sheet? Then no letter is left. It's always one. No switch at all, only a wire."
+ ],
+ [
+  "c10",
+  "So two cells, one letter gone. Four cells, two letters. Eight, three letters. Doubling the patch takes away one letter."
+ ],
+ [
+  "c11",
+  "And three? Three in a row, all ones. That would be handy. Try to name it. X is one. Y? One in two of them, zero in the third. Z? The same trouble."
+ ],
+ [
+  "c12",
+  "If I say X, I get the fourth cell too, and that's a zero. If I say X Y, I lose one. No product says exactly three. A letter is either asked or not asked, and each letter you stop asking doubles the patch. One, two, four, eight. There's nothing in between."
+ ],
+ [
+  "c13",
+  "But having four isn't enough. Look at these four. They touch, and yet every letter changes somewhere. If I leave out all three letters, I get eight cells. So those four don't make one patch."
+ ],
+ [
+  "c14",
+  "So on our sheet, look for rectangles. One, two or four cells each way. And remember the edges."
+ ],
+ [
+  "c15",
+  "On the cube, you see why. A corner is one cell. An edge has two. A side has four. The whole cube has eight. A cube has no part with three corners that all belong together."
+ ],
+ [
+  "c16",
+  "So three cells need two patches of two. And they overlap in the middle."
+ ],
+ [
+  "c17",
+  "Is that allowed? The middle one is taken twice. Think of the roads. In that row, both roads conduct. And with a plus, two roads are as good as one. So overlap costs nothing."
+ ],
+ [
+  "c18",
+  "Then there's never a reason to stop early. Every patch, as big as it will go. A patch that can't grow any more without swallowing a zero has a name of its own."
+ ],
+ [
+  "c19",
+  "It's called a prime implicant. Implicant, because standing in the patch implies a one. Prime, because no shorter product fits. Those are the only patches worth trying."
+ ],
+ [
+  "c20",
+  "So is that it? Always take the biggest, until everything is covered? Careful. Here's a sheet we know, without knowing it."
+ ],
+ [
+  "c21",
+  "Remember the valley? A circuit of eight switches. You couldn't pull out a single one. And yet there was one with six, behind the hill."
+ ],
+ [
+  "c22",
+  "This is its table. Six ones, and they form a ring. Zero, zero, one. Zero, one, one. Zero, one, zero. Straight down. One, one, zero. And now round the edge. One, zero, zero. One, zero, one. And back where we began."
+ ],
+ [
+  "c23",
+  "Every patch here is a pair. None can grow. And there are six of them, one for each step of the ring. All the same size. So biggest first doesn't tell you anything."
+ ],
+ [
+  "c24",
+  "Which ones do you take? Lay down four, like this. X, not Y. Not X, Y. X, not Z. Not X, Z."
+ ],
+ [
+  "c25",
+  "Every one is covered. Take any patch off, and a cell is bare. So nothing can go. That's the valley. Eight switches."
+ ],
+ [
+  "c26",
+  "Now take them all off, and go round the ring with every second step. X, not Y. Not X, Z. Y, not Z. Three patches, and each cell is covered once. Six."
+ ],
+ [
+  "c27",
+  "So let's write down every way to cover the ring, in which no patch can be left out. There are five. Three of them cost eight. Two of them cost six."
+ ],
+ [
+  "c28",
+  "That's the bottom. And now I may say so. Because on a sheet this small, I can see every patch there is, and every way to cover it."
+ ],
+ [
+  "c29",
+  "A program did it too, to be sure. It tried all the ways to choose from the six patches. Sixty-four ways. Most leave a cell bare. Nothing below six covers everything."
+ ],
+ [
+  "c30",
+  "But the bottom of what? Let's be exact. The fewest letters, when it's made of products joined by a plus. Allow another shape, and there may be a cheaper one. We'll meet that."
+ ],
+ [
+  "c31",
+  "Now four wires. Sixteen cells. The same order down the side, and along the top."
+ ],
+ [
+  "c32",
+  "Left and right edges touch. Top and bottom touch too. So which cells touch this corner over the edges?"
+ ],
+ [
+  "c33",
+  "This one, across the top. This one, down the side. And those two have a neighbour in common, here. So the four corners make one square. That's one patch of four."
+ ],
+ [
+  "c34",
+  "Let's use it on a real wish. The car that beeps. It beeps when the car is moving, and the left belt is open. Or it's moving, somebody sits on the right, and that belt is open."
+ ],
+ [
+  "c35",
+  "Fill in the cells. The car stands still, Z is zero. Those two columns are empty. Moving, and X is zero. Four ones. And one more, where the left is fastened, somebody sits there, and the right one is open."
+ ],
+ [
+  "c36",
+  "Five ones. Row by row, that's five products of four letters. Twenty switches. Now the ink. These four. They're at the top and at the bottom, but that's one square, because the edges touch. Not X, Z."
+ ],
+ [
+  "c37",
+  "And the last one takes its neighbour along. W, not Y, Z. Five switches, for a beep that needed twenty."
+ ],
+ [
+  "c38",
+  "Look what that says. Moving, and the left is open. Or, somebody there, the right one open, and moving. It's our own sentence. We put it into a table, and the sheet gave it back."
+ ],
+ [
+  "d01",
+  "Four wires. Where have we had four wires, with a list behind them? On an oven. A digit, made of seven bars."
+ ],
+ [
+  "d02",
+  "Take the bar at the upper left. When is it lit? Zero, four, five, six, eight and nine."
+ ],
+ [
+  "d03",
+  "Put it on the sheet. The wires worth eight and four go down the side. Two and one go along the top. Six ones."
+ ],
+ [
+  "d04",
+  "And the numbers ten to fifteen? The display hasn't got them. Let's be careful, and keep the bar dark. So, zeros."
+ ],
+ [
+  "d05",
+  "What do we get? Four pairs. Three letters in each. Twelve switches."
+ ],
+ [
+  "d06",
+  "But who asked for those zeros? I put them in to be careful. Our clock can say twelve. Look. A one here, and a two there. But it never asks either of those digits, on its own, to show twelve. So it makes no difference what the bar would do."
+ ],
+ [
+  "d07",
+  "Then I don't have to decide. Those cells are jokers. In a card game, a joker counts as whatever helps you. I'll mark them with a dash."
+ ],
+ [
+  "d08",
+  "If a joker makes a patch bigger, call it a one. If not, call it a zero. Nobody will ever know."
+ ],
+ [
+  "d09",
+  "How many ways are there to decide six jokers? Two, times two, six times over. Sixty-four different circuits, and all of them show the ten digits correctly. We may pick the cheapest of them. That's where the saving comes from. Not from a trick. From more to choose from."
+ ],
+ [
+  "d10",
+  "And each cell is decided once, for this one bar. The next bar has its own sheet. There, the same joker may count as the other thing."
+ ],
+ [
+  "d11",
+  "So. Eight and nine. With six jokers around them. The patch grows over the whole lower half. Eight cells. And its name is, eight. One letter."
+ ],
+ [
+  "d12",
+  "Four and five. Grow down. Four, not two. Four and six, round the edge. Grow down as well. Four, not one. And zero, with four, and eight, and a joker. The whole first column. Not two, not one."
+ ],
+ [
+  "d13",
+  "One, and two, and two, and two. Seven switches. It was twelve."
+ ],
+ [
+  "d14",
+  "Let me check one, on the digit. Five. That's four and one. Is there an eight? No. A four without a two? Yes. So it's lit, and a five has that bar. And three. Two and one. No eight, no four, and it isn't true that both are missing. Dark. Right again."
+ ],
+ [
+  "d15",
+  "Now the bar we already know, from film seven. The lower right one. Dark for a two, and for nothing else. Count the letters. Not two, or one, or four. Three single letters."
+ ],
+ [
+  "d16",
+  "Each of those patches is half the sheet. Eight cells. Without the jokers, none of them could be that big."
+ ],
+ [
+  "d17",
+  "Do it for all seven bars. Taking the ones, as we've done so far, and with ten to fifteen dark, that's seventy-three switches. With jokers, forty-two."
+ ],
+ [
+  "d18",
+  "Thirty-one switches gone. And we found no new law. We admitted that we didn't care."
+ ],
+ [
+  "d19",
+  "In books, a joker is called a don't care. It may count as a one, or as a zero. Nobody will use the answer, so neither can be wrong."
+ ],
+ [
+  "d20",
+  "Is that the same as a zero? No. A zero is a promise. In this row, the bar is dark. A joker promises nothing at all."
+ ],
+ [
+  "d21",
+  "There are two ways to come by a joker, by the way. One is this. The input never comes. The other is, it comes, but nobody looks at the answer. If the whole display is switched off, what the seven wires say doesn't matter either."
+ ],
+ [
+  "d22",
+  "But the circuit doesn't know what a joker is. It's made of switches, and every pattern does something. So what does it do, if a twelve comes after all?"
+ ],
+ [
+  "d23",
+  "Eight high. Four high. Follow the bars. Upper left. There's an eight, so it's lit. Lower left? It wants the one low. And then, either no four, or a two. The four is high, and the two is low. Dark. And the other five are lit."
+ ],
+ [
+  "d24",
+  "That's a nine. A clean, beautiful nine."
+ ],
+ [
+  "d25",
+  "And how could a twelve come? Say one wire breaks, and touches the supply. The one worth eight. Now somebody sets the oven to four minutes. Four, and eight."
+ ],
+ [
+  "d26",
+  "It shows nine. It doesn't flicker, and it doesn't go dark. It looks as good as any other nine. With the seventy-three switches, it would have gone dark, and you'd have known."
+ ],
+ [
+  "d27",
+  "So that's what we paid for those switches. When I write a dash, I'm making a promise. Either these wires will never stand like this, or, if they do, nobody will use the answer. Better be right about it."
+ ],
+ [
+  "d28",
+  "And who keeps that promise? Something in front of it. In a clock, that's a counter that goes to nine, and then back to zero. As long as that part keeps its word, this one may be small. So a joker is really an agreement between two circuits."
+ ],
+ [
+  "e01",
+  "Look at the bar at the lower left. It's lit for zero, two, six and eight. That's all."
+ ],
+ [
+  "e02",
+  "The four corners make one patch. No four, no one. And this column makes the other. Two, not one. Four switches."
+ ],
+ [
+  "e03",
+  "And now remember the mirror. We can also say when it's dark. One, three, four, five, seven, nine."
+ ],
+ [
+  "e04",
+  "Those patches are bigger. Here's half the sheet. The one is high. And here's a square. A four, and no two."
+ ],
+ [
+  "e05",
+  "And the same rules hold. One, two, four or eight cells, over the edges, with overlaps, and with jokers. Nothing on a sheet knows that a one is better than a zero. Only the last step will be different."
+ ],
+ [
+  "e06",
+  "So it's dark if there's a one, or a four without a two. Three letters. But that's the dark. We want the light."
+ ],
+ [
+  "e07",
+  "Break the bar, as De Morgan showed us. Each plus turns into a times, each times into a plus, and every letter turns over. No one. And, no four, or a two. Three switches."
+ ],
+ [
+  "e08",
+  "And they're brackets. One for each patch of zeros. The same mirror as at the beginning, only now a bracket stops a whole patch, not one row."
+ ],
+ [
+  "e09",
+  "Try a six. Four and two. No one, so the first card is closed. There's a four, so this one is open. But there's a two. Closed. Lit."
+ ],
+ [
+  "e10",
+  "Four switches, or three. The middle bar gains one as well. Seven becomes six. The other five gain nothing. So the whole digit goes from forty-two down to forty."
+ ],
+ [
+  "e11",
+  "See how. The middle bar is dark for zero, one and seven. Zero and one. No eight, no four, no two. And seven. Four, two and one. So it's lit if there's an eight, or a four, or a two. And if one of the four, the two and the one is missing. Six letters."
+ ],
+ [
+  "e12",
+  "And the one that must go dark? Give that one the same chance. Seventy-three comes down to sixty-five. So now it's sixty-five against forty. Twenty-five switches for the promise that a bad number goes dark."
+ ],
+ [
+  "e13",
+  "So is it better to take the ones, or the zeros? You can't tell from outside. Do both, and keep the cheaper. It's one more look at the same sheet."
+ ],
+ [
+  "e14",
+  "Our first circuit shows it well. Four ones, four zeros. From the zeros, it's not X or Y, times X or Z. Four letters again. A tie."
+ ],
+ [
+  "f01",
+  "Then we're done. Whatever circuit you want, draw the sheet, and read off the bottom."
+ ],
+ [
+  "f02",
+  "Take five wires. Where does the fifth one go? There's no side left. So make a second sheet, and hold it over the first. One wire says which sheet."
+ ],
+ [
+  "f03",
+  "Straight up is a neighbour now. So a patch can go through both, like a block of wood. That still works, if you've got good eyes."
+ ],
+ [
+  "f04",
+  "And every cell now has five neighbours. Four on its own sheet, and one above or below. Five wires, five ways to change one. It has to be so."
+ ],
+ [
+  "f05",
+  "Six wires, four sheets. And each sheet has two neighbours. Seven wires, eight sheets. And now I can't see anything."
+ ],
+ [
+  "f06",
+  "The sheet was never the idea. It was a way to let our eyes do the work. So take the eyes out. Go back to the list, and let something patient do it."
+ ],
+ [
+  "f07",
+  "Here are our four ones. Zero, zero, one. Zero, one, one. One, one, zero. One, one, one. Compare every row with every row. Whenever two differ in one place, write down the pair, with a dash in that place."
+ ],
+ [
+  "f08",
+  "Three pairs. And keep anything that couldn't melt. Even a single row, if it found no partner. Those are the patches we'll have to choose from."
+ ],
+ [
+  "f09",
+  "Now compare the pairs with each other, in the same way. None of them fit. So these three are all the patches there are."
+ ],
+ [
+  "f10",
+  "And here the dash is in the question. It says, don't ask about this wire. On the oven's sheet it was in the answer. Why must it be in the same place? Because zero, dash, one, and one, one, dash, didn't stop asking the same question. One forgot Y. The other forgot Z. Only two pairs that forgot the same wire can melt again."
+ ],
+ [
+  "f11",
+  "Then, who covers what? Zero, zero, one is only in this one. So that one must stay. One, one, zero is only in that one. It must stay too. And together, they have everything."
+ ],
+ [
+  "f12",
+  "Zero, dash, one. Not X, Z. One, one, dash. X Y. The four switches. And nobody looked at a picture. This is called the Quine McCluskey method, after two people who worked it out in the nineteen fifties. A program can do that."
+ ],
+ [
+  "f13",
+  "Now try it on the ring. Six rows, six pairs. But look at the grid. Every row of the table is covered by two pairs. So no pair is the only one. Nobody is forced."
+ ],
+ [
+  "f14",
+  "So the program has to try. This pair first. We can finish with six. Now try the other. Six again. But take a wrong turning a little later, and we end up with eight. It has to follow them all."
+ ],
+ [
+  "f15",
+  "So give it sixty-four wires? Count the products it might meet. Each letter can be there, or be there with a bar, or be missing. Three choices for every wire."
+ ],
+ [
+  "f16",
+  "For four wires, three times three, times three, times three. Eighty-one. For ten wires, fifty-nine thousand and forty-nine. And for sixty-four, a number with thirty-one digits."
+ ],
+ [
+  "f17",
+  "Not every circuit has that many patches. But some have far too many. And then you'd still have to choose among them, as in the ring. No computer will ever finish that list."
+ ],
+ [
+  "f18",
+  "And there's something the sheet can't see at all. Take the carry of our adder. Any two of three. On the sheet, three pairs. Six switches. That's the bottom."
+ ],
+ [
+  "f19",
+  "But we built it with five. Z, with X or Y. Or X and Y. That bracket isn't a patch. It's a second storey."
+ ],
+ [
+  "f20",
+  "The car does it too. Moving, and not X, or W and not Y. Take the Z out in front, and it's four switches, not five. No ink will ever show you that."
+ ],
+ [
+  "f21",
+  "And is the fewest switches even what we want? Two layers are quick. Each layer more is another wait. So sometimes you pay switches, to be faster. There isn't one bottom. There's one for size, and one for speed."
+ ],
+ [
+  "f22",
+  "The sheet only knows circuits of two layers. Products, and one plus. Real circuits may have ten layers. And they share. Look at these three bars. Each asks the same question. Is the four low, and the one low? We can ask it once, and give the answer to all three."
+ ],
+ [
+  "f23",
+  "So how small is the circuit in a real chip? Nobody knows how to find the bottom for something that size. The programs that design chips start with a circuit that's right. They change a corner of it, with laws, so that it stays right. If it got better, they keep it."
+ ],
+ [
+  "f24",
+  "And they stop when it's good enough. That sounds lazy. But a perfect circuit, a thousand years late, isn't much use. How such a program turns a written wish into gates is film seventeen."
+ ],
+ [
+  "g01",
+  "Is there always a patch to find? Let's look for the worst sheet there is."
+ ],
+ [
+  "g02",
+  "A one is safe from melting if all its neighbours are zeros. And that goes for every one of them. So, black, white, black, white."
+ ],
+ [
+  "g03",
+  "Eight ones, and each stands alone. Eight products, with four letters each. Thirty-two switches. In film five's way of counting, seventy-four transistors."
+ ],
+ [
+  "g04",
+  "What is this thing? Look at the cells. Zero, zero, zero, one. One wire high. Zero, one, one, one. Three high. One, one, zero, one. Three."
+ ],
+ [
+  "g05",
+  "And the zeros? None high. Two. Four. So the answer is one, if the number of high wires is odd. That's all it asks."
+ ],
+ [
+  "g06",
+  "And why does nothing melt? Melting means, here's a wire that I don't need to ask. But change any one wire, and odd turns into even. The answer flips every time. So there's never a wire you may skip."
+ ],
+ [
+  "g07",
+  "And one more like this. If you count even instead of odd, black and white change places. It's the same chessboard. Those two are the worst there are. Any other table on four wires can melt somewhere, or has fewer ones to begin with."
+ ],
+ [
+  "g08",
+  "We've seen it small. The digit in our adder's column flips with every wire. And we have a gate that does nothing but flip. Exclusive or. So take the first two wires. Then the third. Then the fourth."
+ ],
+ [
+  "g09",
+  "You may even have it at home. A light on the stairs, with a switch at the bottom, and one at the top. Either one turns it on, and either one turns it off. Whichever you touch, the light changes. That's the same table, with two wires. And in a hall with three switches, it's three."
+ ],
+ [
+  "g10",
+  "Run it. One, zero, one, one. One and zero, that's one. Then a one, back to zero. Then a one. One. Three wires were high. Odd."
+ ],
+ [
+  "g11",
+  "Three gates, twelve transistors each. Thirty-six. Half of what the best sheet could do. Because it's three layers deep, and the sheet can't think in layers."
+ ],
+ [
+  "g12",
+  "This question has a name too. Parity. Is the number of high wires odd, or even? Every single change turns the one into the other."
+ ],
+ [
+  "g13",
+  "And add a fifth wire. Twice as many products, and each one has grown a letter. Sixteen times five. Eighty switches. The chain gets one more gate."
+ ],
+ [
+  "g14",
+  "A circuit that notices any single change. That sounds useful. Send it along as a spare wire, and you can tell if something was damaged on the way. Hold on to that. We use it in film eleven."
+ ],
+ [
+  "g15",
+  "Try it. We send one, zero, one, one, and beside it the answer, odd. On the way, the third wire is hit, and turns over. One, zero, zero, one. Two high. Even. But the spare wire says odd. So something is wrong."
+ ],
+ [
+  "g16",
+  "Which wire was it? It can't say. And if two wires turn over, even stays even, and it notices nothing."
+ ],
+ [
+  "h01",
+  "Back to our four switches. X Y, plus not X, Z. We know it's the bottom now. And it's right, in all eight rows. So let's build it, and look very closely."
+ ],
+ [
+  "h02",
+  "Make Y high, and Z high. X is high too. The first road conducts. The output is one."
+ ],
+ [
+  "h03",
+  "Now drop X. We land in the cell beside it. That's a one as well. So the output is one before, and one after. Nothing happens. Right?"
+ ],
+ [
+  "h04",
+  "Let every gate take ten trillionths of a second. That's our round number. And in this drawing, whatever reaches a gate comes out ten later, even a very short dip. Now X drops, at zero."
+ ],
+ [
+  "h05",
+  "At ten, two things have happened. The first AND goes low. And the inverter has turned not X high."
+ ],
+ [
+  "h06",
+  "But the second AND only hears of it now. It needs its own ten. It goes high at twenty."
+ ],
+ [
+  "h07",
+  "So between ten and twenty, neither road conducts. And the OR passes that on, one gate later. At twenty, the output drops. At thirty, it comes back."
+ ],
+ [
+  "h08",
+  "A zero, for ten trillionths of a second. No row of the table has it. We've met this before. It was the lamp that dips, and we called the danger a hazard. The dip itself is called a glitch."
+ ],
+ [
+  "h09",
+  "It isn't a broken circuit. Every gate does exactly its job. One road is one gate longer than the other, because of the inverter. That's all."
+ ],
+ [
+  "h10",
+  "Could we make the first road slower on purpose, so they match? Suppose we could give the shorter road just ten more. They'd meet. But what if, on the next chip, that extra wait is only eight? No two gates are exactly alike, and a warm chip is slower than a cold one."
+ ],
+ [
+  "h11",
+  "And if X goes up again? The first AND goes high at ten. The second goes low at twenty. For a moment, both conduct. That does no harm."
+ ],
+ [
+  "h12",
+  "What's new is that we can see it coming. Look at the sheet. Here's the yellow patch. Here's the blue. They touch, and they don't overlap. And we stepped across the seam."
+ ],
+ [
+  "h13",
+  "Inside a patch, one road holds you all the time. Whatever wires you change in there, that road doesn't ask about them. But at a seam, one road has to let go, and another has to catch you."
+ ],
+ [
+  "h14",
+  "So print a third ink across the seam. Y Z. We threw that one out, because it was never alone. The consensus."
+ ],
+ [
+  "h15",
+  "Drop X once more. The first AND goes low. The second is late. And Y Z doesn't ask about X at all. It conducts, right through."
+ ],
+ [
+  "h16",
+  "So our four-switch circuit can give a wrong answer for a moment. We saved the very road that would have held the answer steady."
+ ],
+ [
+  "h17",
+  "And how much did that third road cost? Two more switches. In the way we counted transistors in film five, the whole circuit goes from twelve to sixteen."
+ ],
+ [
+  "h18",
+  "And did you notice what this circuit is? X picks Y, or Z. It's our chooser. And every chooser we build this way has that same gap on the sheet."
+ ],
+ [
+  "h19",
+  "Not every circuit has a bare seam. Take the car. Moving, and not X. And, W, not Y, moving. Somebody is on the right, unfastened, and the driver opens the left belt. We step from this ink into that one. But this cell already has both. One road holds until the other has long been there."
+ ],
+ [
+  "h20",
+  "There, the overlap came for free, because patches grow as big as they can. In the chooser, they can't grow any further, and still they only touch. That's why you have to look, circuit by circuit."
+ ],
+ [
+  "h21",
+  "And is it safe now? For X, yes, when nothing else moves. Try two wires at once, and a third one. Start at one, one, zero. End at zero, zero, one. Both are ones on the sheet."
+ ],
+ [
+  "h22",
+  "X drops, Y drops, and Z rises, all together. And there it is again. Down at twenty, up at thirty."
+ ],
+ [
+  "h23",
+  "No patch holds both of those cells. One that did would have to swallow zeros. So no ink can help. The third ink guards that one seam, when one wire changes. It doesn't promise more."
+ ],
+ [
+  "h24",
+  "And in a real circuit, hundreds of wires change together. Our adder is full of this. Fifteen and one said fourteen, and twelve, and eight, before it said zero."
+ ],
+ [
+  "h25",
+  "The oven's clock does it too. From seven to eight, all four wires change. Four, two and one go off, and the eight comes on. If the eight is a little late, the wires say zero, for a moment. If it's early, they say fifteen. The bars really do start to follow."
+ ],
+ [
+  "h26",
+  "And fifteen was a joker. So here, the promise is that by the time we need the answer, the counter will be showing a digit from zero to nine."
+ ],
+ [
+  "h27",
+  "You've never seen it. It's over a million times faster than your eye."
+ ],
+ [
+  "h28",
+  "So do we print a third ink over every seam in a chip? No. We couldn't. But ask who is harmed. If the output lights a lamp, nobody will ever see it. But suppose another circuit takes the answer, just here, and keeps it. Then the dip is gone, and the wrong answer is still there."
+ ],
+ [
+  "h29",
+  "The dip itself doesn't last. Every road has a length. Wait until the last input has stopped changing. From there, give even the longest road time to answer. Now it's safe to look."
+ ],
+ [
+  "h30",
+  "So there's another way out. Let it glitch, and don't look until it has settled. But then someone has to say when to look. That's a whole machine of its own, and it's film ten."
+ ],
+ [
+  "h31",
+  "First, that other question. Our digit can show seven, take away three. Four. And we know every one of its forty switches."
+ ],
+ [
+  "h32",
+  "Now turn it round. Three, take away seven. Seven bars, four wires, and there's no minus on a wire."
+ ]
+]
