@@ -177,11 +177,11 @@
  ],
  [
   "c13",
-  "But wait. X seven is read, and written, in the same tick. Now there's a ten in it. The ten comes out, runs to the ALU, and that makes thirteen. And sixteen. Doesn't it run away?"
+  "But wait. X seven is read, and written, in the same tick. The ten comes out, runs to the ALU, and that makes thirteen. Doesn't it run away?"
  ],
  [
   "c14",
-  "It does make thirteen. And the thirteen stands in front of the door. But the door was only open at the tick. By now, the counter has moved on, too, and other wires say other things. If the same instruction came again, then thirteen would be right."
+  "As in film ten, the thirteen stands in front of a shut door. It only opens at the tick. By now, the counter has moved on, and other wires say other things."
  ],
  [
   "c15",
