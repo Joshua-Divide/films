@@ -13,11 +13,7 @@
 ],
 [
 "volt",
-"What does that mean, one volt higher? Metal is full of electrons that can move. They push each other apart. Inside the battery, they're pulled away from the upper end, and crowded together at the lower end. So they push to get back."
-],
-[
-"voltw",
-"How hard that push is, for every bit of charge, is called the voltage. An ordinary round battery has one and a half volts. Ours has one. And any wire that's joined to one end of the battery takes on the level of that end."
+"From film one: the lower end is crowded with electrons, and they push each other apart. So each bit of charge has energy to give up on its way round. How much, between two places, is the voltage. And any wire that's joined to one end takes on the level of that end."
 ],
 [
 "wires",
@@ -33,7 +29,7 @@
 ],
 [
 "hard2",
-"I can't either. And a laptop chip has billions of them. A billion is a thousand million. Count one every second, without ever sleeping, and a billion takes you almost thirty-two years."
+"I can't either. And a laptop chip has billions of them."
 ],
 [
 "piece",
@@ -48,28 +44,12 @@
 "Start with the smallest job. This wire says one when the belt is in. We want another wire, that says one when the belt is out. The opposite."
 ],
 [
-"sup",
-"First, the battery. A wire from its upper end. This one is at one volt, all along. And a wire from its lower end. That's ground. Every gate hangs between these two. On a chip, millions of gates share them."
-],
-[
-"outw",
-"And here's the wire we want to control. The output. Right now, it's joined to nothing. So it isn't high, and it isn't low. Something has to join it to the top, or to the bottom."
-],
-[
-"swa",
-"To join two wires, we need a switch. A switch is a gap in one wire, and a piece that drops in, and lifts out again."
-],
-[
-"nref",
-"On a chip, nobody can lift a piece of metal. So the two ends of the wire end in silicon, and beside the gap sits a plate. When the plate is high, it pulls electrons into the gap. They are the piece. When the plate is low, they're gone. That's an n-MOS."
-],
-[
-"pref",
-"The other kind is the opposite switch. It rests closed. When its plate is low, it conducts. When its plate goes high, its piece is gone. That's a p-MOS. We mark it with a small ring."
+"kinds",
+"Film three built that, with film two's two switches. An n-MOS conducts while its plate is high, because that pulls electrons into its gap. A p-MOS is the opposite. It conducts while its plate is low. We mark it with a small ring."
 ],
 [
 "put",
-"Put the p-MOS above, between one volt and the output. Put the n-MOS below, between the output and ground. And join both plates to one wire. That's X, from the buckle."
+"So here it is. The p-MOS above, to join the output to one volt. The n-MOS below, to join it to ground. And both plates on one wire, X. So one of them always holds the output."
 ],
 [
 "not1",
@@ -81,23 +61,15 @@
 ],
 [
 "gap",
-"Follow the path, from the upper end of the battery, down through both, and back to the lower end. In both cases, there's a gap in it. So nothing runs straight through. Charge only moves for a moment, while the output changes."
+"And nothing runs straight from the top to the bottom. In both cases, there's a gap in the way."
 ],
 [
 "ttab",
-"Write it down. Low in, high out. High in, low out. A list of every possible input, with the answer for each, is called a truth table. People used to write true and false, instead of one and zero."
-],
-[
-"ttabw",
-"And how do we know that no case is missing? A wire here has two states. So one wire makes two rows. A second wire doubles that. Four. A third. Eight."
+"Write it down. Low in, high out. High in, low out. That's its truth table. Every possible input, with the answer for each."
 ],
 [
 "gword",
 "And this whole thing has a name. A gate. Wires go in. Inside, transistors join one wire to the supply, or to ground. And that wire comes out, with the answer."
-],
-[
-"gwhy",
-"Why can a weak little signal decide so much? Because the plate never touches the channel. There's a thin layer of glass in between. The charge on the plate only pulls, through the glass. The input decides. The battery does the work."
 ],
 [
 "gsw",
@@ -145,11 +117,11 @@
 ],
 [
 "andtw",
-"And we write it like a product. X Y. Because multiplying gives the same four answers. Zero times anything is zero. Only one times one is one."
+"We write it like a product, X Y, as in film three. Because only one times one is one."
 ],
 [
 "andtry",
-"Now let's build it. It has to need both. So put two n-MOS in a row, one for X, and one for Y. There's only a way through if both conduct."
+"Let's build it the way film three did. It has to need both. So put two n-MOS in a row, one for X, and one for Y. There's only a way through if both conduct."
 ],
 [
 "andbad",
@@ -157,7 +129,7 @@
 ],
 [
 "andswap",
-"Then why not put that row on top, so it leads up to one volt? Because an n-MOS only conducts while its plate is clearly higher than the silicon beside it. Up there, that silicon is joined to the output. The output climbs, the difference shrinks, and the bridge falls apart too early."
+"Then why not put that row on top, so it leads up to one volt? Film three tried it. An n-MOS only conducts while its plate is clearly higher than the silicon beside it. Up there, the output climbs, the difference shrinks, and the bridge falls apart too early."
 ],
 [
 "take",
@@ -168,28 +140,8 @@
 "When X is low. That alone should be enough. Or when Y is low. That alone should be enough too. So above, two p-MOS, side by side."
 ],
 [
-"nandwire",
-"Now join the plates. X goes to one above, and to one below. Y goes to the other two. Where a wire jumps over another, they don't touch."
-],
-[
-"na",
-"Now try every case. Both low. Below, two gaps. Above, two ways up. One."
-],
-[
-"nb",
-"X high. Below, there's still a gap at Y. Above, Y's transistor holds the wire up. One."
-],
-[
-"nc",
-"Only Y high. Now the gap is at X. And X's transistor holds it up. One."
-],
-[
-"nd",
-"Both high. Above, both let go. Below, the way is open, all the way to ground. Zero."
-],
-[
-"once",
-"And notice, in every case, one side holds the wire, and the other side lets go. They never fight, and they never both leave."
+"nall",
+"Run all four cases. Both low, and two ways up hold it. One. Only X high. One. Only Y high. One. Both high, and the row pulls it down. Zero. One side always holds the wire, and the other always lets go."
 ],
 [
 "nname2",
@@ -206,10 +158,6 @@
 [
 "andsix",
 "And now the plain AND is easy. Turn the answer over once more. An inverter behind it. Two more transistors. Six."
-],
-[
-"andsixc",
-"Try it. None. The first half says one. The second half turns it into zero. Only the left. The same. Only the right. The same. Both. The first half says zero. So the light gets its one."
 ],
 [
 "free",
@@ -245,7 +193,7 @@
 ],
 [
 "ortw",
-"We write it with a plus. Zero plus zero is zero. One plus zero is one. And one plus one? Also one. Because this plus doesn't count how many. It only asks, is there any?"
+"We write it with a plus, as in film three. It doesn't count how many. It only asks, is there any?"
 ],
 [
 "norlow",
@@ -256,12 +204,8 @@
 "Down, again. So this will be the opposite of OR. And when may the output go up? Only when neither of them pulls. X low, and Y low. So above, two p-MOS in a row."
 ],
 [
-"norc2",
-"Both low. Below, two gaps. Above, the row conducts. One. X high. The row is cut, and X pulls down. Zero. Only Y high. Now Y pulls down. Zero. Both high. Two ways down. Zero."
-],
-[
 "norname2",
-"One, zero, zero, zero. Not OR. NOR. It says one when nobody is fastened, and then the screen can go to sleep. Four transistors again. Two for each input."
+"Both low. One. Only X. Zero. Only Y. Zero. Both. Zero. Not OR. NOR, as in film three. It says one when nobody is fastened, and then the screen can go to sleep. Four transistors again. Two for each input."
 ],
 [
 "orsix",
@@ -281,7 +225,7 @@
 ],
 [
 "morgan",
-"Two drawings. The same four transistors. So the two formulas must be equal. X Y, under one long bar. And not X, plus not Y. That's De Morgan's law, and here you can hold it in one piece."
+"Two drawings. The same four transistors. So the two formulas must be equal. X Y, under one long bar. And not X, plus not Y. That's De Morgan's law from film three, and here you can hold it in one piece."
 ],
 [
 "time2",
