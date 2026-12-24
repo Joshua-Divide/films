@@ -1,0 +1,1 @@
+import{stage}from"./ctx.js";import{Engine}from"../flat.js";const tex=[];const names=["a","b","c","d","e","f","f2","g","h","h2","i","i2","j","j2","k","k2","l","l2","m","m2","m3"];const parts=await Promise.all(names.map(n=>import(`./${n}.js`)));function build(eng,V){const st=stage(V);for(const q of parts)q.default(st);return st.film()}export{Engine,build,tex};

@@ -1,0 +1,954 @@
+[
+ [
+  "a01",
+  "Three, take away seven. You have three coins in your pocket, and a bill for seven. You don't need a circuit for that. You owe four."
+ ],
+ [
+  "a02",
+  "Now ask four wires to say, I owe four. They can say zero, one, two, and so on, up to fifteen. High and low. That's all a wire has. Nothing here says, below zero."
+ ],
+ [
+  "a03",
+  "And yet your phone shows debts, and temperatures in winter. It holds letters, photographs, and songs. All of it on wires that are high or low, and on nothing else."
+ ],
+ [
+  "a04",
+  "Here's something stranger. This row of thirty-two wires is a debt, of more than two hundred million. It's also a pink dot. And it's also a smiling face."
+ ],
+ [
+  "a05",
+  "The same highs and lows. None of the three is a trick. By the end, you'll be able to read all three out of it yourself."
+ ],
+ [
+  "a06",
+  "First, where are we? This is everything there is between a grain of charge and an app. Charge. Transistors. Gates. Blocks of gates, that add, or choose. So far, we've climbed four rungs."
+ ],
+ [
+  "a07",
+  "Above us, a processor, that follows orders. The orders themselves. An operating system, that keeps many programs apart. And on top, the app you tap."
+ ],
+ [
+  "a08",
+  "The upper four are only names today. We'll fill them, one by one. But between here and there, two things are missing. A row of wires must be able to mean anything. That's today. And it must be able to stay. That's next."
+ ],
+ [
+  "a09",
+  "And as we climb, the drawings get simpler. From here on, a wire is one of three things. High. Low. Or held by nobody, like the one behind an open switch. We won't draw anything flowing in it any more, unless the charge itself is what we're talking about."
+ ],
+ [
+  "b01",
+  "So how would you do it? On paper, you put a small mark in front. Minus four. Then let's do the same. Take one of the four wires, the one on the left, and make it the flag."
+ ],
+ [
+  "b02",
+  "Flag low, the number is plus. Flag high, it's minus. The other three wires say how much. Four, two, one."
+ ],
+ [
+  "b03",
+  "Three is low, and then zero, one, one. Minus seven is high, and then one, one, one. It's easy to read. So what's wrong with it?"
+ ],
+ [
+  "b04",
+  "Two things. Here's the first. Low, and three zeros. That's plus zero. High, and three zeros. Minus zero. Two patterns, for one number."
+ ],
+ [
+  "b05",
+  "Are they the same number? Yes. Does our old circuit say so? No. It compares wire by wire, and the flags differ. We'd have to teach it that when the other three wires are all low, the flag doesn't matter."
+ ],
+ [
+  "b06",
+  "The second is worse. Give them to our adder, from film six. It adds two rows of wires, column by column, and hands each carry on to the left."
+ ],
+ [
+  "b07",
+  "Three, and minus seven. It should be minus four."
+ ],
+ [
+  "b08",
+  "One and one. Zero stays, one moves on. One, one, and the carry. One stays, one moves on. Then zero, zero. And the last carry drops off. Two. Plus two."
+ ],
+ [
+  "b09",
+  "Of course. It took the flag for a number worth eight, and added it in. Nobody told the columns that this wire is different."
+ ],
+ [
+  "b10",
+  "So how do you do it by hand? Look closely at what your head does. You see that seven is larger than three. So you turn them round. Seven, take away three. Four. And then you put the minus in front."
+ ],
+ [
+  "b11",
+  "A circuit would need all of that. One block to find out which is larger. A chooser to swap them. A block that takes away. And one more, for the flag of the answer. It can be built. Some of the early computers did it."
+ ],
+ [
+  "b12",
+  "But we already have an adder. It would be lovely, if it could do this without knowing anything about it. For that, the patterns must be chosen so that plain adding comes out right."
+ ],
+ [
+  "c01",
+  "So let's ask the adder what it does already. Four wires. Start at zero, and keep adding one."
+ ],
+ [
+  "c02",
+  "At fifteen, all four are high. One more, and the carry runs through every column, and drops off the left end. Zero. We called that running off the end."
+ ],
+ [
+  "c03",
+  "So the sixteen patterns aren't really a line. After the last comes the first. Bend the line, until the ends meet."
+ ],
+ [
+  "c04",
+  "Now adding means walking. Add two, two places on. From fourteen, add four. Fifteen, zero, one, two. The adder says two as well. This wheel is the adder."
+ ],
+ [
+  "c05",
+  "And taking away means walking back. So let's do our sum. Stand on three. Seven back. Two, one, zero. And on. Fifteen, fourteen, thirteen, twelve."
+ ],
+ [
+  "c06",
+  "We end on twelve. One, one, zero, zero. We'll ask what that means in a moment. First, look at the walk."
+ ],
+ [
+  "c07",
+  "But our adder can't walk back. It can only add. So here's the question that the whole film hangs on. Is there a way to get from three to that place, walking forward?"
+ ],
+ [
+  "c08",
+  "Of course there is. It's a wheel. Go the other way round. Four, five, six, seven, eight, nine, ten, eleven, twelve. That was nine."
+ ],
+ [
+  "c09",
+  "Seven back, or nine forward. The same place. Is that only so for three? Start anywhere. Seven one way, and nine the other way, make sixteen. One full turn."
+ ],
+ [
+  "c10",
+  "So on this wheel, taking away seven and adding nine are the same thing. Not nearly. Exactly, from every place."
+ ],
+ [
+  "c11",
+  "Then let's say so. The pattern for nine, one, zero, zero, one, shall also mean minus seven. Because it does to every number, what minus seven should do."
+ ],
+ [
+  "c12",
+  "And in the same way, minus one is one full turn less one. Fifteen. Minus two, fourteen. Minus three, thirteen. Each number and its opposite make sixteen."
+ ],
+ [
+  "c13",
+  "But a circuit gets a seven. Who works out the nine? Sixteen, take away seven. That's another taking away. Aren't we going round in circles?"
+ ],
+ [
+  "c14",
+  "There's a lovely way out. Don't take it from sixteen. Take it from fifteen first. Fifteen is all ones."
+ ],
+ [
+  "c15",
+  "Now take away zero, one, one, one, place by place. One, take away one, is zero. Again. Again. And one, take away zero, is one."
+ ],
+ [
+  "c16",
+  "Nothing was ever borrowed. How could it be, with a one at the top of every column? And look what happened. Where there was a one, there's a zero. Where there was a zero, there's a one."
+ ],
+ [
+  "c17",
+  "Taking a pattern from all ones turns every wire over. And turning a wire over costs one inverter. No taking away at all."
+ ],
+ [
+  "c18",
+  "That's eight. Fifteen, take away seven. But we wanted it from sixteen. So one more. Nine."
+ ],
+ [
+  "c19",
+  "So that's the recipe you'll find in every book. Turn every wire over, and add one. The turning over is the fifteen. The one is what was missing to the full turn."
+ ],
+ [
+  "c20",
+  "Isn't it only a trick for seven? Try it on three. Zero, zero, one, one. Turn over. One, one, zero, zero. Add one. One, one, zero, one. Thirteen. And three and thirteen make sixteen. It fits."
+ ],
+ [
+  "c21",
+  "And back again? Minus of minus three. Turn over, zero, zero, one, zero. Add one. Three. There and back."
+ ],
+ [
+  "c22",
+  "Zero? Turn over. All ones. Add one, and the carry runs right through, and drops off. Zero again. One zero, one pattern. The flag had two."
+ ],
+ [
+  "d01",
+  "So place nine has two names now. Nine, and minus seven. And place twelve, where our sum ended? If we call it twelve, the answer is nonsense. We have to say what it means from now on."
+ ],
+ [
+  "d02",
+  "How far can we go on, handing out second names? Whoever reads with a sign needs one meaning for every place, or nothing would be clear. So we have to cut the wheel somewhere. People cut it in the middle."
+ ],
+ [
+  "d03",
+  "Zero to seven stay what they were. Eight to fifteen mean minus eight, up to minus one. And look at the left wire. On this whole side it's low. On that whole side it's high."
+ ],
+ [
+  "d04",
+  "That's why the cut is there. One glance at one wire tells you the sign. So we do have a flag after all. But nobody added it. It came out of the wheel."
+ ],
+ [
+  "d05",
+  "And there's only one zero. In exchange, it's a little lopsided. There's a minus eight, but no plus eight. Sixteen places, one goes to zero, and fifteen can't be shared out evenly."
+ ],
+ [
+  "d06",
+  "So try to turn minus eight into plus eight. One, zero, zero, zero. Turn over. Zero, one, one, one. Add one. One, zero, zero, zero. We're back where we started. The answer we wanted hasn't got a place on this wheel. Keep that one in mind. It'll come back as an alarm."
+ ],
+ [
+  "d07",
+  "This way of writing has a name. Two's complement. A complement is what fills something up. X and not X fill up one. Seven and nine fill up sixteen, and sixteen is made of twos."
+ ],
+ [
+  "d08",
+  "Now you see one of these. One, zero, zero, one. What is it, with a sign? You could walk round the wheel. But there's a quicker way."
+ ],
+ [
+  "d09",
+  "Every place on that left side means sixteen less than it did. Nine became minus seven. Twelve became minus four. And they're exactly the patterns with the left wire high."
+ ],
+ [
+  "d10",
+  "So put those sixteen into that wire. It was worth eight. Now it's worth eight less sixteen. Minus eight. And nothing else changes. Four, two, and one stay what they are."
+ ],
+ [
+  "d11",
+  "One, zero, zero, one. Minus eight, and one. Minus seven."
+ ],
+ [
+  "d12",
+  "And all ones? Minus eight, and four, and two, and one. Minus one. The largest pattern there is, is one step below zero."
+ ],
+ [
+  "d13",
+  "Now remember our twelve. Three, take away seven, ended on one, one, zero, zero. Read it. Minus eight, and four. Minus four. You owe four."
+ ],
+ [
+  "d14",
+  "And two debts together? Minus two is one, one, one, zero. Minus three is one, one, zero, one. Give them to the plain adder. One, zero, one, one, and a carry that drops off. Minus eight, and two, and one. Minus five."
+ ],
+ [
+  "d15",
+  "Compare that with our flag. There, the adder needed a guide, a swap, and a second circuit. Here, it needs nothing. The patterns do the work, because we let the adder choose them."
+ ],
+ [
+  "d16",
+  "Careful with one mix-up. Not, and minus, aren't the same. Not seven is every wire turned over. That's eight, or read with a sign, minus eight. Minus seven is one more."
+ ],
+ [
+  "d17",
+  "Real machines don't stop at four wires. With eight, the left one is worth minus a hundred and twenty-eight. So eight wires hold minus a hundred and twenty-eight, up to plus a hundred and twenty-seven."
+ ],
+ [
+  "d18",
+  "And minus seven on eight wires? A full turn is two hundred and fifty-six there. Take away seven. Two hundred and forty-nine. The recipe finds it too. Turn over, add one. So the same number has another pattern on a wider row. How a short one is stretched into a long one, we'll see when our processor needs it, in film fourteen."
+ ],
+ [
+  "e01",
+  "Now build it. This is the adder with four columns. X comes in here. Y comes in here. The sum comes out below. And here, on the right, is one more wire going in."
+ ],
+ [
+  "e02",
+  "Do you remember it? Every column has a place for a carry. The first column has no neighbour on its right. So we joined that place to ground, and forgot about it."
+ ],
+ [
+  "e03",
+  "We want X take away Y. So Y has to be turned over, and one added. The one is easy. Put it in here, where a carry would come in."
+ ],
+ [
+  "e04",
+  "And turning over takes inverters. But then this circuit can only take away. We want both. Sometimes Y, as it is. Sometimes turned over. On order."
+ ],
+ [
+  "e05",
+  "We have a gate that does exactly that. Exclusive or. It says one when its two wires are different. So hold one of them low, and the other comes through. Hold it high, and the other comes out turned over."
+ ],
+ [
+  "e06",
+  "So put one into each of Y's four wires. And join all four order wires together. One wire, that says, take away."
+ ],
+ [
+  "e07",
+  "And that same wire goes to the first column. High, and Y is turned over, and the one comes in too. Low, and nothing happens at all. One order does both halves of the recipe."
+ ],
+ [
+  "e08",
+  "Now run it. Seven and three, and the order is low. Y passes as it is. One, zero, one, zero. Ten. It's still our adder."
+ ],
+ [
+  "e09",
+  "Now three, take away seven. The order goes high. Seven arrives as zero, one, one, one, and leaves the gates as one, zero, zero, zero."
+ ],
+ [
+  "e10",
+  "First column. One, zero, and the one from the order. Two. Zero stays, one moves on. Second. One, zero, and the carry. The same."
+ ],
+ [
+  "e11",
+  "Third. Zero, zero, and the carry. One stays, nothing moves on. Fourth. Zero, one, no carry. One. So, one, one, zero, zero. Minus four."
+ ],
+ [
+  "e12",
+  "And the other way round. Seven, take away three. Three becomes one, one, zero, zero. Add seven, and the one. Zero, one, zero, zero. Four. And a carry drops off the left end."
+ ],
+ [
+  "e13",
+  "Should that worry us? On the wheel, no. Seven forward thirteen goes once round, past zero, and lands on four. The full turn is the sixteen that fell off. It was only there because we went the long way."
+ ],
+ [
+  "e14",
+  "So now the machine can take away, for the price of four small gates and one wire. And here's the question I would ask. How does the adder know that this number is negative?"
+ ],
+ [
+  "e15",
+  "It doesn't. Watch. Three, and nine. Two plain counts, nothing below zero. The columns say one, one, zero, zero. Twelve. And three, with minus seven. The same wires. The same gates. The same pattern."
+ ],
+ [
+  "e16",
+  "On the left, it's right to say twelve. On the right, it's right to say minus four. Nothing in the metal is different. The minus is in the way that you read it."
+ ],
+ [
+  "f01",
+  "But then something can go wrong in two ways as well. Seven, and three. One, zero, one, zero. As a plain count, ten. Right."
+ ],
+ [
+  "f02",
+  "Now read the same thing with a sign. Seven, and three. Both plus. And the answer has its left wire high. Minus eight, and two. Minus six. Seven and three is minus six?"
+ ],
+ [
+  "f03",
+  "With a sign, four wires only reach up to seven. Ten was never there. On the wheel, we've walked across the cut at the bottom, from the plus side over into the minus side."
+ ],
+ [
+  "f04",
+  "And did a carry fall off the end? No. The last carry was zero. So the old alarm says that everything is fine. For numbers with a sign, we need a different one."
+ ],
+ [
+  "f05",
+  "So there are two edges on this wheel. One at the top, between fifteen and zero. One at the bottom, between seven and eight. And careful which way you walk. Forward to add, and back to take away. For a plain count, pass the top, and you've gone too far. With a sign, walk forward by a plus, and back by a minus. There, it's the cut at the bottom that matters."
+ ],
+ [
+  "f06",
+  "In film six, we called the first one an overflow. From now on, I'll say, it ran off the end. And I'll keep the word overflow for the second. A wrong sign. That's how most books use it."
+ ],
+ [
+  "f07",
+  "How can a circuit notice it? Look at the signs. Plus and plus must be plus. Minus and minus must be minus. If two alike go in, and the other one comes out, it's an overflow."
+ ],
+ [
+  "f08",
+  "And a plus and a minus together? They can never do it. The answer lies somewhere between the two, and both of them did fit."
+ ],
+ [
+  "f09",
+  "In the top column, it's even simpler. Two zeros and a carry coming in. The digit turns to one, and nothing goes out. Two ones, and no carry coming in. The digit is zero, and a carry goes out. Both times, the carry in and the carry out are different."
+ ],
+ [
+  "f10",
+  "Could they be different when the answer is right? Try a zero and a one up there. Whatever carry comes in, goes out again. With two zeros, they only differ if a one comes in. With two ones, only if a zero comes in. And those are our two wrong answers. So different means wrong, and wrong means different."
+ ],
+ [
+  "f11",
+  "Different. That's one exclusive or, on two wires that we already have."
+ ],
+ [
+  "f12",
+  "And when we take away? Then look at the wires that really enter the column. Y has already been turned over. Let's watch one that goes wrong. Seven, take away minus three. That should be ten. Minus three is one, one, zero, one. The order turns it over. Zero, zero, one, zero. And its own one comes in on the right."
+ ],
+ [
+  "f13",
+  "First column. Two. A carry. Second. Three. A carry. Third. Two. A carry. So a one goes into the top column. And in there, it meets zero and zero. One stays. Nothing goes out."
+ ],
+ [
+  "f14",
+  "A one went in, and a zero came out. Row zero, zero, one. They're different, so the lamp is on. And it's right. The wires say minus six."
+ ],
+ [
+  "f15",
+  "Now all four cases, side by side. Two and three. Five. Neither alarm. Right both ways."
+ ],
+ [
+  "f16",
+  "Seven and three. Only the overflow. Ten is right. Minus six is wrong."
+ ],
+ [
+  "f17",
+  "Seven and thirteen. Only the last carry. As a plain count, twenty has become four. Wrong. With a sign, it's seven and minus three. Four. Right."
+ ],
+ [
+  "f18",
+  "Nine and ten. Both. Nineteen has become three. And with a sign, minus seven and minus six should be minus thirteen. Also wrong."
+ ],
+ [
+  "f19",
+  "That lost carry can even be useful. Say your numbers are too big for the adder. Then add them in two halves. The low half first. If a carry falls off its left end, it isn't lost. It belongs to the first column of the high half."
+ ],
+ [
+  "f20",
+  "So a carry isn't an overflow, and an overflow isn't a carry. They answer two different questions. And the adder can't know which of the two you're asking. It does its sum, and both lamps are there."
+ ],
+ [
+  "f21",
+  "What happens then depends on the machine. Many chips keep these two wires, so a program can look at them afterwards. The one we're going to build doesn't. If you care, you check it with a line of your own."
+ ],
+ [
+  "f22",
+  "Let's see all of it at work once, in something real. Many computers keep the time as one number. How many seconds have gone by, since the first of January, nineteen seventy."
+ ],
+ [
+  "f23",
+  "For a long time, it was kept on thirty-two wires, with a sign. So that times before nineteen seventy could be written as well."
+ ],
+ [
+  "f24",
+  "How far does that reach? The largest one is a zero, and then thirty-one ones. Two billion, one hundred and forty-seven million, and so on. Count that many seconds from nineteen seventy, and you get to the nineteenth of January, two thousand and thirty-eight. Early in the morning."
+ ],
+ [
+  "f25",
+  "And one second later? The adder adds one. The carry runs through thirty-one columns. And the left wire goes high."
+ ],
+ [
+  "f26",
+  "For the adder, nothing special has happened. No carry fell off the end. As a plain count, it's perfectly right. But whoever reads it with a sign, sees minus two billion."
+ ],
+ [
+  "f27",
+  "And that many seconds before nineteen seventy is the thirteenth of December, nineteen oh one. From one second to the next, it's a hundred and thirty-six years ago."
+ ],
+ [
+  "f28",
+  "Will that happen to yours? A program that keeps the seconds on sixty-four wires is safe from this one. That reaches for about two hundred and ninety billion years. But an old program can still be counting on thirty-two, even on a newer machine. And some of them sit in things that nobody thinks of as computers."
+ ],
+ [
+  "f29",
+  "And a counter running out has caused real trouble. In twenty fifteen, the American aviation authority warned of one in a Boeing seven eighty-seven. After two hundred and forty-eight days of continuous power, it could put the power controllers into their emergency state."
+ ],
+ [
+  "g01",
+  "Taking away gives us something for free. Which of two numbers is smaller? In film seven, we built a whole circuit for that, starting at the left. But now, take one from the other, and look at what's left."
+ ],
+ [
+  "g02",
+  "Are they the same? Then nothing is left. All four wires are low. One NOR on all of them says one. So, equal, is one gate behind the subtractor."
+ ],
+ [
+  "g03",
+  "Is X smaller? Take two plain counts. Seven, less three. A carry fell off the end. Three, less seven. No carry. Is that always so?"
+ ],
+ [
+  "g04",
+  "It is. Taking away Y was adding sixteen, less Y. If X is at least as large as Y, that comes to sixteen or more, and the sixteen falls off. If X is smaller, it never gets there. So no carry means X is smaller."
+ ],
+ [
+  "g05",
+  "And with a sign? Then look at the left wire of the answer. X less Y is below zero, so X is smaller. Three, less seven. Minus four. High. Yes."
+ ],
+ [
+  "g06",
+  "Except when there was an overflow. Take seven, less minus three. That's ten. It doesn't fit. The answer comes out as minus six, and says that seven is smaller. But then the alarm is on, the one we've just built, and we know the sign is a lie. So turn it over."
+ ],
+ [
+  "g07",
+  "One more exclusive or. The sign of the answer, turned over when the alarm is on."
+ ],
+ [
+  "g08",
+  "So now try one, one, zero, one, against zero, one, one, one. Which one is smaller?"
+ ],
+ [
+  "g09",
+  "As plain counts, thirteen and seven. The second is smaller. With a sign, minus three, and seven. The first is smaller. The same two patterns, and opposite answers. Both correct."
+ ],
+ [
+  "g10",
+  "So a machine needs two orders for it. Smaller, as plain counts. And smaller, with a sign. Adding was the same either way. Comparing isn't. Whoever asks has to know what they meant."
+ ],
+ [
+  "h01",
+  "Stop here for a moment. Because something has happened, and it's bigger than minus signs."
+ ],
+ [
+  "h02",
+  "One, zero, one, zero. What is it?"
+ ],
+ [
+  "h03",
+  "Ten. That's what we've always said. Minus six. We've just seen it. Is one of them the real meaning, and the other a sort of trick?"
+ ],
+ [
+  "h04",
+  "Let's go back, and see where we've had it before. In film seven, we nailed four levels onto the inputs of a chooser. Then the two select wires looked up a row. Nail down one, zero, one, zero."
+ ],
+ [
+  "h05",
+  "Zero, zero, a one. Zero, one, a zero. One, zero, a one. One, one, a zero. It's always the opposite of Y. So here, one, zero, one, zero isn't a number at all. It's a gate. It says, not Y."
+ ],
+ [
+  "h06",
+  "Or let the four wires come from four doors. High means shut. Then it says, the first and the third are shut, and the second and the fourth stand open."
+ ],
+ [
+  "h07",
+  "Four meanings. And I could go on all day. So what is it really? It's four pieces of metal. Two of them near one volt. Two of them near zero. That's all that's there."
+ ],
+ [
+  "h08",
+  "Everything else happens at the other end. Lead these four wires to a reader for plain counts. One oven digit won't do for that, so give it two. It works out the tens, and the ones. Ten. Lead them to a reader for signs as well, and give that one a place for a minus. Minus six."
+ ],
+ [
+  "h09",
+  "Send them to the inputs of a chooser, and it's a rule. Send them to four lamps on a wall, and it's about doors."
+ ],
+ [
+  "h10",
+  "So a pattern doesn't mean anything by itself. It gets its meaning from whatever reads it. And the one who wrote it, and the one who reads it, have to agree."
+ ],
+ [
+  "h11",
+  "Isn't that a bit odd? It's how words work too. Take the letters g, i, f, t. In English, it's a present. In German, it's poison. The ink is the same."
+ ],
+ [
+  "h12",
+  "But couldn't a clever circuit look at the pattern, and find out what it is? No. There's nothing on it to find. All sixteen patterns are good plain counts. All sixteen are good numbers with a sign. No pattern looks wrong as either."
+ ],
+ [
+  "h13",
+  "You could spend extra wires, to say what kind of thing it is. People do that. But then those wires are a pattern too, and somebody has to know how to read them. It ends with an agreement. It always does."
+ ],
+ [
+  "h14",
+  "Keep this. It's the most useful thing in the film. From here on, a row of high and low wires will be a number, a letter, a place, a colour, and in film twelve, an order to a machine. The wires will never tell you which."
+ ],
+ [
+  "h15",
+  "Before we go on, we need a shorter way to write. Rows of ones and zeros are hard on the eye. This is one, and this is another. Are they the same?"
+ ],
+ [
+  "h16",
+  "They're not. One wire in the middle is different. You'd have to count. So why not write them in tens, as we do with numbers?"
+ ],
+ [
+  "h17",
+  "Because then you can't see the wires any more. In tens, one wire can change several digits. Ten isn't made of twos, so the digits don't line up with the wires."
+ ],
+ [
+  "h18",
+  "But sixteen is. Four wires have exactly sixteen patterns. So cut the row into groups of four, and give each group one mark. No group can disturb another."
+ ],
+ [
+  "h19",
+  "Sixteen marks. We only have ten figures. Zero to nine. So for the other six, people took letters. A is ten. B, eleven. C, twelve. D, thirteen. E, fourteen. F, fifteen."
+ ],
+ [
+  "h20",
+  "This way of writing is called hexadecimal. Or for short, hex."
+ ],
+ [
+  "h21",
+  "One, zero, one, zero. A. One, one, one, one. F. So this is hex A F. And each place is worth sixteen of the next. Ten sixteens, and fifteen. A hundred and seventy-five."
+ ],
+ [
+  "h22",
+  "Is that another kind of number? No. The wires don't notice. It's another way to write down the same wires. Our minus seven on eight wires is hex F nine. And hex F nine is one, one, one, one, and one, zero, zero, one. You can turn each mark into wires on sight."
+ ],
+ [
+  "h23",
+  "And because hex four zero isn't forty, we hang a sign on it. A zero and an x in front. Four sixteens. Sixty-four."
+ ],
+ [
+  "h24",
+  "Our row from the beginning, thirty-two wires, is now eight marks. F zero, nine F, nine nine, eight two. Still a mystery. But a short one."
+ ],
+ [
+  "i01",
+  "Now, letters. There's nothing in a wire that looks like an A. So we do what we did with doors. We agree. Number the letters, and send the numbers."
+ ],
+ [
+  "i02",
+  "But whose list? In the nineteen fifties and sixties, one maker's machines had one list, and another's had another. A letter sent from one arrived at the other as nonsense."
+ ],
+ [
+  "i03",
+  "So in the nineteen sixties, an American committee fixed one for everybody. It's called ASCII. Seven wires, so a hundred and twenty-eight marks. We'll put a zero in front, and give each one eight wires. A group of eight, you remember, is a byte. Capital A is sixty-five. B is sixty-six. And so on."
+ ],
+ [
+  "i04",
+  "Why sixty-five? Because in hex, it's four one. The letters start at one, in the block that begins with four. And the small a is six one. Sixty-five, and ninety-seven."
+ ],
+ [
+  "i05",
+  "They differ in one single wire. The one worth thirty-two. Turn it over, and any capital becomes small. Whoever made the list was thinking about gates."
+ ],
+ [
+  "i06",
+  "And now the one that trips everybody up. There are figures in this list too. Of course. You want to write a street number. So the mark seven needs a number."
+ ],
+ [
+  "i07",
+  "It's fifty-five. Not seven. Fifty-five. Hex three seven. How a screen turns that into a drawing is film nineteen. It looks it up."
+ ],
+ [
+  "i08",
+  "Could they have given the mark seven the number seven? They could. It's only an agreement. But look where they put all ten figures. The same first four wires, and then the very number that the figure stands for."
+ ],
+ [
+  "i09",
+  "Only don't mix up the two. One is an amount. Seven things in a heap. You can add it. The other is a drawing. Two strokes."
+ ],
+ [
+  "i10",
+  "Let's mix them up, and see. Somebody presses seven, and three. By the time the computer has turned those key presses into text, we have fifty-five, and fifty-one. Give those to our adder. A hundred and six."
+ ],
+ [
+  "i11",
+  "And what is a hundred and six in the list? A small j. Seven, and three, is j."
+ ],
+ [
+  "i12",
+  "So what's the way across? Look at the pattern. Three, and then seven. The right-hand four wires already say it. The list was laid out so that they would. The mark zero is forty-eight. So take away forty-eight, and the mark becomes the number."
+ ],
+ [
+  "i13",
+  "And back, for one digit, add forty-eight. For ten, it's more work. That's two marks, a one and a zero. Somebody has to pull the number apart into its digits. Later, that somebody is a program we write, in film eighteen."
+ ],
+ [
+  "i14",
+  "Take twenty-five. As a number, it's one pattern. Hex one nine. As text, it's a row of two. Hex three two, and hex three five. On the screen, you'd see the same. In the wires, they have nothing in common."
+ ],
+ [
+  "i15",
+  "And that's all a text is. A row of numbers, one after the other. Even the empty space between two words has one. It's thirty-two."
+ ],
+ [
+  "i16",
+  "But a hundred and twenty-eight marks are enough for English, and for hardly anyone else. No é. No Greek. No Hindi. No Chinese."
+ ],
+ [
+  "i17",
+  "So there's a second, much longer list, for all of them. It's called Unicode. It holds more than a hundred and seventy thousand marks by now. The e with its accent is number two hundred and thirty-three. And the first hundred and twenty-eight are the old list, unchanged."
+ ],
+ [
+  "i18",
+  "How many wires does a mark need then? The list leaves great stretches of numbers free, for later. Its numbers can go past a million. So some would take twenty-one wires. Do we have to spend that many on every A?"
+ ],
+ [
+  "i19",
+  "No. Here's an agreement for packing them into bytes. It's called U T F eight. Small numbers get one byte, and larger ones get two, or three, or four."
+ ],
+ [
+  "i20",
+  "But if the bytes come in a row, how do you know where a mark begins? By how each one starts. A zero in front. I'm complete. Two ones and a zero. We are two. Three ones, three. Four ones, four. And one, zero means, I'm not the first."
+ ],
+ [
+  "i21",
+  "So the e with its accent goes out as two. One, one, zero, and its first part. One, zero, and the rest. Glue the parts back together. Two hundred and thirty-three."
+ ],
+ [
+  "i22",
+  "And now you can explain something that you've surely seen. A name, or a menu, with rubbish in it. Caf, and then a capital A with a wave, and a copyright sign."
+ ],
+ [
+  "i23",
+  "Nothing was damaged. All the wires arrived just as they were sent. But the reader had an older list, where each byte is one whole mark. So it read two marks, where the writer had meant one."
+ ],
+ [
+  "i24",
+  "The meaning is in the reader. And here, the reader and the writer hadn't agreed."
+ ],
+ [
+  "j01",
+  "What about a colour? There are endless colours in the world. But your eye has only three kinds of cells for them. One answers most to long waves, one to middle, one to short. Roughly, red, green, and blue."
+ ],
+ [
+  "j02",
+  "So a screen doesn't need every colour. Each dot is three tiny lamps. Red, green, blue. Too small to see one by one. How brightly each one shines, decides what you see."
+ ],
+ [
+  "j03",
+  "And how brightly is a number. Eight wires. Zero is dark. Two hundred and fifty-five is full. Three numbers, and you have a colour."
+ ],
+ [
+  "j04",
+  "Two hundred and fifty-six ways for each lamp. All three together, more than sixteen million colours."
+ ],
+ [
+  "j05",
+  "Now take our row. Its first three groups are F zero, nine F, nine nine. In our numbers, two hundred and forty, a hundred and fifty-nine, a hundred and fifty-three. A lot of red, and some of the others. Pink."
+ ],
+ [
+  "j06",
+  "And a picture? A grid of dots. A laptop screen might have nineteen hundred and twenty across, and a thousand and eighty down. About two million dots, each with its numbers. Write them in a row, line after line, and the picture is a long row of numbers."
+ ],
+ [
+  "j07",
+  "So making it brighter is a sum. Add ten to each of the three lamps. Leave the fourth number alone. But watch this bright spot. Two hundred and fifty, and ten. On eight wires, that's four. Almost black."
+ ],
+ [
+  "j08",
+  "It ran off the end. So programs that work with pictures check for it, and stop at two hundred and fifty-five."
+ ],
+ [
+  "j09",
+  "A sound is a push that runs through the air. At your ear, the pressure goes up and down. So measure how far it is from calm, again and again, and write down each height. A number with a sign, because it goes below calm, too."
+ ],
+ [
+  "j10",
+  "On a music disc, that's forty-four thousand one hundred heights every second, for each ear, on sixteen wires each. To play it, send the numbers to a circuit that turns each one into a voltage, and let that voltage push the loudspeaker."
+ ],
+ [
+  "j11",
+  "Now make it louder. Double every height above calm, and every depth below. But here's a height of twenty thousand. Twice that is forty thousand. Too far, for sixteen wires with a sign. Look where the peak has gone. Minus twenty-five thousand and some. You hear a crack."
+ ],
+ [
+  "j12",
+  "So that's our row. Read as a colour, a pink dot. Read as marks, it starts with four ones. We are four. It needs four, because its number is so large that it takes seventeen wires. So three wires go into the first group, and six into each of the others. Take the starts away, glue the rest together. A hundred and twenty-eight thousand five hundred and seventy-eight. In the long list, that's a smiling face."
+ ],
+ [
+  "j13",
+  "And now the debt. Read the row as one number, on thirty-two wires, with a sign. For that, we have to agree which end is the heavy one. Say, the left, as we've written it all along."
+ ],
+ [
+  "j14",
+  "The left wire is high. Alone, it's worth minus two billion, and a little more. Then add up the places that are lit beside it. That's what they give back. One against the other. Minus two hundred and fifty-seven million, and some. There it is. The very same row."
+ ],
+ [
+  "j15",
+  "And if the reader takes the four groups in the other order, last one first? Then it's another number again. Memory often keeps them like that, and film thirteen shows it."
+ ],
+ [
+  "j16",
+  "Which one is it? You know the answer now. It depends on who is reading."
+ ],
+ [
+  "k01",
+  "Back to work. At the start of film seven, there was a box that multiplied seven by three. Twenty-one. I never opened it. Let's do that now."
+ ],
+ [
+  "k02",
+  "First, a small thing. In our tens, how do you multiply by ten? You put a zero behind. Every digit moves one place left, and there it's worth ten times as much."
+ ],
+ [
+  "k03",
+  "In twos, a place to the left is worth double. So move every wire one place left, put a zero on the right, and the number has doubled. Seven becomes fourteen."
+ ],
+ [
+  "k04",
+  "What does it cost? Nothing. No gate at all. The wires go in here, and come out one place further. It's a slanted bundle of wires."
+ ],
+ [
+  "k05",
+  "It's called a shift. To the left, it doubles, if the answer still fits. Look at eight on four wires. Shift it once. The one falls off, and we've got zero."
+ ],
+ [
+  "k06",
+  "To the right, it halves, and the odd one falls off. Seven becomes three."
+ ],
+ [
+  "k07",
+  "And to the right with a sign? Then the empty place on the left takes a copy of the old left wire. Minus four is one, one, zero, zero. It becomes one, one, one, zero. Minus two. Put a zero in there, and you'd get a six."
+ ],
+ [
+  "k08",
+  "And minus three? It becomes minus two. Half of it would be one and a half below zero, and this way of shifting goes to the lower neighbour."
+ ],
+ [
+  "k09",
+  "How do you shift by any number of places, on order? With choosers. One row that shifts by one, or not. One row that shifts by two, or not. One by four. And who sets them? The number of places, in binary, on their select wires."
+ ],
+ [
+  "k10",
+  "Now multiply as you did at school. Seven, times one, one. One, times seven. Write it down. One, times seven, one place to the left. Fourteen. Add. Twenty-one."
+ ],
+ [
+  "k11",
+  "And in twos, there's no table to learn. Each line is either the number itself, or nothing. The number, or nothing. That's what an AND does, as a barrier."
+ ],
+ [
+  "k12",
+  "So here's the box, open. Four rows of barriers. Each one is moved one place further left. And adders that add the rows. For three, the first two barriers are up, and the other two are down."
+ ],
+ [
+  "k13",
+  "Seven, and fourteen, and nothing, and nothing. Twenty-one. That needs five places. But this box has eight wires out. It has to be able to do fifteen times fifteen as well."
+ ],
+ [
+  "k14",
+  "That's a lot of gates. On sixty-four wires, it's thousands of adder columns. That's why simple machines leave it out. They shift, and add, and shift, and add, with the one adder they have."
+ ],
+ [
+  "k15",
+  "But again, and again, needs a place where the sum so far can wait. Keep that in mind. We don't have one. How a real chip multiplies is film sixteen."
+ ],
+ [
+  "l01",
+  "Many circuits, and all of them want the same two numbers. So let's put together what we've got. Two numbers come in, X and Y. Let's make them eight wires wide. And every circuit gets both of them."
+ ],
+ [
+  "l02",
+  "Here's the adder, with its take-away wire. Here's a row of ANDs, one for each pair of wires. A row of ORs. A row of XORs. Here's the shifter. It moves X, and three wires of Y say how many places."
+ ],
+ [
+  "l03",
+  "And which is smaller? For those two questions, we ask the adder to take away, and look at its last carry, its sign and its alarm. Each answer is one wire. We put seven zeros in front, so that it's as wide as the others."
+ ],
+ [
+  "l04",
+  "Why the ANDs? What are they good for, on whole numbers? Think of the mark seven. Hex three seven. Put zeros on the left four wires of the other number, and ones on the right four. The barrier is down on one half, and up on the other. Out comes seven."
+ ],
+ [
+  "l05",
+  "An AND cuts wires out of a row. An OR puts some in. An XOR turns some over. That's how you get at single wires inside a number."
+ ],
+ [
+  "l06",
+  "Every block has its answer ready. And behind them stands our chooser, eight wires wide. A number on its select wires says whose answer goes out. Three wires, so eight orders."
+ ],
+ [
+  "l07",
+  "Here's the whole list. Zero, zero, zero, add. Zero, zero, one, take away. Both pick the adder. But the second one also raises the wire that turns Y over, and puts in the one. So do the two that ask for the smaller."
+ ],
+ [
+  "l08",
+  "The whole block is called the arithmetic and logic unit. A, L, U. It's the part of a machine that does the working out."
+ ],
+ [
+  "l09",
+  "Set it to add, and give it seven and three. Ten. Take away. Four. OR. Seven. XOR. Four. Shift seven to the left by three places. Fifty-six. Is seven smaller? No, and no. Zero. AND. Three."
+ ],
+ [
+  "l10",
+  "Take away and XOR both said four. Is that the same thing? No. That's luck. Try nine and three. Take away says six. XOR says ten."
+ ],
+ [
+  "l11",
+  "One more wire comes out at the side. It says one, when the whole answer is zero. We built it for, are they the same."
+ ],
+ [
+  "l12",
+  "And now close it. Two numbers in. An order in. One number out. And that little wire. You know every part of it, down to the charge."
+ ],
+ [
+  "l13",
+  "But doesn't all of it work, all the time, for one answer? It does. Every block is busy, and only one is heard. That's the price for not having to wait. Machines that must save energy hold the wires of the idle blocks still."
+ ],
+ [
+  "l14",
+  "Notice what kind of thing the order is. Also a pattern on a few wires. Zero, one, one, say. To the chooser, it means, XOR. Nobody else would know that. It's the same row of highs and lows as everything else."
+ ],
+ [
+  "l15",
+  "We've called several things a step along the way. Let's give them their own names. The time a gate takes is a gate delay. Add, or take away, is an order. Later, we'll keep whole orders as patterns, and call them instructions."
+ ],
+ [
+  "l16",
+  "So who puts it there? For now, we do, by hand. Film twelve finds someone better."
+ ],
+ [
+  "m01",
+  "One kind of number is still missing. A half. A price. A tenth of a second. What do wires do with a point?"
+ ],
+ [
+  "m02",
+  "Often, nothing. A shop doesn't count euros. It counts cents. Three hundred and ninety-nine cents. Eight wires won't do, so give it a few more, and it's a whole number again. Everyone agrees where the point goes when it's shown. That's exact, and it's what you want for money."
+ ],
+ [
+  "m03",
+  "But for the weight of an atom, and the distance to a star, that's no good. One needs places far to the right. The other needs them far to the left. You'd need hundreds of wires, and most of them would be zeros."
+ ],
+ [
+  "m04",
+  "On paper, you'd write it like this. Six point zero two, times ten to the twenty-three. A few digits. And a small number, that says where the point goes."
+ ],
+ [
+  "m05",
+  "In twos, it's the same. Places to the right of the point are worth a half, a quarter, an eighth. Each is half the one before. So one, point, one, zero, one, is one, and a half, and an eighth."
+ ],
+ [
+  "m06",
+  "Move the point three places to the right. One, one, zero, one. Thirteen. So thirteen is those digits, and a three."
+ ],
+ [
+  "m07",
+  "So cut the row of wires in three. One wire for the sign. Some, for how far the point moves. The rest, for the digits. It's called floating point, because the point can float to wherever it's needed."
+ ],
+ [
+  "m08",
+  "In a common size, that's sixty-four wires. One for the sign, eleven for how far, and fifty-two for the digits. And here, by the way, the flag for minus is back. It even has its two zeros."
+ ],
+ [
+  "m09",
+  "Now ask it for a tenth. In tens, that's nought point one. One digit. How does it look in twos?"
+ ],
+ [
+  "m10",
+  "Here's how to find the digits. Double it. If one whole comes out in front of the point, the next digit is a one. If not, it's a zero. Because doubling moves everything one place to the left."
+ ],
+ [
+  "m11",
+  "Point two. Zero. Point four. Zero. Point eight. Zero. One point six. One. Keep the point six. One point two. One. Keep the point two. Point four. Zero. But wait. We've been at point four before."
+ ],
+ [
+  "m12",
+  "There's the first zero. And from there, zero, zero, one, one. Zero, zero, one, one. Again and again. It never ends. In twos, a tenth has no last digit."
+ ],
+ [
+  "m13",
+  "Is that strange? You know it from a third. Point three, three, three. In tens, a third never ends. For a tenth in tens, you cut into ten equal parts, and that's how our places are made. In twos, we can only cut in halves, and halves of halves. And no number of halvings gives you a tenth."
+ ],
+ [
+  "m14",
+  "So after the last digit that fits, it's cut off, and rounded. What's stored is the nearest number that has a pattern. For a tenth, that's a hair more than a tenth. The first wrong figure is at the eighteenth place."
+ ],
+ [
+  "m15",
+  "You can see it on almost any computer. Ask Python, say, for point one, plus point two. It says, point three, then fifteen zeros, and a four. That's with sixty-four wires, and a program that prints every digit it needs. With fewer wires, or shorter printing, you'd see something else."
+ ],
+ [
+  "m16",
+  "Is it broken, then? Or a bit random? No. Let's look at exactly what happened. Around point three, there are two neighbours that have a pattern. This one, a hair below. And this one, a little above. Between them, there's nothing."
+ ],
+ [
+  "m17",
+  "A tenth was a hair too much. Two tenths, also. Add them exactly, and you land here. As it happens, in the very middle between the two. There's a fixed rule for that as well, and here it picks the upper one. Film sixteen does this sum by hand, wire by wire."
+ ],
+ [
+  "m18",
+  "For this kind of adding, the rule is this. Give the answer you'd get by doing the sum exactly, and then rounding once. It's been a standard since nineteen eighty-five, and nearly every machine follows it. The same size, and the same rule, and you get the same wires. How many figures you see depends on whoever prints them."
+ ],
+ [
+  "m19",
+  "So if you've measured something, or rounded it along the way, don't ask whether two of them are the same. Ask how close they need to be. And our prices, we'll go on counting in cents."
+ ],
+ [
+  "m20",
+  "And there's no meaning on these wires, either. Nothing on them says, I'm a number with a point. Whoever reads them has to know."
+ ],
+ [
+  "m21",
+  "So here's what we have now. Four wires, or thirty-two, can be a count, or a debt. A letter. A colour. The height of a sound. A number with a point."
+ ],
+ [
+  "m22",
+  "And what is it not? It's not that the machine knows any of this. There's no little minus in there, and no pink. There's high, and low, and what we've agreed. If you lose the agreement, the wires are all still there, and the meaning is gone."
+ ],
+ [
+  "m23",
+  "And we have one box now, that takes two patterns, and an order, and gives back a third. The gap in the ladder, the one that said \"mean\", is filled."
+ ],
+ [
+  "m24",
+  "So use it. Seven. Three. Add. There it is. Ten."
+ ],
+ [
+  "m25",
+  "Now add nine more. For that, the ten has to go back in, at the top. So take the seven away. Put zero on those wires for a moment."
+ ],
+ [
+  "m26",
+  "And the ten is gone. It says three. Of course it does. Zero and three. This box has never kept anything. It answers whatever is on its wires, right now. Change them, and it answers something else."
+ ],
+ [
+  "m27",
+  "So where does a machine keep the ten, while it fetches the nine?"
+ ]
+]
