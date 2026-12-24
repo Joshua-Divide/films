@@ -1,0 +1,626 @@
+[
+ [
+  "a01",
+  "Here's the label on a memory stick. Sixteen gigabytes. Fifty-six hundred. CL forty-six. And here's another. The same, only CL thirty-six, and it costs more. Which number did you just pay for?"
+ ],
+ [
+  "a02",
+  "Most people guess that the bigger number is better. Here it's the smaller one. And most people guess that the second stick makes the machine a fifth faster. It doesn't. Let's find out what it does."
+ ],
+ [
+  "a03",
+  "We have a good reason to look. In the last film, one row wasn't in any cache. Its request has left the processor's chip. It's just arriving here."
+ ],
+ [
+  "a04",
+  "Here's the stick, whole. A green board. Eight black chips, all the same. And along the edge, gold contacts, where it's pushed into the machine."
+ ],
+ [
+  "a05",
+  "It isn't the other thin stick in a laptop, the one with the storage on it. That one keeps, and it's slower, about a thousand times by our round figures. This one forgets everything as soon as the power's gone."
+ ],
+ [
+  "a06",
+  "And here's the label. Sixteen gigabytes, that's how much it holds. The rest is a riddle. Fifty-six hundred. Forty-six, forty-five, forty-five. Let's cover it up, and uncover each number when we've earned it."
+ ],
+ [
+  "a07",
+  "The sixteen gigabytes are counted in steps of one thousand and twenty-four, as in film eleven. That's seventeen billion bytes. And the fifty-six hundred is often called megahertz. That's wrong, and we'll see why."
+ ],
+ [
+  "a08",
+  "A trip to memory takes about a hundred billionths of a second. That was our round figure. You'll see that the chip itself needs much less. The rest is the road, and the queue, and all the caches that had to say no first. We'll put all of it on one ruler."
+ ],
+ [
+  "b01",
+  "What's inside one of these chips? We know the cell from film eleven. One transistor as a door, and behind it, a tiny store of charge. A full store is a one, an empty store is a zero."
+ ],
+ [
+  "b02x1",
+  "And we know the grid. A row line opens all the doors in one row. Each store pours out onto its own column line. And at the foot of each line, a ring decides, was that up, or down?"
+ ],
+ [
+  "b02",
+  "How many cells does one chip have? Eight chips make sixteen gigabytes, so each has two. That's seventeen billion cells. Then draw one grid. A hundred and thirty-one thousand rows, and as many columns."
+ ],
+ [
+  "b03",
+  "Will it work? Take one store, and open its door. In film eleven, the column line was ten times as large as the store. The line waited at half a volt, and one full store lifted it to point five four five. That was already a small step."
+ ],
+ [
+  "b04",
+  "Now the line is a hundred times longer. It's the same tiny puff of charge, and it's spread over a hundred times as much metal. Point five zero zero four. No ring in the world can tell that from nothing."
+ ],
+ [
+  "b05",
+  "So one big grid fails. And not because it's slow. It can't be read at all."
+ ],
+ [
+  "b06",
+  "So cut it up. Many small grids, each with short lines, and each with its own row of rings. That's what a chip is. From above, it looks like a city of blocks."
+ ],
+ [
+  "b07",
+  "And the blocks are gathered in groups that work on their own. Each group has its own decoder, and its own open row. A group like that is called a bank. We've used that word for our thirty-two registers. This is something much larger, but the idea's the same, a field with a decoder of its own. And it so happens that this chip has thirty-two of them."
+ ],
+ [
+  "b08",
+  "In every bank, sixty-five thousand five hundred and thirty-six rows. And in every row, one thousand and twenty-four places, with eight bits in each."
+ ],
+ [
+  "b09",
+  "Careful, we now have two kinds of row. A row in a cache is one packet, sixty-four bytes here. A row in here is one line of cells, all behind the same row line. That's much longer. So when I mean the packet, I'll say cache row."
+ ],
+ [
+  "b10",
+  "Why not a thousand banks, or a million? Because each one needs its own decoder, and its own rings, and those hold no numbers. They only cost room. So thirty-two is a compromise, like everything in here."
+ ],
+ [
+  "b11",
+  "Now somebody has to say which place. Count the wires. Five for the bank. Sixteen for the row. Ten for the column. Thirty-one wires, only for the address. For each chip. And then the wires for the numbers, and the orders, and the supply."
+ ],
+ [
+  "b12",
+  "But we don't need all of it at once. A row opens, all of it, and while that's going on, nobody wants to know the column yet. So send the row first. And when the row's lying there, send the column. Over the same wires."
+ ],
+ [
+  "b13",
+  "Isn't that twice as slow? Hardly. The second half goes out while we'd be waiting anyway. We save wires, and lose next to nothing."
+ ],
+ [
+  "b14",
+  "And why are there eight chips? Because a chip only gives a little at a time. Each of these has eight wires for numbers. So chips stand side by side, in teams, and everybody in a team does exactly the same, at the same moment. Bank three, row seven, column thirty-two. Each brings its own piece of the answer."
+ ],
+ [
+  "b15",
+  "On this kind of stick, there are two teams of four. Four chips, eight wires each, that's thirty-two wires. A row for a cache is sixty-four bytes. So those four chips pour sixteen times, one beat after another, and the cache row is complete."
+ ],
+ [
+  "b16",
+  "So your seven doesn't live in one chip. A number has four bytes, and there's one in each."
+ ],
+ [
+  "b17",
+  "And which wires of an address choose the bank? Let's think about it as we did with the cache. A program walks along a list. If neighbours lay in the same bank, but in different rows, each step would close one row and open another. That's bad."
+ ],
+ [
+  "b18",
+  "So whoever sends the orders takes the bank from the low wires, just above the sixty-four bytes. Then the first cache row lies in bank zero, the next in bank one, the next in bank two. After thirty-two of them, it's bank zero again. And there, the same row is still open."
+ ],
+ [
+  "b19",
+  "Real machines mix the wires in a more tangled way than that. But the aim is the same. What's asked for together shouldn't stand in each other's way. Remember this. It'll pay off in a few minutes."
+ ],
+ [
+  "c01",
+  "Now let's do one read, and time it. The stick has its own clock. It ticks two thousand eight hundred million times a second. So one of its ticks is a little more than a third of a billionth."
+ ],
+ [
+  "c02",
+  "And the label says fifty-six hundred. That's twice as much. How? A tick goes up, and comes down again. This road sends one bit when it goes up, and one when it comes down. Two beats for every tick."
+ ],
+ [
+  "c03",
+  "The first order. Open. Bank three, row seven. It comes from the processor's chip, and we'll build the one who sends it in a moment. The row line starts to fill, door after door, and thousands of stores tip out."
+ ],
+ [
+  "c04",
+  "Now nobody may touch anything. The lines lean, a little up, a little down. The rings begin to fall, slowly first, then faster. They pull each line all the way, to high or to low, and through the open doors, they fill the stores again. So now the row stands in two places. In the cells, and in the rings."
+ ],
+ [
+  "c05",
+  "How long do you have to wait, from \"open\", until you may pick? Forty-five ticks. That's the second number on the label. Sixteen billionths of a second."
+ ],
+ [
+  "c06",
+  "The second order. Pick. Column thirty-two. The row is already standing in the rings. So the chooser only has to take a piece of it, and send it to the pins."
+ ],
+ [
+  "c07",
+  "That's shorter, isn't it? No. The piece has to cross half the chip, and go through a small queue at the edge, so that all four chips start on the same beat. Forty-six ticks. That's the first number. CL. The time from \"pick\" to the first bit."
+ ],
+ [
+  "c08",
+  "And then it pours. Sixteen beats, less than three billionths, and the cache row is through."
+ ],
+ [
+  "c09",
+  "And if the next piece from the same row is wanted, too? Then nobody has to open anything. The picks can follow one another like beads on a string. The first piece costs forty-six ticks of waiting. The second is there five billionths later. Not quite without a gap. One pour takes three, but one bank needs five from one pick to the next."
+ ],
+ [
+  "c10",
+  "Say you want everything this row has. In four chips, that's four thousand and ninety-six bytes. Sixty-four pours. A bit more than three hundred billionths. And the wait at the beginning was only thirty-two. That's what we meant long ago by slow to start, and quick to pour."
+ ],
+ [
+  "c11",
+  "The third order. Close. The doors shut. But all these lines now stand at high or low, and that's no good for the next row. They have to go back to exactly half, or a tiny puff would never be seen. So each line is joined for a moment to the second line of its ring. One is high, one is low. Charge runs across, and they meet in the middle. Forty-five ticks. The last number."
+ ],
+ [
+  "c12",
+  "Now the whole label can be read. Forty-six, to pick. Forty-five, to open. Forty-five, to close."
+ ],
+ [
+  "c13",
+  "So how long does a read take? It depends on who was here before you. Let's put three readers on one ruler."
+ ],
+ [
+  "c14",
+  "The lucky one. His row's already open. He only has to pick. Sixteen and a half billionths."
+ ],
+ [
+  "c15",
+  "The second one. The bank is closed, and waiting. Open, then pick. Thirty-two and a half."
+ ],
+ [
+  "c16",
+  "And the third one. Somebody else's row is open. Close it, while the lines find their middle. Open mine, while the rings make up their mind. And pick, while the piece crosses the chip. Forty-eight and a half. Three times as long as the first, for the same number, from the same chip."
+ ],
+ [
+  "c17",
+  "Now the other stick. Its label says thirty-six, thirty-eight, thirty-eight. The same clock. Lay it right under the first."
+ ],
+ [
+  "c18",
+  "Thirteen, twenty-six and a half, and forty. So what you pay for is this. Between three and a half and eight and a half billionths, on each trip."
+ ],
+ [
+  "c19",
+  "Is that a fifth faster? The pick is. But put the whole trip on the ruler. A hundred billionths, by our round figure, and the bank was closed. Thirty-five of them are spent in here. The other sixty-five are caches that say no, and the queue, and the road, there and back. The better stick doesn't touch those."
+ ],
+ [
+  "c20",
+  "So a hundred becomes ninety-four. Six in a hundred. And only for the visits that miss in every cache. All the others never see the stick at all."
+ ],
+ [
+  "c21",
+  "How can the same kind of cell be quicker? This stick gets more voltage. One point two five, in place of one point one. More push, so the lines fill sooner. And the maker has tested that these chips can stand it. We know what it costs, too. Heat."
+ ],
+ [
+  "c22",
+  "Couldn't a row simply stay open, in case the next one wants it, too? It could, and often it does. It's a bet, the old one, next door. If the next reader wants the same row, he saves half. If he wants another, he loses half again. So somebody has to decide, each time."
+ ],
+ [
+  "d01",
+  "There's something else going on in there, all the time. A full store is one with electrons pulled off, as we saw in film eleven. And the doors aren't quite tight. Even when they're shut, a few electrons slip back in. That's the leak from film two."
+ ],
+ [
+  "d02x2",
+  "Each of them takes away a bit of the plus. So a one slowly sinks. And when it has sunk below one half, it's a zero, and nobody can ever tell that it was once something else."
+ ],
+ [
+  "d02",
+  "Let's follow one weak cell. We'll make up its numbers. After thirty-two thousandths of a second, it has sunk from one to point five nine. When its door opens now, the line still rises, to point five zero eight. Only just. The ring falls to the right side, and the store is full again."
+ ],
+ [
+  "d03",
+  "Now forget it once. After sixty-four thousandths, it's at point three four. The door opens, and the line goes down. The ring is very sure of itself. It makes a clean, perfect zero, and writes it back."
+ ],
+ [
+  "d05x3",
+  "So before that happens, every row has to be opened. That's all. Opening it is enough, because the rings fill the stores again. It's called refresh. We met it as a remark. Now let's see its bill."
+ ],
+ [
+  "d05",
+  "On this chip, each row has to be opened every thirty-two thousandths of a second. In film eleven we said, more than fifteen times a second. That's the older rule, and this chip wants it about thirty times. There are sixty-five thousand rows in a bank. So the chip does eight rows of every bank in one go, and it needs eight thousand one hundred and ninety-two goes to get round."
+ ],
+ [
+  "d06",
+  "That's one go every three point nine millionths of a second. And each lasts two hundred and ninety-five billionths. For that time, all the banks are busy with themselves. Whoever comes now has to wait."
+ ],
+ [
+  "d07",
+  "Who gives the order for that? The same one who says open, and close. He only calls out, refresh. Which rows are next, the chip knows by itself. It has a small counter for that, and the counter goes round and round."
+ ],
+ [
+  "d08",
+  "Two hundred and ninety-five, out of three thousand nine hundred. That's seven and a half in a hundred. For one thirteenth of all its time, memory does nothing but remember."
+ ],
+ [
+  "d09",
+  "For somebody who just happens to come by, that means eleven billionths of waiting, on average. Mostly nothing at all. And now and then, nearly three hundred. If you ever wonder why the same load isn't always equally quick, that's one of the reasons."
+ ],
+ [
+  "d11x4",
+  "And when it's hot? Leaking grows with heat, because heat throws electrons over the hill. Above eighty-five degrees, the rows have to be opened twice as often. Then it's fifteen in a hundred."
+ ],
+ [
+  "d11",
+  "With our weak cell, you can see why. Say that when it's hot, it loses its charge twice as fast. Then it's at point three four after only thirty-two. Too late. But after sixteen, it's at point five nine, and all is well."
+ ],
+ [
+  "d12",
+  "Can't it refresh one bank, while the others go on working? The newer ones can. It costs a more careful plan, but then nobody has to stand still, unless he wants just that bank."
+ ],
+ [
+  "e01",
+  "So far, one reader at a time. But there isn't only one. There are several processors, and the screen, and the drive. And every cache that fetches ahead. They all send their requests here."
+ ],
+ [
+  "e02",
+  "Here are ten of them, all for the same bank, in the order they came. Row seven. Row three. Seven. Three. Nine. Seven, three, nine, seven, three."
+ ],
+ [
+  "e03",
+  "Serve them like that. And to keep it easy, let each one wait until the one before has its number. Open seven, pick. Close it, open three, pick. Close it, open seven again. Every one after the first finds the wrong row. Ten openings."
+ ],
+ [
+  "e04",
+  "Four hundred and ninety-eight billionths, for ten small requests."
+ ],
+ [
+  "e05",
+  "Now look at the same ten again, all at once. Four of them want row seven. Four want row three. Two want nine. So sort them."
+ ],
+ [
+  "e06",
+  "Open seven, and pick four times. Close. Open three, pick four times. Close. Open nine, twice. Three openings, in place of ten. Two hundred and seventy-three billionths. Nearly half the time is gone, and it's the same chip, the same stick, and the same ten requests."
+ ],
+ [
+  "e07",
+  "That's a job for a circuit of its own. It stands between the caches and the stick, on the processor's chip, and it's called the memory controller. It has a queue, and unlike all our queues so far, it's allowed to change the order."
+ ],
+ [
+  "e08",
+  "How does it do that? For every bank, it keeps one register with the number of the open row. And every waiting request has a comparator. Same row? Then you may go first."
+ ],
+ [
+  "e09",
+  "Is that fair? Look at the second one in the line. He wanted row three. He would have had his number after eighty-seven billionths. Now he gets it after a hundred and forty-five."
+ ],
+ [
+  "e10",
+  "And it can get worse. Say new requests for row seven keep coming in. Then he waits for ever. So there has to be a rule on top. Each of them has a small counter, and it goes up while he waits. When it's full, he's next, whatever row is open."
+ ],
+ [
+  "e11",
+  "But aren't requests allowed to overtake each other a danger? What if one of them is a store, and a load for the same shelf runs past it? Yes. We've seen that, with the letter box. So the same address is never overtaken. Only strangers may pass."
+ ],
+ [
+  "e12",
+  "Now, that was one bank. All ten wanted the same. But there are thirty-two banks. And here's the best thing about them. While one is opening its row, nobody uses the wires. So why should the others wait?"
+ ],
+ [
+  "e13",
+  "Two requests, for two different banks, on the same half of the stick. First, one after the other. Open, pick, pour. And then the next one. Open, pick, pour. Seventy-one billionths."
+ ],
+ [
+  "e14",
+  "And now, the second \"open\" goes out right behind the first. Both rows are opening at the same time, each in its own bank, with its own rings. Then pick, and pick. Only at the end do they need the same thirty-two wires. So one pours, and then the other."
+ ],
+ [
+  "e15",
+  "Thirty-eight, in place of seventy-one. The second one cost us only three billionths more. The time it takes to pour."
+ ],
+ [
+  "e16",
+  "With eight banks, it's fifty-five, in place of two hundred and eighty-three."
+ ],
+ [
+  "e17",
+  "Now go back to our ten, with their three rows. This time the rows lie in three different banks. We don't sort anything. We take them exactly as they came."
+ ],
+ [
+  "e18",
+  "Open all three at once. Wait. And then pour, pour, pour, ten times, whoever's next. Sixty-one billionths."
+ ],
+ [
+  "e19",
+  "Is that a fair race? When we sorted, everybody waited politely for the one before. So let the sorted ones follow like beads, too. A hundred and seventy-three. Still nearly three times as long, because that one bank has to close and open, and close and open again."
+ ],
+ [
+  "e20",
+  "Look at the pours, too. In the sorted line, there's a small gap after each. That's the moment one bank needs between two picks. With three banks, another one's pour drops right into it."
+ ],
+ [
+  "e21",
+  "So the best cure for a fight over one bank is not to have the fight. That's why the bank comes from the low wires of the address."
+ ],
+ [
+  "e22",
+  "And there's the answer we owed. Can memory have many requests under way at the same time? Yes. That's what banks are for. That's why fetching ahead can work at all."
+ ],
+ [
+  "e23",
+  "So now we have two different numbers, and nearly everybody mixes them up. How soon? A hundred billionths until your first bit is here. That's called latency. And how much a second? That's something else. It's called bandwidth."
+ ],
+ [
+  "e24",
+  "Take the label. Fifty-six hundred million beats a second. On each beat, sixty-four wires, eight bytes. That's nearly forty-five billion bytes a second. Forty-five gigabytes."
+ ],
+ [
+  "e25",
+  "But only if the road is always full. Say you ask for one cache row, wait until it's here, and only then ask for the next. Sixty-four bytes, every hundred billionths. That's six tenths of a gigabyte. On the very same stick."
+ ],
+ [
+  "e26",
+  "To fill one half of the stick, there have to be thirty-five requests under way at any moment. Thirty-five for the other half, too."
+ ],
+ [
+  "e27",
+  "We've seen both on the laptop. The scattered chain, where each number says where the next one is, a hundred and fifteen billionths for each cache row, and there it has a hundred and twenty-eight bytes. That's one gigabyte a second. And the walk straight on, where the chip can see what's coming, ten."
+ ],
+ [
+  "e28",
+  "And if forty-five isn't enough? Put in a second stick, with wires of its own. A second road like that is called a channel. Twice as many bytes in a second. And the first one arrives not one moment sooner. Strictly, our stick already has two narrow roads, one for each half. But in a shop, a channel means all sixty-four wires."
+ ],
+ [
+  "e29",
+  "That's also why shops sell sticks in pairs. Two sticks on two roads are better than one large stick on one road, for everybody who pours. For everybody who follows a chain, it makes no difference."
+ ],
+ [
+  "e30",
+  "Now you can also see what's wrong with that word, megahertz. The clock on the stick makes two thousand eight hundred. The fifty-six hundred counts beats. It tells you how wide the stream is. It tells you nothing about how long you wait for it. That's in the other numbers, and hardly anybody reads them."
+ ],
+ [
+  "f01",
+  "A phone has no room for a stick. And it runs on a battery. But it has gigabytes, too. The same cells, one door and one store. What's different?"
+ ],
+ [
+  "f02",
+  "Let's do the sum. Each time a wire changes, it costs energy, and we know how much from film three. It goes with the wire's size, and with the voltage twice over. The stick's wires work at one point one volts. In the newer phone memories, at half a volt."
+ ],
+ [
+  "f03",
+  "That's less than half the voltage. And because it counts twice over, it's only about a fifth of the energy. For every bit that goes over the road. And the road's shorter as well, a few millimetres, not a hand's width. So less metal to fill."
+ ],
+ [
+  "f04",
+  "Then why doesn't the stick work at half a volt, too? Because its signal has to go through a plug, and across a board, past other things that chatter. With half the voltage, a little noise is enough to turn a one into a zero. Short wires are quiet wires."
+ ],
+ [
+  "f05",
+  "Now put the phone in your pocket. Nobody asks for anything. But the rows still have to be opened. Take a chip like the one on our stick. Two million rows, about thirty times each. That's sixty-five million openings, every second, only so that nothing is lost."
+ ],
+ [
+  "f06",
+  "So a phone's memory can be told: only this quarter matters. The rest is allowed to forget. Sixteen million. And the chip walks its rows by itself, with its own small counter, so that the processor can sleep."
+ ],
+ [
+  "f07",
+  "What's the price? With such a low voltage, there's no margin for plugs and long wires. So in a phone, the chips are soldered in. What you buy is what you have. For laptops, there's now also a flat module that's screwed down close to the processor, so that the wires stay short."
+ ],
+ [
+  "f08",
+  "Is it slower? You'd think so. The laptop we measured has an older kind of phone memory. Four thousand two hundred and sixty-six million beats, on sixteen bytes. Sixty-eight gigabytes a second. That's more than our stick. And the first byte of a scattered walk took a hundred and fifteen billionths. The round figure we've been using for our stick is a hundred. So more pours, and the first drop comes no sooner. Two numbers, once again."
+ ],
+ [
+  "g01",
+  "All of this rests on one thing. A tiny heap of charge stays where it is, until we look."
+ ],
+ [
+  "g02",
+  "In nineteen seventy-eight, Intel had memory chips that sometimes gave a wrong bit. Afterwards, the same cell worked perfectly well again. Nothing was broken. It took them a while to find out who it was. It was the box around the chip."
+ ],
+ [
+  "g03",
+  "The ceramic had traces of uranium in it. Now and then, one of its atoms breaks up, and shoots out a small, heavy piece. It goes through the silicon, and leaves a trail of loose electrons. And if there's a store beside the trail, they fall in, and wipe out its plus."
+ ],
+ [
+  "g04",
+  "The cases are cleaner now. But particles also come from the sky. And there's heat, and doors that leak more with age. None of that you can switch off."
+ ],
+ [
+  "g05",
+  "How often does it happen? Remember Google's count? One machine in three, in a year. Counted by the stick, it was more than eight in a hundred. And the wrong bits weren't spread evenly. A few sticks made most of the trouble."
+ ],
+ [
+  "g06",
+  "And what does one bit do? Take the letter seven. As a number, that's hex thirty-seven. Eight bits. Zero zero one one, zero one one one."
+ ],
+ [
+  "g07",
+  "Now electrons slip into one of the ones, and it fades. Zero zero one one, zero zero one one. Hex thirty-three. And that's a letter, too. Three."
+ ],
+ [
+  "g08",
+  "Nothing beeps. A seven on your bill has turned into a three, and it looks as good as any other three."
+ ],
+ [
+  "g09",
+  "And it needn't be a number. A program lies in memory, too. Here's a line of SUM. Add. Zero one C three eight three B three. Turn over one single bit of it, the second from the left. This time, a zero becomes a one."
+ ],
+ [
+  "g10",
+  "It's still a perfectly good instruction. It says, take away. SUM runs as always, seven, three, nine, four, two. And the total is minus twenty-five."
+ ],
+ [
+  "h01",
+  "Film eleven had a guard for that. One spare bit, that makes the number of ones even. If a bit flips, it's odd. We know that something's wrong, but not what. So we can stop, but we can't mend."
+ ],
+ [
+  "h02",
+  "Here's the wish. We want the guards to point at the culprit. And if we know which bit is wrong, we needn't ask what it should be. There are only two values. Turn it over."
+ ],
+ [
+  "h03",
+  "One guard can say two things. All's well, or not. Two guards can say four things. Three, eight. So with four guards, sixteen. That's enough to name any one of a dozen places, and still have one left for, all's well."
+ ],
+ [
+  "h04",
+  "So each guard shouldn't watch everybody. Each should watch a different group. Then the pattern of complaints says who it was. But which groups?"
+ ],
+ [
+  "h05",
+  "Number the places, and write the numbers in binary. The first guard watches all the places that have a one in their last digit. One, three, five, seven, nine, eleven. The second, all that have a one in the digit worth two. Two, three, six, seven, ten, eleven."
+ ],
+ [
+  "h06",
+  "The third, the digit worth four. Four, five, six, seven, twelve. And the last, the digit worth eight. Eight to twelve."
+ ],
+ [
+  "h07",
+  "Do you see it? Every place has its own mixture. And the mixture is the number of the place. If place ten goes wrong, who complains? Ten is eight and two. So the guard of eight, and the guard of two. And nobody else."
+ ],
+ [
+  "h08",
+  "Where do the guards themselves sit? In the places one, two, four and eight. Each of those is watched by only one guard, himself. So he can be set without disturbing the others."
+ ],
+ [
+  "h09",
+  "Now write the seven. Its eight bits go into the free places. Zero, zero, one, one, zero, one, one, one."
+ ],
+ [
+  "h10",
+  "Guard one looks at three, five, seven, nine, eleven. Zero, zero, one, zero, one. That's two ones. Even already. So he's a zero. Guard two looks at three, six, seven, ten, eleven. Four ones. A zero."
+ ],
+ [
+  "h11",
+  "Guard four. Five, six, seven, twelve. Zero, one, one, one. That's three. Odd. So he's a one. And guard eight. Nine, ten, eleven, twelve. Zero, one, one, one. A one."
+ ],
+ [
+  "h12",
+  "Now let it lie in memory for a while. And place ten fades to a zero. Read on its own, the byte says three."
+ ],
+ [
+  "h13",
+  "But ask the guards. Guard one, even. Fine. Guard two, three ones. Odd. Guard four, even. Fine. Guard eight, three ones. Odd. Two and eight. Ten."
+ ],
+ [
+  "h14",
+  "Turn it over. Seven. Nobody ever knew."
+ ],
+ [
+  "h15",
+  "Was that luck, with place ten? Let's go through them all. Place one goes wrong: guard one complains. Three: one and two. Six: two and four. Eleven: one, two and eight. Every single time, the complaints add up to the number of the place."
+ ],
+ [
+  "h16",
+  "And in gates, that's hardly anything. Each guard is a row of XORs, over his group. The four answers are a number. Put it into a decoder, and the wire that goes high turns one bit over, with one more XOR."
+ ],
+ [
+  "h17",
+  "What if a guard flips himself? Place four, say. Then only the guard of four complains. Four. And it's he who is turned back. The byte was never touched."
+ ],
+ [
+  "h18",
+  "It's named after Richard Hamming. Now let's try to break it. Two flips in the same word. Place five, and place ten. Five is four and one. Ten is eight and two. So all four guards complain. Eight, and four, and two, and one. Fifteen."
+ ],
+ [
+  "h19",
+  "There is no place fifteen. So at least we notice. But now take three and ten. The guard of two watches both. Two flips, and for him it's even again. He's calm. The guard of one complains, and the guard of eight. Nine."
+ ],
+ [
+  "h20",
+  "Nine was innocent! And the circuit turns it over. Now three bits are wrong, and the machine believes that it's all been mended. That's worse than no guard at all."
+ ],
+ [
+  "h21",
+  "How often does that happen? There are sixty-six ways to pick two places out of twelve. Fifteen of them point beyond the end. The other fifty-one accuse somebody innocent."
+ ],
+ [
+  "h22",
+  "So we need to tell one flip from two. And for that, the old guard is good enough. One more bit, that watches everybody. One flip, and the total is odd. Two flips, and it's even again."
+ ],
+ [
+  "h23",
+  "So. Somebody complains, and the total is odd: one flip, mend it. Somebody complains, and the total is even: two flips. Don't touch anything. Raise the alarm. And if nobody complains, and only the total is odd? Then it was that last guard himself."
+ ],
+ [
+  "h24",
+  "Five extra bits for eight? That's a lot. But look what happens when the word gets longer. Every new guard doubles the number of places that can be named. For sixty-four bits, it takes seven. And the one that watches everybody makes eight."
+ ],
+ [
+  "h25",
+  "Eight for sixty-four. So, one more chip for every eight. Now count on a stick from a server. On one like ours, there are often ten. Each half of the stick brings eight guard wires of its own, for its thirty-two. That's more than our sum asks for."
+ ],
+ [
+  "h26",
+  "And yours? The chips on our stick have some guards inside, eight for every hundred and twenty-eight bits. They mend one flip in the cells, silently, before anything leaves the chip. But if a bit is lost on the road, between the stick and the processor, those can't see it any more. The server's guards travel with the data, and are checked at the very end."
+ ],
+ [
+  "h27",
+  "So when a box says ECC, for error correcting code, ask where. Inside the chip, or all the way."
+ ],
+ [
+  "h28",
+  "There's one more kind of flip, one that somebody makes on purpose. By opening one row so often, that its neighbour changes. That's for film forty-seven."
+ ],
+ [
+  "i01",
+  "One question's still open. The road is full. Two channels, and both of them are always busy. Where could more come from?"
+ ],
+ [
+  "i02",
+  "The first way: more roads. But a chip only has so many edges, and so many pins. So take two processors, on one board. And each of them gets its own sticks, on its own roads. Twice the memory, and twice the bytes a second."
+ ],
+ [
+  "i03",
+  "And any program can still use any address. If the shelf hangs on the other side, the request crosses over, and is served there, and comes back."
+ ],
+ [
+  "i04",
+  "But it's further. On one server that somebody measured, about eighty-one billionths for the near side. And about a hundred and twenty-five for the far one. The same load instruction. The same kind of stick. Half as long again, only because of where the number happens to lie."
+ ],
+ [
+  "i05",
+  "So put a list on the wrong side, and every miss pays for it. Lay it half here and half there, and you're in between."
+ ],
+ [
+  "i06",
+  "It has a name. Non-uniform memory access. NUMA. One memory, by its addresses. Two, by distance. And who decides on which side a program's numbers lie? That's in film forty."
+ ],
+ [
+  "i07",
+  "The second way: make the road wider. A stick has sixty-four wires for numbers. Why not a thousand? Because you can't lay a thousand wires over a board, through a plug. They're too thick, and too far apart."
+ ],
+ [
+  "i08",
+  "So bring the memory closer. Take bare chips, lay them on top of each other, and drill thousands of tiny holes right through the silicon, filled with copper. Then stand the whole stack next to the processor, on a thin slice of silicon that carries the wires. Now a thousand and twenty-four fit. That's called HBM, high bandwidth memory."
+ ],
+ [
+  "i09",
+  "Each wire isn't much quicker than before. Six thousand four hundred million beats a second. But there are a thousand and twenty-four. Eight hundred and nineteen gigabytes a second, out of a single stack. Eighteen times our stick."
+ ],
+ [
+  "i10",
+  "So is that simply better memory? Let's give both of them two jobs. The first job is to pour. Two hundred and fifty-six million bytes, one after another. Our table from two films ago. The stick needs at least five point seven thousandths of a second. The stack, a third of one."
+ ],
+ [
+  "i11",
+  "The second job is a chain. A million notes, each one says where the next one lies. Now only one dot is on the road at any time, however wide it is. A million times a hundred billionths. A tenth of a second, on the stick. And on the stack? We found no measured number. But the cells are the same, so let's say the same. Then it's a tenth of a second there, too."
+ ],
+ [
+  "i12",
+  "Because what's at the end of the wires? The same cells. A door, a tiny store, a line that has to lean, a ring that has to decide. Stacking doesn't make a puff of charge any larger."
+ ],
+ [
+  "i13",
+  "So the stack is for those who pour. A chip that works on thousands of numbers side by side, and always knows long before what it'll want next. We'll build one of those, from film forty-one on."
+ ],
+ [
+  "i14",
+  "Why doesn't everybody get one? It costs more to make. All those layers have to be thinned, drilled, and joined, and a single bad one spoils the pile. It can't be pulled out and replaced. And it sits right beside the hottest thing in the machine, and heat is what these cells like least."
+ ],
+ [
+  "i15",
+  "And your laptop, that mostly follows its nose, has caches."
+ ],
+ [
+  "i16",
+  "So now the whole road is open. From the charge behind one door, to the cache row that lands beside the adder. Our processor and its memory have no closed box left."
+ ],
+ [
+  "i17",
+  "But it's our machine. We made it up, and we made it simple. There's another one in your bag, and another in your pocket. What do those promise a program?"
+ ]
+]
