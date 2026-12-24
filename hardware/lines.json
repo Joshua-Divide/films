@@ -1,0 +1,1274 @@
+[
+ [
+  "a01",
+  "Here are two chips. They come from the same disc, they were made on the same day, from the same plan. One of them will be sold. The other one is thrown away. And nobody has made a mistake."
+ ],
+ [
+  "a02",
+  "To see why, we have to know how a chip comes to be. And we're stuck at the very first step. Last time, we drew a multiplier. A corner of it. Then we said, and so on, a thousand times."
+ ],
+ [
+  "a03",
+  "A pen can't do that. But a sentence can. For every wire of this number, and every wire of that one, an AND. We've said it, and it's all there. So let's write machines down, and not draw them."
+ ],
+ [
+  "a04",
+  "There are languages for this. They look like programs. And that's dangerous, because they aren't."
+ ],
+ [
+  "a05",
+  "Here are two registers. In one is a seven, in the other one a three. We want them to change places. And here are two lines. A becomes B. B becomes A."
+ ],
+ [
+  "a06",
+  "Read them the way we read SUM in film twelve. One line, then the next. A becomes B. So A is three now. B becomes A. A is three. So B gets a three."
+ ],
+ [
+  "a07",
+  "Three and three. The seven is gone. As a program, these two lines are wrong. Anyone who has written one knows the cure. Put the seven somewhere safe first."
+ ],
+ [
+  "a08",
+  "Now look at what the two lines say, if they're a drawing. A gets its next value from B. So there's a wire, from the output of B, to the door of A."
+ ],
+ [
+  "a09",
+  "And B gets its next value from A. Another wire, the other way. That's all. Two registers, and two wires that cross."
+ ],
+ [
+  "a10",
+  "Seven here, three there. What stands at the doors? A three in front of A, and a seven in front of B. Both have been there all along. Tick."
+ ],
+ [
+  "a11",
+  "Three, and seven. Nothing was lost, and there was no third place. Film ten told us why it works. A flip-flop shows the old value until the tick, and the new one after it. Both doors shut in the same moment."
+ ],
+ [
+  "a12",
+  "Now turn the two lines round. B becomes A, first. Then A becomes B. What changes?"
+ ],
+ [
+  "a13",
+  "Nothing. It's the same two wires. It doesn't matter which one you drew first."
+ ],
+ [
+  "a14",
+  "That's the test. If you can shuffle the lines, and it's still the same thing, then you're reading a drawing. In a program, the order is the meaning."
+ ],
+ [
+  "a15",
+  "So who runs this text? Nobody does. It isn't fetched, there's no counter that points at a line."
+ ],
+ [
+  "a15b",
+  "It describes something, the way a floor plan describes a house. You can't run a floor plan. You can build it."
+ ],
+ [
+  "a16",
+  "Then what if two lines both say what one wire is? This wire is B. And elsewhere on the page, this wire is five. In a program, the later one wins."
+ ],
+ [
+  "a17",
+  "Here, both are built. Two outputs on one wire. One says three, and the other says five. We've seen that fight in film seven. It ends in heat. So the tool that reads the page refuses, and says, this has two drivers."
+ ],
+ [
+  "a18",
+  "And one more thing looks familiar, and isn't. If. If the button is pressed, A becomes B, otherwise A stays."
+ ],
+ [
+  "a19",
+  "In a program, one side happens, and the other one doesn't. Here, both sides are built."
+ ],
+ [
+  "a19b",
+  "There's a wire from B, and a wire from A itself, and a chooser between them. The unwanted one waits in front of it, all its life."
+ ],
+ [
+  "a20",
+  "So when you read a line like that, don't ask, what does it do now? Ask, what does it build?"
+ ],
+ [
+  "a21",
+  "Now a line that looks harmless. Total is, total plus one. Always. Not at the tick, always."
+ ],
+ [
+  "a22",
+  "Build it. An adder, one of its inputs is a one. And its output goes back into its other input. There's no register in between. Do you know that machine?"
+ ],
+ [
+  "a23",
+  "It's the first thing that failed in film ten. It asks for one more, and one more, as fast as the gates can go, and never says when."
+ ],
+ [
+  "a24",
+  "With one small arrow, it's a counter. Total becomes, total plus one, at the tick. Now there's a register in the ring. One sign on the page, and it's the difference between a runaway and a clock."
+ ],
+ [
+  "a25",
+  "So there are two kinds of line, and you have to know which one you're reading. This is always so. That's gates. And, this becomes that, at the tick. That's a register."
+ ],
+ [
+  "a26",
+  "And our multiplier? For every wire of the one number, for every wire of the other, an AND. That can be written in three lines."
+ ],
+ [
+  "a27",
+  "For every. In a program, that's a loop. It goes round a thousand times, and each time it does one thing."
+ ],
+ [
+  "a27b",
+  "Here, nobody goes round. The program that reads the page goes round, once, while it builds. And then there are a thousand and twenty-four ANDs, for good."
+ ],
+ [
+  "b01",
+  "Two wires are a toy. Can we read a whole machine? We have one, in film twelve. It was built for a single job. It walks along five shelves, and adds them up."
+ ],
+ [
+  "b02",
+  "There, everything was thirty-two wires wide. Its answer is twenty-five. So let's cut it down to what the job needs. Eight wires for the total. Eight for where. Three wires can count down from five. And three for the step."
+ ],
+ [
+  "b03",
+  "Here it is as text. Twenty-five lines. We won't learn to write this. But let's read it once, slowly, because every page of every chip looks like this one."
+ ],
+ [
+  "b04",
+  "At the top, the edge of the machine. What goes in, what comes out. In come the clock, and reset, and eight wires from the shelves. Out go eight wires that say which shelf. And the result."
+ ],
+ [
+  "b05",
+  "Then come the things that remember. Reg, for register. Step. Total. Where. Left. Three, eight, eight, three. So twenty-two flip-flops, and those are all there are."
+ ],
+ [
+  "b06",
+  "What do the brackets mean? Seven, down to zero. Those are the names of the wires. Eight of them, and number seven is the heavy one."
+ ],
+ [
+  "b07",
+  "Now the lines that begin with wire. This one says, adding is, step equals one. That isn't an order to compare. It's a wire called adding, and it's high whenever the step is one. Always. It never stops being so."
+ ],
+ [
+  "b08",
+  "There are four of those. Starting, adding, walking, counting. In film twelve, that was the left edge of our table."
+ ],
+ [
+  "b09",
+  "Next one. First. If adding, then total. Otherwise, if walking, then where. Otherwise, left. You know what that builds."
+ ],
+ [
+  "b10",
+  "Two choosers, one behind the other. It's the one on the left side of our ALU. And second is the one on the right side."
+ ],
+ [
+  "b10b",
+  "What the shelf says, or four, or one."
+ ],
+ [
+  "b11",
+  "And the answer. If counting, then first minus second. Otherwise, first plus second. And one more wire, that says whether the answer is zero."
+ ],
+ [
+  "b12",
+  "Do you see how much is not on this page? No transistor. No gate. Not even an adder. There's a plus."
+ ],
+ [
+  "b13",
+  "And then the last part. Always, at the edge of the clock. Everything in here happens at the tick, and only then."
+ ],
+ [
+  "b14",
+  "Step becomes. If reset, zero. If starting, one. If adding, two. If walking, three. If counting, and not zero, back to one. And otherwise, four. That's our circles and arrows from film fifteen, in a single line."
+ ],
+ [
+  "b15",
+  "Total becomes. If starting, zero. If adding, the answer. Otherwise, total. It keeps itself. That's the enable."
+ ],
+ [
+  "b16",
+  "Where. If starting, sixty-four. That's our hex forty. If walking, the answer. And left. If starting, five. If counting, the answer."
+ ],
+ [
+  "b17",
+  "The answer has eight wires, and left has only three. What happens to the other five?"
+ ],
+ [
+  "b17b",
+  "They're let go. The page doesn't say so aloud. It's one of those places where a mistake can hide for a long time."
+ ],
+ [
+  "b17c",
+  "Here it's fine. Five, four, three, two, one. Three wires are enough."
+ ],
+ [
+  "b18",
+  "And did somebody think of the circles that nobody drew? Three wires have eight patterns. Five, six and seven aren't in here by name."
+ ],
+ [
+  "b18b",
+  "But read the line again. Otherwise, four. So they all lead home."
+ ],
+ [
+  "b19",
+  "And why does reset only touch the step? The other three hold any old thing after power-on."
+ ],
+ [
+  "b19b",
+  "But the step goes to zero. And in step zero, starting is high, and the other three get their first values at the next tick. So one register pulls the others along."
+ ],
+ [
+  "b20",
+  "Let's go through one round, and watch the page light up. Step is one. So adding is high. First is the total, a seven. Second is what the shelf says, a three."
+ ],
+ [
+  "b21",
+  "Counting is low, so the answer is first plus second. Ten."
+ ],
+ [
+  "b21b",
+  "And now down to the tick. Total becomes, adding, so the answer. Where becomes where. Left becomes left. And step becomes two."
+ ],
+ [
+  "b22",
+  "Tick. Now walking is high, and other words on the page light up. First is where. Second is four."
+ ],
+ [
+  "b22b",
+  "Nothing on the page has moved. It's always all there. Only what's high and what's low has changed."
+ ],
+ [
+  "b23",
+  "Step three. Counting. First is left, that's a four. Second is one. And now it's minus. Three. Is that zero? No. So step becomes one, and it goes round again."
+ ],
+ [
+  "b24",
+  "One more thing about such pages. This one has a name on top. Tally. And with that name, another page can use it."
+ ],
+ [
+  "b24b",
+  "A tally here, joined to these wires. And a second one there. Each time, a whole machine of its own is built."
+ ],
+ [
+  "b25",
+  "That's how the large ones are written. Boxes made of boxes. It's what we've done since film four. Open it once, understand it, close the lid, and give it a name."
+ ],
+ [
+  "b26",
+  "That was the page. Three kinds of line. There's this many wires. This is always so. This happens at the tick. And nearly every processor made today begins as pages with those three."
+ ],
+ [
+  "b27",
+  "And if we now want the largest number, and not the sum?"
+ ],
+ [
+  "b27b",
+  "Then this page is no good any more. Another line for the step, a comparer in place of the plus. A new page, new gates, and a new chip."
+ ],
+ [
+  "b28",
+  "On our processor, it was a few numbers on the shelves. The copper stayed."
+ ],
+ [
+  "b28b",
+  "That's the difference between the two texts, once more. Changing a program changes what a machine does. Changing this page changes what the machine is."
+ ],
+ [
+  "b29",
+  "Then why would anyone still write pages like this one, for one job?"
+ ],
+ [
+  "b29b",
+  "Because it doesn't have to fetch anything, or ask what comes next. It's small, it needs little energy, and it can be quick."
+ ],
+ [
+  "b29c",
+  "The camera in a phone, the radio, the picture on the screen. There are many such machines around the processor, each with a single job."
+ ],
+ [
+  "c01",
+  "Is the page right? With a program, you'd run it and see. If it's wrong, you mend it, and run it again."
+ ],
+ [
+  "c02",
+  "But this will be a chip. Copper and silicon, months in a factory. You can't rub anything out in there. So we have to find the mistakes while it's still paper."
+ ],
+ [
+  "c03",
+  "So let a program play the machine. It reads the page."
+ ],
+ [
+  "c03b",
+  "It keeps a list of all the wires, and what each of them is at the moment. High, or low."
+ ],
+ [
+  "c04",
+  "It pretends a tick. How? First, it works out what stands at every door. All of them, and nothing moves yet. And only then, it lets everything step in at once."
+ ],
+ [
+  "c05",
+  "Why in two parts? Think of the swap. If it moved the first one straight away, the second would already see the new value. Three and three."
+ ],
+ [
+  "c06",
+  "Then everything between the registers is worked out again. And those lines, the ones that are always so?"
+ ],
+ [
+  "c06b",
+  "First needs adding. Adding needs the step."
+ ],
+ [
+  "c06c",
+  "So it can't go down the page line by line. It works out a wire, and then everything that hangs on it, and again what hangs on that, until nothing moves any more."
+ ],
+ [
+  "c06d",
+  "That's what the copper does, too, in the time between two ticks."
+ ],
+ [
+  "c07",
+  "And if it never gets quiet? Then there's a ring without a register in it, like the runaway from the first chapter. A good simulator says so, and stops."
+ ],
+ [
+  "c08",
+  "Now it's quiet, and the next tick can come. A program that does this is a simulator. We wrote a small one, in Python, for this film. The real ones do far more. But for our page, it's enough."
+ ],
+ [
+  "c09",
+  "What's in the registers at the beginning? In a real chip, nobody knows. So we fill them with anything. The total begins with a five. Then reset, then the first step, and it's zero."
+ ],
+ [
+  "c10",
+  "We let it run, and we write down the total. Zero. Seven. Ten. Good. The next one is a nine, so it should say nineteen."
+ ],
+ [
+  "c11",
+  "Three. Then seven. Then nine. And there it rests, after sixteen ticks. Nine."
+ ],
+ [
+  "c12",
+  "Seven, three, nine, four and two. Nine? It isn't nonsense. If you didn't know the answer, you'd believe it."
+ ],
+ [
+  "c13",
+  "Now we need the thing that a real machine can't give us. Every wire, at every tick, all the way back."
+ ],
+ [
+  "c13b",
+  "So don't look at the end. Look where it goes wrong first."
+ ],
+ [
+  "c14",
+  "Tick seven. Total, ten. The shelf says nine. The answer says nineteen. That's right. And a tick later, the total says three."
+ ],
+ [
+  "c15",
+  "So the adder is fine, and the shelf is fine. It got lost on the way into the register. Nineteen, and three. Sixteen are missing."
+ ],
+ [
+  "c16",
+  "And here's the line. Reg, three down to zero, total. Four wires. Somebody typed a three, where a seven should be. It ran off the end."
+ ],
+ [
+  "c17",
+  "One figure. The tool didn't complain, because it's allowed. You may have a register with four wires, if you want one. It's only not the machine we meant."
+ ],
+ [
+  "c18",
+  "Again. Seven. Ten. Nineteen. Twenty-three. Twenty-five. Sixteen ticks. The same as on our table in film twelve."
+ ],
+ [
+  "c19",
+  "Then we give it other lists. That costs nothing now. Two hundred, and a hundred. It says, forty-four."
+ ],
+ [
+  "c20",
+  "Another mistake? Eight wires end at two hundred and fifty-five."
+ ],
+ [
+  "c20b",
+  "The machine does exactly what the page says. And the page says what we wanted, for our list. For that one, we wanted too little."
+ ],
+ [
+  "c21",
+  "So a simulator can show you what happens. It can't tell you whether that's what you meant. Somebody has to know what the right answer is, before looking."
+ ],
+ [
+  "c22",
+  "So the engineers write a second page. It isn't part of the chip. It holds lists, and the answers that should come out, and it shouts when they don't match. Often that page is longer than the machine's."
+ ],
+ [
+  "c23",
+  "Is that the machine, then? No. It's a program that pretends."
+ ],
+ [
+  "c23b",
+  "It takes thousands of steps to work out what copper does by itself."
+ ],
+ [
+  "c23c",
+  "And it only knows what's on the page. If the page forgets that a clock comes late somewhere, the simulator doesn't know either."
+ ],
+ [
+  "c24",
+  "But look at what we've got. It isn't built, there's no wire, and we've already found its first mistake."
+ ],
+ [
+  "d01",
+  "The page is right, as far as we've tried. But you can't put a page under voltage."
+ ],
+ [
+  "d02",
+  "Somebody has to turn it into gates. Let's follow one line all the way down. Walking is, step equals two."
+ ],
+ [
+  "d03",
+  "Two, on three wires, is zero, one, zero. So the wire must be high for exactly one pattern. The first low, the second high, the third low."
+ ],
+ [
+  "d04",
+  "We've done that by hand, since film four. A NOT on the first. A NOT on the third. And an AND of three."
+ ],
+ [
+  "d05",
+  "And how many transistors is that? Two, and two, and eight. Twelve. There. One line of text, and it's silicon."
+ ],
+ [
+  "d06",
+  "Now let a program do that with every line. Equals becomes an AND with some NOTs. A question mark becomes a row of choosers. A plus becomes a row of columns."
+ ],
+ [
+  "d06b",
+  "Every kind of sign has its pattern, and the program puts them together."
+ ],
+ [
+  "d07",
+  "This is called synthesis. And ours says, a hundred and forty-three boxes. With the flip-flops, one thousand, five hundred and sixty-four transistors."
+ ],
+ [
+  "d08",
+  "Can every page be built? No. In a test page, you may write, wait ten trillionths of a second, and then look."
+ ],
+ [
+  "d08b",
+  "The simulator does that. It only has to add ten to a number."
+ ],
+ [
+  "d08c",
+  "But which circuit is, wait ten? No gate promises that. So the program that builds says, I can't make that."
+ ],
+ [
+  "d09",
+  "So a page can play well, and still not be a machine. Those who write such pages always have the picture in their heads. What would this be, in gates?"
+ ],
+ [
+  "d10",
+  "That's a translation, word for word. It's right, and it's clumsy. So now it starts to tidy."
+ ],
+ [
+  "d11",
+  "Here's a chooser. One of its two inputs is always zero. Then it isn't a choice. It's an AND. Smaller."
+ ],
+ [
+  "d11b",
+  "Here are two gates with the same inputs. One of them can go."
+ ],
+ [
+  "d11c",
+  "Here's a NOT behind a NOT."
+ ],
+ [
+  "d12",
+  "Those are film five's laws. They were rules for letters. Here a machine applies them, thousands of times, and nobody watches."
+ ],
+ [
+  "d13",
+  "What about film eight's rows that never come?"
+ ],
+ [
+  "d13b",
+  "Our step never says five, six or seven. If the page allowed it, those rows could be whatever is cheapest, and it would get smaller."
+ ],
+ [
+  "d13c",
+  "But we wrote, otherwise, four. So it has to build that. It keeps the way home, because we asked for it."
+ ],
+ [
+  "d14",
+  "And then it finds something better. The text said, if counting, first minus second. Otherwise, first plus second. Word for word, that's two adders, and a chooser behind them."
+ ],
+ [
+  "d15",
+  "But only one of them is ever wanted. And we know from film nine that one adder can do both."
+ ],
+ [
+  "d15b",
+  "Turn the second number over, and add one. So it moves the choice to the front, and one adder goes."
+ ],
+ [
+  "d16",
+  "A hundred and fifteen boxes. One thousand, two hundred and eighty-six transistors. Nearly three hundred saved."
+ ],
+ [
+  "d17",
+  "But has all that tidying broken anything? The program that folds could have a mistake as well. So put the gates into the simulator, in place of the page. Seven, ten, nineteen, twenty-three. Twenty-five."
+ ],
+ [
+  "d18",
+  "Is it the smallest there is? Nobody knows. We saw in film eight how quickly that question gets out of hand."
+ ],
+ [
+  "d18b",
+  "Real programs know hundreds of such moves. They try, they keep what helps, and they stop when it's good enough."
+ ],
+ [
+  "d19",
+  "And good for what? For small, or for fast? The plus on our page doesn't say which adder."
+ ],
+ [
+  "d19b",
+  "If you ask for small, it takes the one that walks. If you ask for fast, it takes film sixteen's."
+ ],
+ [
+  "d19c",
+  "Fewer rounds, more gates. The text stays the same."
+ ],
+ [
+  "d20",
+  "You have to be careful with such small signs. On thirty-two wires, a plus is thirty-two columns."
+ ],
+ [
+  "d20b",
+  "But next to it on the keyboard, there's a star. Times. One sign, and no longer."
+ ],
+ [
+  "d20c",
+  "And behind that one stand a thousand ANDs, and nine hundred columns. The page doesn't look any heavier."
+ ],
+ [
+  "d21",
+  "So counting lines tells you nothing. Good engineers look at a line, and see how much sand is behind it."
+ ],
+ [
+  "d22",
+  "That's a strange new kind of writing. You say what you want it to be. And how, that's decided later, by a program, and by a wish."
+ ],
+ [
+  "e01",
+  "We have gates. Now they need a place. The quickest way is a chip that's already finished."
+ ],
+ [
+  "e02",
+  "How can that be, finished, before we've decided what it is? Film seven had the answer. A chooser with something written on its inputs can be any gate. So fill a chip with nothing but those."
+ ],
+ [
+  "e03",
+  "Four wires go in. So sixteen cells, and every pattern of the four finds its cell."
+ ],
+ [
+  "e03b",
+  "Write the right sixteen bits, and it's whatever circuit you like, as long as it has four inputs and one output."
+ ],
+ [
+  "e04",
+  "Take our line from before. Walking is, step equals two."
+ ],
+ [
+  "e04b",
+  "The three wires of the step go in. The fourth isn't needed."
+ ],
+ [
+  "e04c",
+  "So write a one where the number is two."
+ ],
+ [
+  "e04d",
+  "And because the fourth wire may be anything, write another one at ten. The rest are zeros."
+ ],
+ [
+  "e05",
+  "An inverter, another one, and an AND with three inputs. All that's gone. It's a list now, with two ones in it."
+ ],
+ [
+  "e06",
+  "Behind each table, a flip-flop. And a small chooser, that says, take the table's answer straight away, or wait for the tick."
+ ],
+ [
+  "e06b",
+  "That's one cell of the chip. It can be a bit of logic, or a bit of memory, or both."
+ ],
+ [
+  "e07",
+  "Eight of those make a block. And the blocks stand in rows, like houses, with roads between them."
+ ],
+ [
+  "e08",
+  "Where two roads cross, there's a switch. A transistor, that can join them."
+ ],
+ [
+  "e08b",
+  "And what holds its gate high or low? One more memory cell. If there's a one in it, the roads are joined. If it's a zero, they only cross."
+ ],
+ [
+  "e09",
+  "So now let's lay our machine in it. The program takes our gates, and packs them. As many as it can into one table, as long as no more than four wires go in."
+ ],
+ [
+  "e10",
+  "Ours needs sixty-seven tables. That's nine blocks, with room to spare in the last one."
+ ],
+ [
+  "e10b",
+  "The twenty-two flip-flops are there already, behind the tables."
+ ],
+ [
+  "e10c",
+  "Then the switches close, one after another, until every wire has its road."
+ ],
+ [
+  "e11",
+  "We've run these tables in our simulator. Seven. Ten. Nineteen. Twenty-three. Twenty-five."
+ ],
+ [
+  "e12",
+  "With such a chip on your desk, it would be real copper, on the same day that the text was finished."
+ ],
+ [
+  "e13",
+  "Where do these bits come from, when you switch it on? The cells are the kind that forgets."
+ ],
+ [
+  "e13b",
+  "So beside the chip sits a small one that doesn't, and in the first moment after power, the bits are copied over."
+ ],
+ [
+  "e13c",
+  "Until that's done, it's no machine at all."
+ ],
+ [
+  "e14",
+  "And tomorrow, we write other bits into it. And the same chip is a crossing light."
+ ],
+ [
+  "e14b",
+  "That's an FPGA. The name says, a field of gates that you can programme in the field. Outside, with the customer."
+ ],
+ [
+  "e15",
+  "Who needs that? Anyone who builds only a few of something."
+ ],
+ [
+  "e15b",
+  "And those who are building a real chip."
+ ],
+ [
+  "e15c",
+  "They load their page into a field of these, or into a whole cupboard full of them."
+ ],
+ [
+  "e15d",
+  "It's slower than the chip will be. But it's thousands of times faster than a simulator, and they can start a real program on it, before the chip exists."
+ ],
+ [
+  "e16",
+  "Isn't that a processor with a program in it? That can also be anything."
+ ],
+ [
+  "e16b",
+  "No. Look for the counter. Look for the line that's being fetched. There isn't one."
+ ],
+ [
+  "e16c",
+  "These bits aren't read one after another. They're all in force, all the time. They are the wiring."
+ ],
+ [
+  "e17",
+  "One of the small ones, from a company called Lattice, has seven thousand, six hundred and eighty such tables. We'd fill less than one in a hundred."
+ ],
+ [
+  "e18",
+  "So why isn't every chip made like that? Look at one table."
+ ],
+ [
+  "e18b",
+  "Sixteen cells, six transistors each. Ninety-six, only to hold what's written."
+ ],
+ [
+  "e18c",
+  "Sixty-seven tables. More than six thousand transistors, and that's before the chooser, and the roads, and all their switches."
+ ],
+ [
+  "e18d",
+  "Our whole machine, drawn directly, has fewer than thirteen hundred."
+ ],
+ [
+  "e19",
+  "And every wire runs through one switch after another. Each of them resists a little. So it's larger, and slower, and it takes more energy, for the same twenty-five."
+ ],
+ [
+  "e20",
+  "There's a cure for the worst part. Adders are needed all the time."
+ ],
+ [
+  "e20b",
+  "So beside the tables, there's a short, fixed wire for the carry, from each one straight to the next. No switches on it."
+ ],
+ [
+  "e20c",
+  "Where everybody wants the same thing, it's worth making it for good."
+ ],
+ [
+  "e21",
+  "You pay for being allowed to change your mind. When you need a thousand pieces, or when you aren't sure yet, that's cheap. When you need a hundred million, it isn't."
+ ],
+ [
+  "f01",
+  "So this one will be made for good. No tables, no switches. Only our gates, and wires that never move."
+ ],
+ [
+  "f02",
+  "Somebody has already drawn each gate. A NAND, a chooser, a flip-flop. Drawn once, down to the last layer, and measured."
+ ],
+ [
+  "f02b",
+  "They're all the same height. So they can stand side by side in rows, like letters on a line."
+ ],
+ [
+  "f02c",
+  "The plus rail runs along the top of the row, and the minus rail along the bottom."
+ ],
+ [
+  "f03",
+  "Ours has a hundred and forty-four of them."
+ ],
+ [
+  "f03b",
+  "The hundred and fifteen boxes, the twenty-two flip-flops, and seven carries, which get a place of their own here."
+ ],
+ [
+  "f03c",
+  "Twelve rows of twelve. So who sits where?"
+ ],
+ [
+  "f04",
+  "Throw them down anyhow. And now join them, as the text says."
+ ],
+ [
+  "f04b",
+  "A hundred and forty-four wires, from everywhere to everywhere. Count the length in steps from place to place. One thousand, four hundred and fifty-seven."
+ ],
+ [
+  "f05",
+  "That's bad, because a wire isn't free. It has to be filled with charge, and a long one takes longer."
+ ],
+ [
+  "f05b",
+  "So take two cells, and let them change places. Is the total shorter? Then keep it. If not, put them back. Mostly."
+ ],
+ [
+  "f06",
+  "Why mostly? Because if you only ever take what helps at once, you get stuck. So in the beginning, now and then, we let something bad stand. And less and less often."
+ ],
+ [
+  "f07",
+  "We let ours try a hundred and fifty thousand swaps."
+ ],
+ [
+  "f07b",
+  "Four hundred and sixteen. Not much more than a quarter of the wire. And nobody has thought about it."
+ ],
+ [
+  "f07c",
+  "Whatever talks to each other now stands near each other. Nobody said so. It came out of the swapping."
+ ],
+ [
+  "f08",
+  "Then the wires themselves. They can't cross in one layer, or they'd touch."
+ ],
+ [
+  "f08b",
+  "So there are many layers, one above another. In one, all the wires run along. In the next, they all run across. And between them, small pillars."
+ ],
+ [
+  "f09",
+  "And one wire is laid by itself, before the others. The clock."
+ ],
+ [
+  "f09b",
+  "It must reach every flip-flop at nearly the same moment. We've seen in film fifteen what happens otherwise."
+ ],
+ [
+  "f09c",
+  "So it's a tree. It forks, and forks again, and every branch is as long as the next."
+ ],
+ [
+  "f10",
+  "And now comes the sum that decides. A program walks along every road, from every flip-flop to every other, and adds up the time."
+ ],
+ [
+  "f11",
+  "How long may a road be? This little machine has its own clock. Let's wish for four billion ticks a second, like the quick chips we've talked about. That's two hundred and fifty for a tick."
+ ],
+ [
+  "f12",
+  "Why not simulate, and see whether it's quick enough?"
+ ],
+ [
+  "f12b",
+  "Because then you'd only see the roads that this list happens to use."
+ ],
+ [
+  "f12c",
+  "This sum doesn't ask what the numbers are. It takes every road as if a signal went down it. That's stricter than the truth, sometimes. But nothing's forgotten."
+ ],
+ [
+  "f13",
+  "Twenty for the flip-flop. The shelves sit close by on the same chip, and we give them a hundred."
+ ],
+ [
+  "f13b",
+  "Ten for every gate, and at the end, fifteen of stillness."
+ ],
+ [
+  "f14",
+  "And the wires? A real tool adds each piece of them. We've left them out here. That's only halfway fair because the swapping has made them short."
+ ],
+ [
+  "f15",
+  "The worst road is red. Three hundred and thirty-five. It's eighty-five too long."
+ ],
+ [
+  "f16",
+  "We know that from last time. It's the adder. Everybody waits for the carry. So we pull the lever to fast, and we get film sixteen's adder."
+ ],
+ [
+  "f17",
+  "New gates, so they have to find their places again. That's another few seconds."
+ ],
+ [
+  "f18",
+  "Three hundred and fifteen. Only twenty better. That's odd. It's still sixty-five too long."
+ ],
+ [
+  "f19",
+  "So don't guess. Look at the road. Where does it go?"
+ ],
+ [
+  "f19b",
+  "From where, to the shelves, through the adder. All right."
+ ],
+ [
+  "f19c",
+  "And then? Is the answer zero? And that goes into the line that says what the next step is."
+ ],
+ [
+  "f19d",
+  "And there, through one if after another."
+ ],
+ [
+  "f20",
+  "It needs the answer to know whether that was the last number. It takes one away, and waits, and looks whether nothing's left."
+ ],
+ [
+  "f20b",
+  "But do we need to wait for that? If there's one left before, then there'll be none left after."
+ ],
+ [
+  "f21",
+  "So we ask left, and not the answer. Last is, left equals one."
+ ],
+ [
+  "f21b",
+  "One line of the page, and its name in another. It's known at the beginning of the tick, long before the adder is done."
+ ],
+ [
+  "f22",
+  "Now with the small adder. Two hundred and fifty-five. Five too long. And the red road ends somewhere else. Now, really, it's the adder."
+ ],
+ [
+  "f23",
+  "And with the quick one. Two hundred and thirty-five. Nothing is red. That's called meeting timing. One thousand, three hundred and ninety-four transistors, and it says twenty-five."
+ ],
+ [
+  "f24",
+  "Did you see what happened there? The program could swap one adder for another. But it couldn't know that we were asking the wrong question."
+ ],
+ [
+  "f24b",
+  "A quicker part gave us twenty. A better thought gave us eighty."
+ ],
+ [
+  "f25",
+  "And the second list, from film fifteen? The roads that are too short? Here, the shortest takes seventy. Nothing falls through two doors. Not yet. Remember that, for the next chapter."
+ ],
+ [
+  "f26",
+  "These are our own round numbers, with a tool of a few hundred lines. A real one knows each gate from measurements, hot and cold, and each piece of wire."
+ ],
+ [
+  "f26b",
+  "It would find other sums. But it would look at the same red road."
+ ],
+ [
+  "g01",
+  "The roads are black, the total is twenty-five. Shall we send it to the factory? How do we know that it's right?"
+ ],
+ [
+  "g02",
+  "We tried one list. That says something about one list. Take the adder of our processor. Thirty-two wires, and thirty-two more. Why not try all the pairs there are?"
+ ],
+ [
+  "g03",
+  "Let's say we can try a billion in a second. Then we're done in five hundred and eighty-four years."
+ ],
+ [
+  "g04",
+  "So nobody ever tries everything. What do they do? First, many."
+ ],
+ [
+  "g04b",
+  "A small, slow program that surely adds right. And the new circuit beside it. Throw random numbers at both of them, and compare."
+ ],
+ [
+  "g05",
+  "Let's see whether that finds something. We take film sixteen's quick adder, and join one single wire one place too low. In the last round, near the top."
+ ],
+ [
+  "g06",
+  "Seven and three. Ten. Right. A thousand random pairs. All right. Ten thousand. All right."
+ ],
+ [
+  "g07",
+  "The mistake only shows when a carry goes past fifteen columns in a row, up there. That happens for about one pair in a hundred and thirty thousand."
+ ],
+ [
+  "g08",
+  "We tried it five times. Once, it came after eighteen thousand pairs. And once, only after nearly four hundred thousand."
+ ],
+ [
+  "g09",
+  "A simulator gets there. But a Pentium's table had an error that one division in nine billion could see. Those pairs nobody had tried."
+ ],
+ [
+  "g10",
+  "So the second thing is to be nasty on purpose. All ones, plus one. The largest, and the smallest."
+ ],
+ [
+  "g10b",
+  "A carry that starts in the middle, and runs to the end. People keep lists of such cases."
+ ],
+ [
+  "g10c",
+  "And the first of ours that starts in the right place, finds it."
+ ],
+ [
+  "g11",
+  "And the third is to try nothing at all, and think. Remember what the quick adder is made of."
+ ],
+ [
+  "g11b",
+  "Make, stop, and pass. One rule for joining two words."
+ ],
+ [
+  "g11c",
+  "Two statements with three words each, and a carry that comes in or doesn't. That's eighteen cases."
+ ],
+ [
+  "g12",
+  "All eighteen are right. And everything else in there is this one rule, again and again. So if it's joined together properly, it's right for all the pairs there are."
+ ],
+ [
+  "g12b",
+  "Eighteen small steps have done what five hundred and eighty-four years couldn't."
+ ],
+ [
+  "g13",
+  "That's a proof, like film five's. And programs can do it for us."
+ ],
+ [
+  "g13b",
+  "They get two circuits, the slow one and the quick one, and they show that no numbers exist for which they'd differ."
+ ],
+ [
+  "g13c",
+  "For an adder, that works. For a whole processor, only in parts."
+ ],
+ [
+  "g14",
+  "So the drawing's right, as well as we can tell. And then the factory makes a million of it. Is every piece right? That's quite another question."
+ ],
+ [
+  "g15",
+  "One wire may be broken. One transistor may be stuck. The plan's still perfect. So each single chip has to be tested. And quickly, because a tester costs money every second."
+ ],
+ [
+  "g16",
+  "Let it add up our list. If it says twenty-five, it's good? We tried that."
+ ],
+ [
+  "g16b",
+  "We broke our machine in one place, and then in another. Three hundred and thirty ways, one after the other."
+ ],
+ [
+  "g16c",
+  "And in sixty of them, it still says twenty-five."
+ ],
+ [
+  "g17",
+  "Because our list never uses the upper wires. Nobody notices that they're broken, until somebody comes with a longer list."
+ ],
+ [
+  "g18",
+  "We'd have to set the inside, any way we like. But the chip has only a few legs."
+ ],
+ [
+  "g18b",
+  "The flip-flops are deep inside, and there's no road to them. So we build one."
+ ],
+ [
+  "g19",
+  "In front of every flip-flop, a chooser. In normal life, it takes what it always took. But if one wire, called test, is high, it takes the bit of its neighbour."
+ ],
+ [
+  "g20",
+  "That's one more gate on every road. Two hundred and thirty-five becomes two hundred and forty-five. It still fits."
+ ],
+ [
+  "g20b",
+  "And a hundred and thirty-two transistors more, that do nothing but help us look."
+ ],
+ [
+  "g21",
+  "And then all of them together are a single, long shift register, through the whole machine. Film fifteen."
+ ],
+ [
+  "g21b",
+  "We push a pattern in from outside, one bit a tick. Twenty-two ticks. Now we've set every flip-flop."
+ ],
+ [
+  "g22",
+  "Then test goes low, for one tick. The machine does what it does."
+ ],
+ [
+  "g22b",
+  "And test goes high again, and we push it all out, and look at it. Twenty-two in, one, twenty-two out."
+ ],
+ [
+  "g23",
+  "And which patterns? Film fifteen had a counter that couldn't count. Its numbers look like chance."
+ ],
+ [
+  "g23b",
+  "That's what we need. It's one XOR or three, and it can sit in the chip itself."
+ ],
+ [
+  "g24",
+  "The first pattern shows eighty-one of our three hundred and thirty faults. After ten patterns, two hundred and ninety-eight. After a hundred, three hundred and twenty-six."
+ ],
+ [
+  "g25",
+  "Then it gets slow. After four hundred, two are left. We looked at them. They're both on the reset wire, and our patterns never touched it. So for those, somebody writes one by hand."
+ ],
+ [
+  "g26",
+  "And do you see the risk? From one flip-flop straight to the next, with nothing in between. That's the shortest road there is."
+ ],
+ [
+  "g26b",
+  "The bit's there after twenty. If the clock is late at the second one, it falls through two doors."
+ ],
+ [
+  "g26c",
+  "So into the thread, too, they put gates that only wait."
+ ],
+ [
+  "g27",
+  "And do some faults still slip through? Yes. In the plan as well."
+ ],
+ [
+  "g27b",
+  "Every large processor on sale has a list of known mistakes. Some of them can be mended later, and film twenty-three shows how that's possible at all."
+ ],
+ [
+  "h01",
+  "The plan is right, and we know how we'll test each piece. Now it has to become a thing. In film twelve, we saw how."
+ ],
+ [
+  "h01b",
+  "A coat, light through a pattern, wash, and change what's bare. And then the next layer."
+ ],
+ [
+  "h02",
+  "And that's why our plan ends as sheets."
+ ],
+ [
+  "h02b",
+  "This is where silicon gets phosphorus. This is where the gates' plates lie. This is the first metal, this the second."
+ ],
+ [
+  "h02c",
+  "Each sheet is one pattern for the light."
+ ],
+ [
+  "h03",
+  "Is it still the text that we began with? Another program checks. It looks at nothing but the shapes on the sheets."
+ ],
+ [
+  "h03b",
+  "Where two of them cross like this, that's a transistor. Where they touch, that's a joint."
+ ],
+ [
+  "h03c",
+  "It draws the circuit back out of the shapes, and compares it with the gates we wanted."
+ ],
+ [
+  "h04",
+  "Is a whole disc exposed at once? It's thirty centimetres wide. No lens and no mirror can throw a picture that large, and so fine."
+ ],
+ [
+  "h04b",
+  "The largest that a modern machine throws is twenty-six by thirty-three millimetres. A postage stamp."
+ ],
+ [
+  "h05",
+  "So it steps. One flash. The disc moves by one stamp, and stops, exactly. The next flash."
+ ],
+ [
+  "h05b",
+  "Sixty-six whole stamps fit on it, and at the edge some cut ones."
+ ],
+ [
+  "h05c",
+  "And then the same again, for the next layer, and it must lie so exactly on the one before that every wire meets its pillar."
+ ],
+ [
+  "h06",
+  "A small chip fits into the stamp many times. A very large one fills nearly all of it."
+ ],
+ [
+  "h06b",
+  "Nvidia's H one hundred, a chip for machine learning, has eight hundred and fourteen square millimetres. The stamp has eight hundred and fifty-eight."
+ ],
+ [
+  "h06c",
+  "You can't make one much bigger."
+ ],
+ [
+  "h07",
+  "Now the disc comes out, after months. And on it are faults. Not many. All this happens in the cleanest rooms there are."
+ ],
+ [
+  "h07b",
+  "Say, one bad spot on every thousand square millimetres. That would be about seventy on our disc."
+ ],
+ [
+  "h08",
+  "We chose that number because it's round. But it isn't far off. For one of its processes, the largest maker gave about the same in two thousand and twenty."
+ ],
+ [
+  "h09",
+  "What does one spot do? A wire is thinner than any grain of dust."
+ ],
+ [
+  "h09b",
+  "So one grain falls across it, and a wire is missing, or two are joined. And that chip is lost."
+ ],
+ [
+  "h10",
+  "The testing begins while the disc is still whole."
+ ],
+ [
+  "h10b",
+  "Fine needles come down on the first chip. The patterns go in through our thread, and come out again. Good. Next one. Bad. That one gets a mark."
+ ],
+ [
+  "h10c",
+  "Then the disc is sawn up, and the marked ones aren't even packed."
+ ],
+ [
+  "h11",
+  "And good isn't only yes or no. No two are quite alike."
+ ],
+ [
+  "h11b",
+  "In one, the gates are a little quicker. In its neighbour, they're a little slower."
+ ],
+ [
+  "h11c",
+  "So they're tried with a faster clock, and sorted. The same sheets, the same disc, and two different numbers on the lid."
+ ],
+ [
+  "h12",
+  "So first, a disc of small chips. A hundred square millimetres each. About six hundred and forty of them. Where a dot has fallen, one is gone."
+ ],
+ [
+  "h13",
+  "Seventy-one dots, and about sixty chips are lost. A few dots fell on the rim, and some chips caught two. Nine out of ten are good."
+ ],
+ [
+  "h14",
+  "Now the same disc, the same dots. But large chips. Eight hundred square millimetres."
+ ],
+ [
+  "h14b",
+  "There are only about sixty-five. And each of them is so large that it's likely to catch a dot somewhere."
+ ],
+ [
+  "h14c",
+  "More than half of them are grey. Twenty-nine are left."
+ ],
+ [
+  "h15",
+  "Say that a disc costs ten thousand dollars. We've made that up, so that it's easy to divide."
+ ],
+ [
+  "h15b",
+  "Then a good small chip costs seventeen. And a good large one, three hundred and forty-three."
+ ],
+ [
+  "h15c",
+  "It's eight times as large. And twenty times as dear."
+ ],
+ [
+  "h16",
+  "So that's why the two chips from the beginning, made on the same day, on the same disc, don't have the same fate. Nobody made a mistake on one of them. Something fell on it."
+ ],
+ [
+  "h17",
+  "Can a large chip be saved? If it's made of many equal parts, and the dot has hit one, then switch that one off for good, and sell the rest."
+ ],
+ [
+  "h17b",
+  "That's planned from the start."
+ ],
+ [
+  "h17c",
+  "On the H one hundred, a hundred and forty-four equal parts are drawn. In the one that's sold, a hundred and thirty-two are switched on."
+ ],
+ [
+  "h18",
+  "Or don't build it so large. Make four small ones, test them, and join only the good ones, side by side on a common floor."
+ ],
+ [
+  "h19",
+  "How the light is bent, what the coat's made of, why the finest lines hold at all, that's a world of its own."
+ ],
+ [
+  "h19b",
+  "We stop here, on purpose. It isn't on our map."
+ ],
+ [
+  "h20",
+  "Look back at the way we've come. A page. Gates. Places. Layers. Light."
+ ],
+ [
+  "h20b",
+  "And at the end, a grey square that says twenty-five, and will never say anything else."
+ ],
+ [
+  "h21",
+  "We wrote text, and a program turned it into a machine. But the programs that run on our machine? We're still cutting those by hand. Wire by wire, field by field."
+ ],
+ [
+  "h22",
+  "So who turns text into that?"
+ ]
+]
