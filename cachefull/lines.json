@@ -1,0 +1,718 @@
+[
+[
+"a01",
+"Two processors in a shop. The same gigahertz. On one of the boxes it says, thirty megabytes of cache, and that one costs more. What are you paying for?"
+],
+[
+"a02",
+"More is better, you'd think. So let's take a cache, and give it a real job, and make it bigger."
+],
+[
+"a03",
+"Here's the job. Two lists with sixty-four numbers each. Take one from the first, one from the second, add both to a total, and put the total on its shelf. Then the next pair. And when we're through, we start again, three times in all."
+],
+[
+"a04",
+"We keep the running total in register seven, as always. Only a copy goes onto the shelf, after every pair. So nobody has to read it back."
+],
+[
+"a05",
+"That's a very ordinary job. Mixing two sounds is like that. So is comparing two pictures."
+],
+[
+"a06",
+"Each step visits memory three times. Sixty-four steps, three rounds. Five hundred and seventy-six visits for numbers. The program's own lines have a cache to themselves, as we decided in the last film, so we can leave them out."
+],
+[
+"a07",
+"And here's the cache. Two hundred and fifty-six bytes. Sixteen rows, with sixteen bytes in each, and one place on every hook. The first kind we built."
+],
+[
+"a08",
+"On each tile, there'll be the address of the row that's sitting there. If the number we want is on the wall, its tile lights up. That's a hit, four ticks. If not, a tile has to turn, and we wait for four hundred more."
+],
+[
+"a09",
+"What would you expect? A row brings four numbers. So three out of four should already be here. About a quarter of misses."
+],
+[
+"a10",
+"Run."
+],
+[
+"a11",
+"Three hundred and ninety-seven misses out of five hundred and seventy-six. That's terrible."
+],
+[
+"a12",
+"So, make it bigger. Twice as many tiles. Run."
+],
+[
+"a13",
+"Three hundred and ninety-seven. Not one less! Four times the size, then."
+],
+[
+"a14",
+"Still the same. We've paid for four times the memory, and got nothing for it at all."
+],
+[
+"a15",
+"Now back to the small one. Not a single byte more. Only arranged in another way."
+],
+[
+"a16",
+"Ninety-seven. So a cache isn't only a size. The number on the box doesn't tell you how it's built. And there are four questions you have to ask."
+],
+[
+"a17",
+"That's worth stopping at. The same bytes, the same program, the same numbers, the same total at the end. And one of the two makes the processor wait four times as long."
+],
+[
+"a18",
+"Where may a row go? How is it found again? Who leaves, when there's no room? And what happens on a write?"
+],
+[
+"a19",
+"Any cache there ever was is one set of answers to those four. Let's change them, one at a time, and count."
+],
+[
+"b01",
+"First, why was it so bad? Watch the wall, slowly. The first number of list A. It's at hex one thousand. Which hook? The wires say, zero."
+],
+[
+"b02",
+"The first number of list B. Hex fourteen hundred. Which hook? Zero."
+],
+[
+"b03",
+"Then the total, on its own hook, number five. And then the second number of list A. It came along with the first, didn't it? It did. And it's gone. B has thrown it out."
+],
+[
+"b04",
+"And then B again. And A. The two lists walk side by side, so they always point at the same hook. Every single number of both lists is a miss."
+],
+[
+"b05",
+"That's a hundred and twenty-eight in each round. The total misses, too. Once at the very beginning, because it has never been here. And then four times in every round, when the lists come past its hook and throw it out. One, and three times four. Thirteen. So, three hundred and ninety-seven."
+],
+[
+"b06",
+"And do you see why a bigger one didn't help? The lists lie one thousand and twenty-four bytes apart. With thirty-two hooks, or with sixty-four, that's still a whole number of times round. So they still meet on the same hook."
+],
+[
+"b07",
+"Go on, then. Eight times the size, a hundred and twenty-eight hooks. Now at last they land apart. Fifty-six misses. But that took two thousand bytes, for a job that needs five hundred and twenty-eight."
+],
+[
+"b08",
+"So give each hook more room. Two places. Now there are only eight hooks, and on each of them, two rows can hang side by side."
+],
+[
+"b09",
+"List A on the left, B on the right. Peace. Run it. A hundred and fifty-seven."
+],
+[
+"b10",
+"Better. But there are three of them, aren't there? A, B, and the total. When both lists come to the total's hook, there are three rivals for two places, and one always has to go."
+],
+[
+"b11",
+"You can see it in the count. On the other hooks, each row costs one miss, as it should. On hook five, every single visit is a miss, twelve for each time the lists pass by."
+],
+[
+"b12",
+"Now give them four places on a hook. Four hooks altogether. A, B and the total can live together. Run it. Ninety-seven. That's the one we saw."
+],
+[
+"b13",
+"And that's easy to check. Each list has sixteen rows. Thirty-two for both. Three times round, ninety-six. And the total comes in once, and stays."
+],
+[
+"b14",
+"And let's go all the way. No hooks at all. Sixteen places, and any row may go to any of them."
+],
+[
+"b15",
+"Ninety-seven again. All that freedom, and nothing gained by it."
+],
+[
+"b16",
+"Each of these has a name. One place on a hook is called direct mapped. A few places, set associative. A set is what we call a hook. And any place at all is fully associative."
+],
+[
+"b17",
+"On a data sheet you'll read, eight-way. That's all it means. Eight places on a hook."
+],
+[
+"b18",
+"Why not always take any, then? It can't be worse! That's the second question. How is it found?"
+],
+[
+"b19",
+"With one place on a hook, one label comes out, and one comparator holds it against ours. With two places, there are two labels, two comparators, and a chooser that lets the right one through. We built both in the last film."
+],
+[
+"b21",
+"And the cut in the address moves. With sixteen hooks, four wires point at one. With eight, three wires. What's no longer needed for pointing goes onto the label. So the freer a row is, the longer its label has to be."
+],
+[
+"b22",
+"Let's follow one visit, with four places. The second number of list B, hex one four zero four. Two wires point at hook zero. All four rows there come out, each with its label. One says A. One says B. The other two are empty. Four comparators ask at the same moment, and the second one says yes. The chooser lets its number through."
+],
+[
+"b23",
+"Four places, four comparators. And with sixteen, sixteen of them. There's no hook any more, so the address doesn't point anywhere. Every label in the whole cache has to be read, and compared, at every visit."
+],
+[
+"b24",
+"Couldn't it look at them one after the other? It could. Say it can try one label every tick. Sometimes the first one says yes. And sometimes we've spent sixteen ticks only on trying labels. For the hit, the thing we do nearly all the time."
+],
+[
+"b25",
+"And ours has sixteen rows. The first cache in a real processor has some hundreds. Hundreds of comparators, working at every visit, billions of times a second. That's heat, and long wires. And long wires are what we were running away from."
+],
+[
+"b26",
+"So the last step, from four to any, cost twelve more comparators, and bought nothing. The first step cost one, and bought two hundred and forty."
+],
+[
+"b27",
+"Is four always enough? No. That's this job. With five lists walking side by side, four places would be a fight again. There's no right number. There's only what programs usually do, and that's why makers run hundreds of real programs before they decide."
+],
+[
+"c01",
+"There are still ninety-seven misses left. What do we do about those? More places don't help. So what are they?"
+],
+[
+"c02",
+"Go back to the bad one, with its three hundred and ninety-seven, and ask each of them: why are you here?"
+],
+[
+"c03",
+"First. Was this row ever in here before? If it wasn't, no cache could have had it. Thirty-two rows of lists, and one with the total. Thirty-three. Those go in the first tray. Never seen."
+],
+[
+"c04",
+"Then. Take a cache of the same size, with every freedom in the world, where any row may go anywhere. What does that one still miss? Ninety-seven. We've just measured it. Thirty-three of them are first times. So sixty-four are left."
+],
+[
+"c05",
+"Those sixty-four are there because the job's too big. Thirty-three rows, and sixteen places. By the time we start the second round, the beginning is long gone. The second tray. No room."
+],
+[
+"c06",
+"And all the others? There was room for them, somewhere. Only not on their hook. Three hundred. The third tray. A fight."
+],
+[
+"c07",
+"Every miss in this run has one of these three causes. And now you see what each change can do, and what it can't."
+],
+[
+"c08",
+"More places on a hook can settle a fight. More bytes can make room. That's what thirty megabytes are for. And sometimes a bigger cache settles a fight as well, because the addresses now point at different hooks. We've seen that, with eight times the size."
+],
+[
+"c09",
+"What neither of them can do is save us the very first trip for a row."
+],
+[
+"c10",
+"Let's try it out. The wall with one place on a hook, four times as large. Three hundred and ninety-seven, we've seen that. The small wall with four places. Ninety-seven. Now both together. Four times the size, and four places. Thirty-three."
+],
+[
+"c11",
+"Only the first times are left. Neither cure could do it alone. One emptied the tray with the fights, and the other the tray with no room."
+],
+[
+"c12",
+"And one that's really odd. Take the size in between, five hundred and twelve bytes. Thirty-two rows. With four places on a hook, forty-one misses. With every freedom, any place at all? Ninety-seven. More freedom, and it's worse!"
+],
+[
+"c13",
+"How can that be? The job has thirty-three rows, for thirty-two places. The total stays, because every step uses it. The other thirty-two go round in a circle, over thirty-one places. That's our cliff, one step too many, and the longest unused is always the next. With hooks, only one group falls off it. Those are the four rows that share a hook with the total. Without hooks, everybody does."
+],
+[
+"c14",
+"So these trays are a tool for thinking, not a law. And no arrangement is best for every walk."
+],
+[
+"c15",
+"Can a fight for a hook really cost that much on a machine you can buy? We tried it on the laptop. A table of a thousand by a thousand numbers, walked down the columns. Thirty-six hundredths of a thousandth of a second. Then a table only a tiny bit larger. A thousand and twenty-four."
+],
+[
+"c16",
+"Eighty-two hundredths. More than twice as long, for two in a hundred more lines."
+],
+[
+"c17",
+"One line is now four thousand and ninety-six bytes. That's a round number, in wires. So each leap down lands on the same few hooks, and the rest of the cache stands empty. That's how we read it. Apple doesn't print how its hooks are laid out."
+],
+[
+"c18",
+"And the first tray? How do you get something that you've never seen? Keep that one. It'll take a completely different idea."
+],
+[
+"d01",
+"Now the third question. We have four places on a hook, all taken, and a new row's coming in. Who has to go?"
+],
+[
+"d02",
+"So far, we've sent away the one that hadn't been used for longest. On our job, that gives ninety-seven. In books, it's called L R U. Least recently used."
+],
+[
+"d03",
+"Something simpler. Send away the one that has been here longest, whether it was used or not. A queue. You only need a pointer that goes round. A hundred and three."
+],
+[
+"d04",
+"Why worse? Because the total came in at the very beginning, and it's used in every step. The queue doesn't look at that. It only sees that it's old."
+],
+[
+"d05",
+"Count it. In the whole run, the total should be fetched once. With this rule, it's fetched seven times. Six too many. And there you have the whole difference. Ninety-seven, and six."
+],
+[
+"d06",
+"And what if we don't think at all? Throw a dice. About a hundred and twelve."
+],
+[
+"d07",
+"That's not far behind, for a rule that knows nothing. And it's cheap. It doesn't have to remember anything about anybody. And where does a chip get a dice? From a few flip-flops that hand their bits round in a ring, with one XOR in the way. At every tick they show another number, and the order looks like chance."
+],
+[
+"d08",
+"So the first rule's the right one? Remember the circle. Five rows, going round and round, and four places. There, the longest unused was always exactly the one we needed next."
+],
+[
+"d09",
+"The dice? On the circle, the dice gives about twenty-three. Not thinking is twice as good as thinking wrong."
+],
+[
+"d10",
+"And how good could anybody be? Let's cheat. Write down the whole run beforehand, and always throw out the one that's needed last. Sixteen on the circle. On our job, seventy-six."
+],
+[
+"d11",
+"Look at what it does on the circle, because it's the opposite of our rule. A, B, C, D are in. E comes. Who's needed last? Not A, he's next. It's D, the one we've only just used. So D goes, and A, B and C are hits."
+],
+[
+"d12",
+"Nobody can build that. It needs to know the future. But it's a useful thing to know. It tells you how much is left to win, and that no rule, however clever, will ever get below it."
+],
+[
+"d13",
+"So how much does the full order cost? Take eight rows on a hook. Which was used last? Eight choices. Which came before it? Seven are left. Then six, five, and so on, down to one. Multiply them. Forty thousand, three hundred and twenty possible orders."
+],
+[
+"d14",
+"With fifteen bits you can only tell thirty-two thousand, seven hundred and sixty-eight things apart. So it takes sixteen for each hook. And one hit in the wrong place can change them all."
+],
+[
+"d15",
+"That's a lot of switching at every single hit, for a small gain. So you can cheat a little. One single bit for each place. Used lately."
+],
+[
+"d16",
+"A visit sets the bit. When somebody has to go, take the first one whose bit is still zero. And when they'd all be set? Then clear them all, except the one just used."
+],
+[
+"d17",
+"Run our job with it. Ninety-eight. One more than with the full order. And on the circle, thirty-six in place of fifty, because it's a little bit muddled. Sometimes that's a gift."
+],
+[
+"d18",
+"So which is best? It depends on who's walking. The same question will come back in film thirty, with pages of memory in place of rows. And there, choosing wrong costs a thousand times more."
+],
+[
+"e01",
+"We've said that a row is sixteen bytes. Who says so? We did. So let's turn that knob, too. The cache keeps its two hundred and fifty-six bytes. Only the rows change."
+],
+[
+"e02",
+"Rows of four bytes. One number. Now nothing's brought along. Three hundred and eighty-five misses. Rows of eight. A hundred and ninety-three. Sixteen, ninety-seven. We know that one."
+],
+[
+"e03",
+"Each time the row doubles, the misses halve. Of course. Twice as many neighbours come along on each trip. So go on. Thirty-two. Forty-nine. Sixty-four. Twenty-five."
+],
+[
+"e04",
+"That's wonderful. Why stop? A hundred and twenty-eight."
+],
+[
+"e05",
+"Five hundred and seventy-six. Every visit is a miss. All of them!"
+],
+[
+"e06",
+"What happened? Count the tiles. Two hundred and fifty-six bytes, in rows of a hundred and twenty-eight. That's two. And how many things do we need at the same time? List A. List B. And the total. Three."
+],
+[
+"e07",
+"So each one that comes in throws out the one that's needed next. It's the circle again. Three groups, in two places."
+],
+[
+"e08",
+"And look at what gets carried. Up to rows of sixty-four, all that trip-making brings home about sixteen hundred bytes, whatever the length. With the last one, it's seventy-three thousand seven hundred and twenty-eight. To add up a hundred and twenty-eight numbers. And that's only what comes in. The total is thrown out each time, too, and it's been changed. So a whole row has to go home, a hundred and ninety-two times."
+],
+[
+"e09",
+"There's one thing a long row does save. Labels. Rows of four bytes need sixty-four of them, and each is nearly as large as the number behind it. Rows of sixty-four bytes need four."
+],
+[
+"e10",
+"So a long row is a bet on the neighbour, and it's paid with places. Short rows, too many trips. Long rows, too few things at once."
+],
+[
+"e11",
+"And our job is a kind one. It uses every neighbour that comes. If a program picks one number here and one number there, each long row brings a lot that nobody wants, and pushes out something that somebody did."
+],
+[
+"e12",
+"Let's run that, too. Five hundred and seventy-six numbers, picked anywhere out of sixty-five thousand bytes. Nearly every visit is a miss, whatever we do. With rows of four bytes, that brings in two thousand three hundred bytes. With rows of sixty-four, thirty-six thousand. Sixteen times the traffic, and not one miss fewer."
+],
+[
+"e13",
+"Real caches have thousands of places, so they can afford longer rows than we can. Most have settled on sixty-four bytes. The laptop we measured says a hundred and twenty-eight."
+],
+[
+"e14",
+"Why not much longer, if they have the room? Because the whole row has to come over the road, and while it does, nobody else can use that road. And with several processors, there's one more reason. They may all keep copies of the same row. But when one of them wants to change it, the others have to be told. And that goes for the whole row, even if only one number in it changes. That's film thirty-nine."
+],
+[
+"f01",
+"The fourth question. What happens on a write? Our job puts the total away after every pair. A hundred and ninety-two stores."
+],
+[
+"f02",
+"The plain way. Every store goes out to memory at once. In books that's write through. A hundred and ninety-two trips."
+],
+[
+"f03",
+"And the other way, from last time. Write it here, mark the row as changed, and carry it home when it has to leave. That's called write back. We start with an empty cache, and at the end we count the last trip home, too. One. One trip, in place of a hundred and ninety-two."
+],
+[
+"f04",
+"So why would anybody take the plain way? Because every change is passed on. Once it has arrived at the next shelf, our own copy can be dropped at any time, with nothing more to carry. And with a single cache, that next shelf is memory itself. There, a device finds the truth. The first cache of the Pentium four worked like that, around the year two thousand. Eight thousand bytes, with a larger cache close behind it that caught all the stores."
+],
+[
+"f05",
+"But does the processor really have to stand and wait, while a store goes out? With a load, yes. It needs the number. But a store? It gives something away. Nobody's waiting for an answer."
+],
+[
+"f06",
+"So put a letter box by the door. A small queue, in hardware. Four places, with a put-in mark and a take-out mark. The store drops its address and its number in, and the processor walks on."
+],
+[
+"f07",
+"Three stores in a row? In they go. Nobody waits. The queue is emptied while the program's doing something else."
+],
+[
+"f08",
+"And then something goes wrong. For this example, give a store a new rule. If the row isn't in the cache, don't fetch it. Drop the address and the number into the queue, and go on. Now the program stores twenty-five on shelf fifty-four. And its very next line loads shelf fifty-four."
+],
+[
+"f09",
+"The load misses. It goes out to memory. It's in a hurry, so it goes past the queue. And there, on the shelf, is still the zero."
+],
+[
+"f10",
+"A program has written twenty-five, and read zero, from the same shelf, one line later. That's the worst thing a memory can do."
+],
+[
+"f11",
+"The cure could be: a load waits, until the queue is empty. That's right, and it's slow. Better: look in the queue first. Every place in it carries an address. So hang a comparator on each. The same address? Then take the number from there."
+],
+[
+"f12",
+"And if it's in there twice? Then it must be the younger one. The last that was written."
+],
+[
+"f13",
+"So is the write queue the cure for everything? Let's send all our hundred and ninety-two stores through it. Each step makes three visits, four ticks each, so there's a store every twelve ticks. And each one takes four hundred to get out. Four go in, and now it's full. The fifth comes twelve ticks later, and there's nowhere to put it. It has to wait. And so does every one after it. In the end, the processor waits nearly as long as it did with no queue at all."
+],
+[
+"f14",
+"A queue helps with a crowd that comes all at once. It doesn't help when too much comes all the time. Remember that sentence. It's true of roads, and of shops, and we'll need it again."
+],
+[
+"f15",
+"What helps against that is sending less. So the two go together. Write back, and for the few changed rows that must go home, a queue."
+],
+[
+"f16",
+"Watch one. A new row wants a place, and the one that leaves is marked changed. Without the queue, we'd first carry the old one out, four hundred ticks, and only then fetch the new one, four hundred more. The processor waits for both."
+],
+[
+"f17",
+"With the queue, the old row steps aside into the letter box. The new one is fetched at once. The processor goes on, and the old one leaves afterwards, when the road is free. Four hundred less."
+],
+[
+"f18",
+"One question is left. A store to a row that isn't here. Do we fetch the row first, all sixteen bytes, only to write over four of them? Or do we send the number past the cache, and leave it at that?"
+],
+[
+"f19",
+"For our total, fetching is right. One fetch, and then a hundred and ninety-one hits. But a program that fills sixty-four fresh numbers, and never looks at them again? Fetch, and sixteen rows come in that nobody wanted, and then all sixteen go out again. Thirty-two trips. Sent past, sixty-four small ones, and nothing thrown out of the cache."
+],
+[
+"f20",
+"So again, it depends. Most caches fetch, because what's been written is often used again soon. And our letter box by the door will have a life of its own. Inside one fast processor, in film thirty-six. And between two of them, in film forty, where it causes real trouble."
+],
+[
+"g01",
+"Now we have four answers. But every one of them pulled two ways. Quick, or roomy? Many places, or few comparators? Must a chip settle for one compromise?"
+],
+[
+"g02",
+"No. We know that trick. Put several behind each other. And now each of them can answer the four questions in its own way."
+],
+[
+"g03",
+"Here's a real one. A desktop processor by AMD, the design they call Zen four, from twenty twenty-two. The first cache for numbers. Thirty-two thousand bytes. Eight places on a hook. An answer in four ticks."
+],
+[
+"g04",
+"Work it out. Thirty-two thousand seven hundred and sixty-eight bytes, in rows of sixty-four, is five hundred and twelve rows. Eight on a hook. So sixty-four hooks. That one is small on purpose. It's asked at nearly every load, and everything about it is there to be quick."
+],
+[
+"g05",
+"Behind it, a million bytes. Eight places. About fourteen ticks. And behind that, thirty-two million bytes, sixteen places, about fifty ticks. That one's shared by eight processors. It's asked seldom, so it can take its time. Its job is that nobody has to go all the way."
+],
+[
+"g06",
+"Follow one request. The first wall says no. The second says no. The third one has it. About fifty ticks. That's a long time beside four. But it's a short time beside four hundred."
+],
+[
+"g07",
+"Then why not ten walls? Because every wall that says no has cost you a look. And each new one only helps if it's a good deal larger than the last, or it'll miss what the last one missed. That's why there are two, or three."
+],
+[
+"g08",
+"So those are the megabytes on the box. The last wall. It empties the tray \"no room\", for programs that need a few dozen million bytes again and again. What counts isn't how large a program is, but how much of it it keeps coming back to. One with two billion bytes may spend all afternoon among the same twenty million."
+],
+[
+"g09",
+"Put figures on the three. Each of them walks through the part it uses, over and over, sixteen in a row. If the rows are in the first wall, it's four ticks a visit. If they have to come from the third, one visit in sixteen pays forty-six more. That makes seven, on average. And from memory, one in sixteen pays about four hundred and fifty. Thirty-two."
+],
+[
+"g10",
+"So the middle program runs more than four times faster because of the last wall. The other two would never notice if you took it away."
+],
+[
+"g11",
+"Now something you may have wondered about. If a row's in the small wall, is it in the big one, too? You can build it either way."
+],
+[
+"g12",
+"Try both. A first rack of four rows, a second of eight, and a circle of ten rows, ten times round. Say, the big one always keeps a copy of whatever the small one has. A hundred trips to memory. Every visit."
+],
+[
+"g13",
+"Why? Because four of those eight are only copies. Together, the two hold eight different rows. Not ten."
+],
+[
+"g14",
+"Now the other way. A row lives in one of them only. What the first one throws out moves into the second. Four and eight. Twelve different rows. And the circle fits. Ten trips."
+],
+[
+"g15",
+"So why would anybody keep the copies? Because somebody may come from outside, and ask: do you have this row? A device, or another processor. If the big one hasn't got it, you know at once that none of the small ones has it either. That spares them a lot of questions. If it has got it, you may still have to ask who has the latest number. Without the copies, you have to ask everywhere, every time. The chip we've just seen fills its third wall with what the second one throws out."
+],
+[
+"g16",
+"And how does anybody find out how big these walls are, if the box doesn't say? With a stopwatch. Take a list, and walk through it in a scattered order. One visit is far too short for any watch. So time ten million of them, and divide. Then take a longer list."
+],
+[
+"g17",
+"On the laptop we measured: a list of sixty-four thousand bytes, one billionth of a second. Four million bytes, between six and nine. Two hundred million, a hundred and fifteen. Each time you outgrow a wall, there's a step."
+],
+[
+"h01",
+"There's still that first tray. Thirty-three rows that we'd never seen. How can a cache have something that nobody ever asked for?"
+],
+[
+"h02",
+"By guessing. Look at what's coming past. Row a hundred. Row a hundred and one. A hundred and two. What would you fetch next?"
+],
+[
+"h03",
+"So build that. At every visit, look whether the next row is here as well. If it isn't, send for it. That's called prefetching."
+],
+[
+"h04",
+"Run our job. Four places on a hook. Ninety-seven misses become seven."
+],
+[
+"h05",
+"Seven! That's better than knowing the future. We've beaten the floor."
+],
+[
+"h06",
+"Wait. That can't be right. Is something hidden here? Yes. We've only counted who had to ask and didn't find it. We haven't counted who went to fetch."
+],
+[
+"h07",
+"So put a second counter on the road itself. All the rows that come in, asked for or not. Without the guessing, ninety-seven. With it, the seven, and a hundred and eight that were fetched ahead. A hundred and fifteen."
+],
+[
+"h08",
+"So there's more traffic than before, not less. Eighteen rows more. Who ordered those? Six are easy. One past the end of each list, three times round."
+],
+[
+"h09",
+"And the other twelve? Here. Beside the total! The total never moves. But each time we put it away, the guesser looks for its neighbour. And whenever that has been pushed out, it goes and gets it again. Twelve times. We never use it once."
+],
+[
+"h10",
+"And with one place on each hook, it's a disaster. The misses don't fall at all. They go up, from three hundred and ninety-seven to four hundred and nine. And four hundred and nine more rows are fetched on top. The guests keep pushing out the ones who live there."
+],
+[
+"h11",
+"There's a second thing hidden in the seven. Does the row arrive in time? We send for it as soon as we've touched the one before. One row lasts four steps. With three visits in each, at four ticks, that's forty-eight ticks. And the trip takes four hundred."
+],
+[
+"h12",
+"But then our program arrives, looks, and doesn't find it. Won't it send for the same row a second time? It would. So the cache keeps a short list of trips that are under way. Whoever misses looks there first. If the row's already coming, just wait for that one."
+],
+[
+"h13",
+"So we're standing at the door, waiting for something that's already on its way. That's better than asking only now. But it isn't free. So let the clock run, and sort all the visits once more. Seven times, nobody had even set off. Forty-four times, the row was on its way, but hadn't arrived. The other five hundred and twenty-five got their number at once."
+],
+[
+"h14",
+"Those forty-four are what our first count hid. Put their waiting on the bill, too, and an average visit falls from seventy-one ticks to thirty-six. Not to nine."
+],
+[
+"h15",
+"Then look further ahead! Two rows. We give the list plenty of room, and let several trips go on together. Now it's twenty-one. The further you look, the more is in time. And the more places are full of guests, and the more is fetched for nothing if the walk turns off."
+],
+[
+"h16",
+"And that only works if memory can answer many requests at once, one behind the other, long before the first is back. Can it? That's a question for the next film."
+],
+[
+"h17",
+"What can be guessed? A straight walk, easily. And if somebody takes every fourth row? The next one is always wrong. Two hundred visits, two hundred misses, and two hundred rows for nothing. So a better guesser keeps the last address, and takes the difference. Four further. And four further. So, four further again."
+],
+[
+"h18",
+"And a scattered walk, where each number says where the next one lies? There's nothing to see. You only know the next place when the last one has arrived."
+],
+[
+"h19",
+"So what does a poor guesser do on a scattered walk? It fetches the next row every time, and it's nearly always wrong. In this whole walk, it saves us two misses. And for those two, it has made five hundred and seventy-four extra trips. So a careful guesser waits until it has seen the same step two or three times, and keeps quiet otherwise."
+],
+[
+"h20",
+"And when is all this worth it? When the road has room to spare. If the road is already full, each wrong guess makes somebody wait who really needed something."
+],
+[
+"i01",
+"We've turned five knobs now, and each time we counted something else. We need one scale. Let's take the time spent looking, and waiting for rows to come in. What does a visit cost, on average? The rows that go home, we'll let them go in the background, without holding anybody up."
+],
+[
+"i02",
+"We did this sum once, in the last film. Everybody pays four ticks to look, and some pay four hundred more. So take four, plus four hundred times the share that misses."
+],
+[
+"i03",
+"Three hundred and ninety-seven, out of five hundred and seventy-six. Two hundred and eighty ticks. With two places on a hook, a hundred and thirteen. With four, seventy-one. And with fetching ahead, at best nine. We know what \"at best\" means there."
+],
+[
+"i04",
+"And now you can ask what's worth building. Take the seventy-one. Say you make the look twice as quick, two ticks in place of four. Then it's sixty-nine. Or you get rid of half the misses. Then it's thirty-eight."
+],
+[
+"i05",
+"With several levels, it's the same sum, only longer. Take the times we measured on the laptop. And say that of a hundred visits, ninety-five end in the first cache, four in the second, and one goes to memory. That's a guess of ours, not a measurement."
+],
+[
+"i06",
+"Ninety-five times one. Four times seven, that's twenty-eight. And one times a hundred and fifteen. The single one costs more than all the ninety-five together. On average, two point four billionths of a second."
+],
+[
+"i07",
+"Is that a good machine for your program, then? One thing's still missing. How often does your program ask at all?"
+],
+[
+"i08",
+"Our job has seventeen hundred and forty-nine instructions, and ninety-seven misses. So out of every thousand instructions, fifty-five go all the way out. Say an instruction takes one tick. Then a thousand ticks of work come with twenty-two thousand ticks of waiting."
+],
+[
+"i09",
+"Now a second program. The same visits, the same ninety-seven misses. But it does a hundred times as much with each number. A picture program that thinks hard about every dot."
+],
+[
+"i10",
+"The share of misses is just the same. The cache is as good, or as bad, as before. But a thousand instructions now have half a miss between them. A thousand ticks of work, and a bit over two hundred of waiting."
+],
+[
+"i11",
+"So people who compare programs count misses for every thousand instructions. Who seldom asks isn't hurt by missing."
+],
+[
+"j01",
+"All of that was decided by somebody at a chip maker. You can't change it any more. But there's one thing left, and it belongs to whoever writes the program. The walk."
+],
+[
+"j02",
+"Here's a table, thirty-two by thirty-two. Make a second one from it. The first line goes down the first column. The second line, down the second column. And so on. That's one of the things a picture program does when you turn a photo."
+],
+[
+"j03",
+"The simple way. Read along a line, and write down a column. Two thousand and forty-eight visits, on our four-place cache. One thousand two hundred and eighty misses."
+],
+[
+"j04",
+"The reading's fine. One miss for four numbers. But the writing leaps from row to row. By the time it's back for the neighbour, the row is gone. A thousand and twenty-four writes. A thousand and twenty-four misses."
+],
+[
+"j05",
+"Then don't walk so far. Cut the table into small tiles, four by four. Finish one tile completely, and then go to the next."
+],
+[
+"j06",
+"Four rows to read. Four to write. So eight misses for one small square? Most of the time, yes."
+],
+[
+"j07",
+"But watch this one. One line of our table is a hundred and twenty-eight bytes, and that's exactly twice round the four hooks. So the four rows we read all hang on one hook, and the four we write all hang on one, too. Here, it's the same hook. Eight rows, and only four places. There it is again, the fight from the beginning of the film."
+],
+[
+"j08",
+"Forty-eight of our squares cost eight misses each. Sixteen of them cost twenty. Seven hundred and four, altogether."
+],
+[
+"j09",
+"Nearly half are gone. And larger tiles? Eight by eight. One thousand two hundred and eighty again. They don't fit any more. So the program now has to know something about the cache, after all."
+],
+[
+"j10",
+"Before you cut anything into tiles, though, look for something simpler. In the last film, one program went along the lines, and one went down the columns. If all you want is a total, then nobody forces you to go down. Change the order of the two loops, and that's the whole cure. Eight times as fast."
+],
+[
+"j11",
+"Turning a table is the harder case. Whichever way you go, one of the two is walked down. That's when you need the tiles."
+],
+[
+"j12",
+"On a real machine, let's take something even simpler. A million people. For each, a card of a hundred and twenty-eight bytes. Name, street, and somewhere in it, the year of birth. We want to add up all the years."
+],
+[
+"j13",
+"Every card is a row of its own. A hundred and twenty-eight million bytes come in, and we wanted four million. That took two point seven thousandths of a second."
+],
+[
+"j14",
+"Now store it the other way. All the names together, all the streets together, all the years together. The same facts. A third of a thousandth of a second. About eight times as fast, and nobody has written a cleverer sum."
+],
+[
+"j15",
+"So a cache is four answers, and a miss has three causes. But the best miss is still the one that your program never asked for."
+],
+[
+"j16",
+"And some will always be left. The first time is the first time. So let's go along, for once. One row that nobody has. Out of the last wall, over the road, and in through the door. What is it really like, in there?"
+]
+]
