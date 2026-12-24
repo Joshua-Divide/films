@@ -1,0 +1,1478 @@
+[
+ [
+  "a01",
+  "Our processor is late. Seventy trillionths of a second, in every tick. And it's all because of one plus sign."
+ ],
+ [
+  "a02",
+  "Open it. Thirty-two columns. Each of them takes two bits, and the carry from the one before."
+ ],
+ [
+  "a03",
+  "All the bits arrive at the same moment. So all the columns could begin at once. And look at them. They stand there."
+ ],
+ [
+  "a04",
+  "The first one is done after ten. Now the second one can finish. Then the third. The carry walks along the row, and everybody waits for it."
+ ],
+ [
+  "a05",
+  "Three hundred and twenty. And at every moment of that time, one column is working, and thirty-one are waiting, or already done."
+ ],
+ [
+  "a06",
+  "But is it always that slow? With most numbers, a carry soon meets a column with two zeros, and it ends there."
+ ],
+ [
+  "a06b",
+  "We tried twenty thousand pairs at random. On average, the longest walk was four or five columns."
+ ],
+ [
+  "a07",
+  "So let the adder ring a bell when it's done? Then it needs one more circuit, that knows when every column is finished. And everything behind it would have to wait for a bell, not for a tick."
+ ],
+ [
+  "a07b",
+  "People have built such machines. Ours has a clock, and a clock must believe in the worst pair."
+ ],
+ [
+  "a08",
+  "The columns themselves are quick. It's only that they stand in a line."
+ ],
+ [
+  "a09",
+  "Then slow the clock down to one thousand and seventy, and be done with it? We could. But who pays?"
+ ],
+ [
+  "a10",
+  "The load needs those seventy. The add doesn't. The branch doesn't. But they all have the same tick. Every instruction, for as long as the machine lives, pays for this one road."
+ ],
+ [
+  "a11",
+  "And sixty-four columns would be six hundred and forty. A wider machine would be a slower one. There must be something better."
+ ],
+ [
+  "a12",
+  "So look at the thing that walks. A carry is a single bit. It's a one, or it's a zero. There are only two things it can be. Do we really have to wait to find out?"
+ ],
+ [
+  "b01",
+  "Let's race three adders. Sixteen columns each, the same two numbers, the same start."
+ ],
+ [
+  "b02",
+  "One rule for the race. A gate or two that belong together, we count as ten. That's what a column has cost since film six. The numbers are ours, but all three adders are measured with the same ruler."
+ ],
+ [
+  "b03",
+  "The first adder is the one we have. It walks. Sixteen columns, a hundred and sixty."
+ ],
+ [
+  "b04",
+  "The second one can't bear the waiting. It cuts the row into four groups of four. The first group starts, like before. The second group doesn't know its carry."
+ ],
+ [
+  "b05",
+  "But it can only be a zero or a one."
+ ],
+ [
+  "b05b",
+  "So do both. Build the group twice."
+ ],
+ [
+  "b05c",
+  "One copy is told, no carry comes. The other one is told, a carry comes. And both start now."
+ ],
+ [
+  "b06",
+  "After forty, every group is finished. Twice. Two answers lie there, and one of them is right."
+ ],
+ [
+  "b07",
+  "Now the first group's carry comes out. It isn't added to anything any more. It goes to a chooser. This answer, or that one."
+ ],
+ [
+  "b08",
+  "Fifty."
+ ],
+ [
+  "b08b",
+  "And the answer it picked has a carry, too, so it picks for the third group. Sixty."
+ ],
+ [
+  "b08c",
+  "And the fourth. Seventy."
+ ],
+ [
+  "b09",
+  "Seventy, against a hundred and sixty. And the price? Twenty-eight columns in place of sixteen, and twelve of them worked for nothing."
+ ],
+ [
+  "b10",
+  "That's film seven again. Have all the answers ready, and let one wire decide late."
+ ],
+ [
+  "b11",
+  "And why not wait for less, with smaller groups? Groups of two are ready after twenty. But then there are seven choosers in a line."
+ ],
+ [
+  "b11b",
+  "Larger groups, and they start late."
+ ],
+ [
+  "b11c",
+  "In between, there's a best size, and it isn't the same for every width."
+ ],
+ [
+  "b12",
+  "Can we do better? The choosers still stand in a line. Look at the third adder. It asks a different question."
+ ],
+ [
+  "b13",
+  "Look at one column. One and one. Whatever comes in from the right, will a carry go out? Yes. It makes one all by itself."
+ ],
+ [
+  "b14",
+  "Zero and zero. Will a carry go out? Never. It stops anything that comes."
+ ],
+ [
+  "b15",
+  "And one and zero? That depends. If one comes in, one goes out. If none comes in, none goes out. It passes on what it gets."
+ ],
+ [
+  "b16",
+  "So every column has something to say about the carry, before any carry has come. I make one. I stop it. I pass it on. It only has to look at its own two bits."
+ ],
+ [
+  "b17",
+  "Isn't that the same as knowing the carry? No. Saying \"I pass it on\" isn't knowing. Each column can say what it would do with a carry, and still nobody has one. But once all of them have spoken, you can work out from the outside where it will end up. That's new. Nothing has to travel."
+ ],
+ [
+  "b18",
+  "Now take two neighbours. What do they say together? Ask the upper one. If it makes one, then the pair makes one. If it stops, the pair stops. It doesn't matter what the lower one says."
+ ],
+ [
+  "b19",
+  "And if the upper one says, I pass it on? Then it's the lower one's word that counts."
+ ],
+ [
+  "b20",
+  "So two statements become one statement, about two columns. And it has the same three words. Make, stop, pass. That's the whole trick. Because now we can do it again."
+ ],
+ [
+  "b21",
+  "Small, first. Seven and three."
+ ],
+ [
+  "b21b",
+  "The first column, one and one. Makes."
+ ],
+ [
+  "b21c",
+  "The second, one and one. Makes."
+ ],
+ [
+  "b21d",
+  "The third, one and zero. Passes."
+ ],
+ [
+  "b21e",
+  "The fourth, zero and zero. Stops."
+ ],
+ [
+  "b22",
+  "Join the lower two. The upper of them makes one, so the pair makes one."
+ ],
+ [
+  "b22b",
+  "Join the upper two. Stops."
+ ],
+ [
+  "b23",
+  "And the third column asks, what comes in to me? The pair below says, we make one. There's its carry."
+ ],
+ [
+  "b23b",
+  "The fourth asks the third. I pass on. And below that? They make one. So it gets one as well."
+ ],
+ [
+  "b24",
+  "And all that's left is each column's own sum."
+ ],
+ [
+  "b24b",
+  "One, zero, one, zero. Ten. Nobody walked."
+ ],
+ [
+  "b25",
+  "Now with sixteen. First round, neighbours join in pairs. Each upper column now knows about two."
+ ],
+ [
+  "b26",
+  "Let's look at our two numbers, from the top."
+ ],
+ [
+  "b26b",
+  "Stop, stop. Pass, make."
+ ],
+ [
+  "b26c",
+  "Pass, stop. Pass, stop. Pass, stop."
+ ],
+ [
+  "b26d",
+  "Pass, pass. Pass, pass. Stop, make."
+ ],
+ [
+  "b27",
+  "Eight words are left."
+ ],
+ [
+  "b27b",
+  "Stop. Make. Stop, stop, stop. Pass, pass. Stop."
+ ],
+ [
+  "b28",
+  "Second round, fours. The two upper columns of each four both take the word from the pair below."
+ ],
+ [
+  "b29",
+  "And with our numbers? Every four says, stop."
+ ],
+ [
+  "b30",
+  "Third round, eights. Fourth, sixteen. After the first round everyone knows two, then four, then eight, then everything down to the first column."
+ ],
+ [
+  "b31",
+  "Every four said stop. So nothing leaves any of them. Why did we go on? Because inside the fours, there are columns that still don't know what comes in to them."
+ ],
+ [
+  "b32",
+  "The fourteenth column, for one. It says, I pass. So it has to know what's below it. And right below stands a make. A one comes in, there."
+ ],
+ [
+  "b33",
+  "And the sixteen, all together, send nothing out at the top. We know that, and no carry has moved."
+ ],
+ [
+  "b34",
+  "Doubling, once more. Sixteen columns, four rounds. And then the XOR at the end. Sixty."
+ ],
+ [
+  "b35",
+  "Nineteen thousand, one hundred and thirty-four. All three say it."
+ ],
+ [
+  "b35b",
+  "A hundred and sixty. Seventy. Sixty."
+ ],
+ [
+  "b36",
+  "Sixty against seventy, that's not much of a win, is it? No. Not at sixteen. So make them wider."
+ ],
+ [
+  "b36b",
+  "Thirty-two. One walks for three hundred and twenty. One chooses for a hundred and ten. The third one needs one round more. Seventy."
+ ],
+ [
+  "b37",
+  "Sixty-four."
+ ],
+ [
+  "b37b",
+  "Six hundred and forty."
+ ],
+ [
+  "b37c",
+  "A hundred and ninety."
+ ],
+ [
+  "b37d",
+  "Eighty."
+ ],
+ [
+  "b38",
+  "Twice the width costs the walker twice the time. It costs this one a single round."
+ ],
+ [
+  "b39",
+  "Is that joining really only ten? It has to work out, the upper makes one, or, the upper passes and the lower makes one. Now look into one old column. The two bits make a carry, or they pass on the one that comes. It's the same gates. If one is ten, so is the other."
+ ],
+ [
+  "b40",
+  "And where's the catch? One statement has to go to many columns. In the last round, the word from the middle goes to all sixteen above it. A wire with sixteen gates on it is slow to fill. So in a real chip, that last round costs more than ten."
+ ],
+ [
+  "b41",
+  "And there are more gates. Eighty little joining cells for thirty-two columns, and wires that cross each other everywhere. Real designers have a dozen ways to draw this tree. Fewer wires, or fewer rounds, or less on each wire. You can't have all three."
+ ],
+ [
+  "b42",
+  "We'll take ours. For taking away, a one comes in at the very bottom. Some columns say, everything below me passes. Until now, that meant no carry, because none came in. Now they have to ask once more."
+ ],
+ [
+  "b43",
+  "One round. Eighty."
+ ],
+ [
+  "b44",
+  "Turn the second number over, ten."
+ ],
+ [
+  "b44b",
+  "The adder, eighty."
+ ],
+ [
+  "b44c",
+  "The chooser at the ALU's back door, three rounds, thirty."
+ ],
+ [
+  "b44d",
+  "A hundred and twenty."
+ ],
+ [
+  "b45",
+  "Our lid said, two hundred and fifty. Now it's true, and there's room to spare. The load arrives in time."
+ ],
+ [
+  "c01",
+  "With a good adder, we could multiply. We know how, from film nine. Move the number to the left, and add. Move it, and add."
+ ],
+ [
+  "c02",
+  "But who does the moving? One place to the left, that was only slanted wires. The shift register can do more, one place at each tick."
+ ],
+ [
+  "c03",
+  "Twenty-one places? Twenty-one ticks. For one instruction that says, shift. And our machine has one tick."
+ ],
+ [
+  "c04",
+  "So why not give every wire a big chooser? Thirty-two inputs, one for each distance. That works. It takes thirty-one small choosers for a wire, and there are thirty-two wires. Nearly a thousand."
+ ],
+ [
+  "c05",
+  "Look at the number, twenty-one. How is it written on wires? Sixteen, and four, and one."
+ ],
+ [
+  "c06",
+  "So don't move by twenty-one. Move by sixteen. Then by four. Then by one. Every distance can be put together from those five."
+ ],
+ [
+  "c07",
+  "So build five rounds. The first one can do a single thing. Sixteen places, or nothing. Slanted wires, straight wires, and thirty-two choosers that take one or the other."
+ ],
+ [
+  "c08",
+  "The next one, eight or nothing. Then four. Two. One."
+ ],
+ [
+  "c09",
+  "And who tells them? Nobody has to work anything out. The wire of the distance that is worth sixteen goes to the round of sixteen. The one that's worth eight, to the round of eight."
+ ],
+ [
+  "c10",
+  "Run it. A seven, and twenty-one places."
+ ],
+ [
+  "c10b",
+  "Sixteen, yes. Eight, no."
+ ],
+ [
+  "c10c",
+  "Four, yes. Two, no. One, yes."
+ ],
+ [
+  "c11",
+  "Fourteen million, six hundred and eighty thousand and sixty-four. That's seven, doubled twenty-one times. In five rounds. Fifty."
+ ],
+ [
+  "c12",
+  "A hundred and sixty choosers, not a thousand. It's the tournament from film seven. Only this time, all the wires play it together, and share the rounds."
+ ],
+ [
+  "c13",
+  "What comes in from the right, when everything moves left? Zeros."
+ ],
+ [
+  "c14",
+  "And to the right? That was one of the grey words in film fourteen. Our machine couldn't do it. Do we need five more rounds for that?"
+ ],
+ [
+  "c15",
+  "No. Turn the row round. The first wire becomes the last. Push it to the left, through the same five rounds. And turn it round again."
+ ],
+ [
+  "c16",
+  "Turning round is only wires. But it must be possible to leave it alone. So there's a chooser on every wire in front, and one behind, and a single wire that works them all. Right."
+ ],
+ [
+  "c17",
+  "Try it."
+ ],
+ [
+  "c17b",
+  "A hundred, one place to the right. Fifty."
+ ],
+ [
+  "c17c",
+  "Another place. Twenty-five."
+ ],
+ [
+  "c17d",
+  "Each place halves."
+ ],
+ [
+  "c18",
+  "And minus eight, one place to the right? It should be minus four. We get a hundred and twenty-four."
+ ],
+ [
+  "c19",
+  "The zero did that. It came in at the top, and the top wire is the sign. So don't let in a zero. Let in a copy of the sign."
+ ],
+ [
+  "c20",
+  "But for a plain number, it must be a zero. The box can't see which of them we mean. So that's a second wire. Copy."
+ ],
+ [
+  "c21",
+  "Two new wires on the box. Right, and copy. Who sets them? The second table, from film fourteen. It had a line for this, with nothing in it."
+ ],
+ [
+  "c22",
+  "Now we fill it in. The same number as for left, one, zero, zero."
+ ],
+ [
+  "c22b",
+  "Right is high."
+ ],
+ [
+  "c22c",
+  "And copy? That's the raised wire in the instruction, the one that turns an add into a take-away."
+ ],
+ [
+  "c23",
+  "That's four instructions more. Plain, or with the sign. By a number that's written in the line, or by one in a register. Twenty-nine of our forty."
+ ],
+ [
+  "c24",
+  "What does a program want with that? Say, a colour. Three numbers, packed into one row. And we want only the green one, in the middle."
+ ],
+ [
+  "c25",
+  "Shift right by eight. The blue one falls off, and the green one stands at the end. Then an AND with eight ones takes away the red."
+ ],
+ [
+  "c26",
+  "A hundred and fifty-nine. Two instructions, two ticks, on our own machine."
+ ],
+ [
+  "c27",
+  "So we can move as far as we want, in both directions. Now we can multiply."
+ ],
+ [
+  "d01",
+  "Seven times three. On paper, you write a row for each digit below, and add the rows. On wires, it's easier. A digit is a one or a zero. So a row is the number itself, or nothing."
+ ],
+ [
+  "d02",
+  "Four wires, four rows. We have one adder. So who adds them, and when?"
+ ],
+ [
+  "d03",
+  "The adder has to be used four times. That means turns. That means a register for what we have so far, and a small state machine. The last film gave us all of that."
+ ],
+ [
+  "d04",
+  "The seven goes into a register that shifts to the left. The three goes into one that shifts to the right. And in every tick, we only look at the lowest wire of the three."
+ ],
+ [
+  "d05",
+  "It's a one. So add. Zero and seven. Seven. Then both move."
+ ],
+ [
+  "d06",
+  "A one again. Add the fourteen. Twenty-one. Both move."
+ ],
+ [
+  "d07",
+  "Now a zero. Add nothing. And another zero. Still twenty-one. Done."
+ ],
+ [
+  "d08",
+  "Four ticks. One adder. It's small, it's cheap, and there are chips that do it exactly so. But with thirty-two wires it takes thirty-two ticks. For one times sign."
+ ],
+ [
+  "d09",
+  "Couldn't it stop when only zeros are left? It could. Then some multiplications are short, and some are long. It helps for a three. It doesn't help for a number with a one at the top."
+ ],
+ [
+  "d10",
+  "So look at the waste. The rows don't depend on each other. The third row doesn't have to wait for the second. We could make them all at once."
+ ],
+ [
+  "d11",
+  "Thirty-two wires times thirty-two wires. Every wire of the one meets every wire of the other in an AND. One thousand and twenty-four ANDs. After ten, all the rows are there."
+ ],
+ [
+  "d12",
+  "And now add them. Row one and row two. Then row three. Then row four. Thirty-one additions, one after another. With our quick adder, eighty each. Two thousand, four hundred and eighty."
+ ],
+ [
+  "d13",
+  "That's better than thirty-two ticks. But it's a line again. We cured the line inside the adder, and now the adders are standing in one."
+ ],
+ [
+  "d14",
+  "Add them in pairs, like a tournament?"
+ ],
+ [
+  "d14b",
+  "Sixteen adders, eight, four, two, one."
+ ],
+ [
+  "d14c",
+  "Five rounds of eighty. Four hundred. Better."
+ ],
+ [
+  "d14d",
+  "But look at what we do there. In every round, we work out all the carries, right to the end. And then we throw that finished number into the next adder."
+ ],
+ [
+  "d15",
+  "Who needs a finished number half way? Nobody. We only need one at the very end."
+ ],
+ [
+  "d16",
+  "So what's the least we could do? Take a single column from film six. Three wires go in. Two come out. It counts them. None, one, two or three."
+ ],
+ [
+  "d17",
+  "We always used the third wire for the carry from the neighbour. But who says it has to be a carry? It's just as good for a third number."
+ ],
+ [
+  "d18",
+  "Three numbers. Seven, fourteen, and twenty-eight. That's seven times seven."
+ ],
+ [
+  "d18b",
+  "In each place, there are three bits. Count them, each place for itself."
+ ],
+ [
+  "d19",
+  "The lowest place. One, zero, zero. That's one."
+ ],
+ [
+  "d19b",
+  "The next one. One, one, zero. That's two."
+ ],
+ [
+  "d19c",
+  "Then one, one, one. Three."
+ ],
+ [
+  "d20",
+  "Every count is written on two wires. The lower wires together make one number."
+ ],
+ [
+  "d20b",
+  "Zero, one, zero, one, zero, one. Twenty-one."
+ ],
+ [
+  "d20c",
+  "The upper ones are worth double, so they stand one place further to the left. Twenty-eight."
+ ],
+ [
+  "d21",
+  "Twenty-one and twenty-eight. Forty-nine. It still has the same sum as before. But there were three rows, and now there are two."
+ ],
+ [
+  "d22",
+  "And look at the time. Ten. Not ten for each column. Ten for all of them. Nobody passed anything along."
+ ],
+ [
+  "d23",
+  "Isn't that cheating? We didn't add. We only moved the problem. Yes. That's the point. Moving it costs ten. Solving it costs eighty. So move it as often as you can, and solve it once."
+ ],
+ [
+  "d24",
+  "Let's run our seven times three through it."
+ ],
+ [
+  "d24b",
+  "Four rows. Seven, fourteen, nothing, nothing."
+ ],
+ [
+  "d24c",
+  "The first three become two. Nine, and twelve."
+ ],
+ [
+  "d25",
+  "Is that right? Nine and twelve, twenty-one. Yes."
+ ],
+ [
+  "d25b",
+  "And with the last row, once more. Five, and sixteen. Two rows are left."
+ ],
+ [
+  "d26",
+  "And now the only real addition in the whole box. Five and sixteen. Twenty-one. None of those numbers in the middle were ever an answer to anything. Only their sum counted, and it never changed."
+ ],
+ [
+  "d27",
+  "Thirty-two rows. In threes. Each three becomes two."
+ ],
+ [
+  "d27b",
+  "Twenty-two. Fifteen. Ten. Seven."
+ ],
+ [
+  "d27c",
+  "Five. Four. Three. Two."
+ ],
+ [
+  "d28",
+  "Eight rounds, eighty."
+ ],
+ [
+  "d28b",
+  "Then a single quick adder, with sixty-four columns. Eighty more."
+ ],
+ [
+  "d28c",
+  "And the ten for the ANDs at the start."
+ ],
+ [
+  "d28d",
+  "A hundred and seventy."
+ ],
+ [
+  "d29",
+  "What took thirty-two ticks now fits into one. On paper, at least, with our round numbers."
+ ],
+ [
+  "d30",
+  "Real chips spread those one hundred and seventy over a few ticks, because their ticks are shorter. In the fast processors inside Apple's M one, an add takes one tick, and a multiplication three."
+ ],
+ [
+  "d31",
+  "And the price? A thousand ANDs. More than nine hundred columns. That's over thirty thousand transistors. Our whole processor had about fifty thousand."
+ ],
+ [
+  "d32",
+  "Can it be cheaper? One old trick looks at two digits of the second number at a time."
+ ],
+ [
+  "d32b",
+  "They say nought, one, two or three."
+ ],
+ [
+  "d32c",
+  "Twice is a shift. But three times?"
+ ],
+ [
+  "d33",
+  "Three times is four times, less one. And that four is one more for the next pair. If each pair also looks at the top wire of the pair below it, it knows that already, and nobody has to wait."
+ ],
+ [
+  "d34",
+  "So there's one row for every two digits. Seventeen rows, not thirty-two. And six rounds, not eight."
+ ],
+ [
+  "d35",
+  "And here's a gift. Say you want seven times three, and ten more. That's one more row."
+ ],
+ [
+  "d35b",
+  "Thirty-three rows, and count the rounds. Twenty-two. Fifteen. Still eight. The addition is free."
+ ],
+ [
+  "d36",
+  "Multiply, and add to what I have. Keep that in mind. A whole kind of chip lives on it, and we'll build one from film forty-one on."
+ ],
+ [
+  "d37",
+  "And how large can the answer be? Thirty-two wires times thirty-two wires fills up to sixty-four. One of our registers is only half of that. So a processor has to give it in two halves. One instruction asks for the lower one, another for the upper."
+ ],
+ [
+  "d38",
+  "Does it work for numbers below zero? Remember, the top wire is worth less than nothing. So the row that belongs to it isn't added. It's taken away. That's all the difference."
+ ],
+ [
+  "d39",
+  "Does our own machine have this box? No. Its contract doesn't ask for one. It's an add-on, and film twenty-three names it."
+ ],
+ [
+  "d40",
+  "So is it always right to build the large one? No. It works in one tick, and then it stands there, all thirty thousand transistors of it, until the next times sign comes. In a watch, that could be a second. There, the small one with its thirty-two ticks is the better machine."
+ ],
+ [
+  "e01",
+  "Multiplying got quick when we did all the rows at once. So let's do the same for dividing."
+ ],
+ [
+  "e02",
+  "Twenty-five by ten. Two, and five left over. How do you do it by hand? From the front. Take as many digits as you need, see if ten fits, take it away, bring down the next digit."
+ ],
+ [
+  "e03",
+  "And we need this more often than it looks. How do you show twenty-five on a screen? There's a two on it, and a five. That's exactly what comes out here. Every number that's shown to a person has been divided by ten, again and again."
+ ],
+ [
+  "e04",
+  "On wires, twenty-five is one, one, zero, zero, one."
+ ],
+ [
+  "e04b",
+  "Bring down the first one. We have one. Does ten fit? No. Write a zero."
+ ],
+ [
+  "e05",
+  "Bring down the next. What we had doubles, and the new bit comes in. Three. No. Zero."
+ ],
+ [
+  "e05b",
+  "The next one. Six. No. Zero."
+ ],
+ [
+  "e06",
+  "The next one. Twelve. Yes, it fits. Write a one, and take it away. Two is left."
+ ],
+ [
+  "e07",
+  "And the last. Two, doubled, and one. Five. No. Zero."
+ ],
+ [
+  "e08",
+  "Zero, zero, zero, one, zero. Two. And five is left. Five digits, five turns."
+ ],
+ [
+  "e09",
+  "We can check every turn. What's left has to be less than ten. If it isn't, ten fitted, and we didn't notice."
+ ],
+ [
+  "e09b",
+  "One, three, six, two, five. That's how you check a machine like this, while it runs."
+ ],
+ [
+  "e10",
+  "Good. Now all at once. The fourth turn asks, does ten fit into twelve?"
+ ],
+ [
+  "e10b",
+  "Where does the twelve come from? From the six, and the six from the three."
+ ],
+ [
+  "e10c",
+  "And in the last turn, there was a five, because in the turn before, ten did fit. If it hadn't, there'd be twenty-five."
+ ],
+ [
+  "e11",
+  "So a turn can't begin until the one before has said yes or no. In multiplying, every row was known from the start. Here, every row depends on the last answer."
+ ],
+ [
+  "e12",
+  "So this one takes turns. A register for what is left, one for the answer, the quick adder that takes away, and a state machine that counts."
+ ],
+ [
+  "e13",
+  "Does it fit? You don't need a comparer for that. Take ten away. If it ran below zero, it didn't fit, and we keep the old one. A chooser does that."
+ ],
+ [
+  "e14",
+  "How do we see that it ran below zero? By the top wire, for small numbers. But for large ones, the top wire is a digit. So the subtractor gets one wire more, on the left, that's only there for the sign."
+ ],
+ [
+  "e15",
+  "Thirty-two wires, thirty-two turns. Always, for any numbers."
+ ],
+ [
+  "e16",
+  "You can save a register. The number we divide leaves on the left, one bit in each turn. The answer arrives on the right, one bit in each turn. So they can share one row. It starts as twenty-five, and it ends as two."
+ ],
+ [
+  "e17",
+  "In the multiplier that takes turns, it's the same. The three goes out on the right, while the answer grows in from the left. Two circuits, nearly alike. One adds and shifts right, the other takes away and shifts left."
+ ],
+ [
+  "e18",
+  "But this is only one way to divide. It would be wrong to say, nothing can be faster. We can cheat, twice."
+ ],
+ [
+  "e19",
+  "First, guess more than one digit in a turn. Look at the top few wires of both numbers, and look up in a table what the next two digits probably are. If the guess was a little off, the next turn can repair it."
+ ],
+ [
+  "e20",
+  "That table has to be right. In nineteen ninety-four, a Pentium from Intel had one with five missing places that mattered. About one division in nine billion came out a little wrong. That was enough. Replacing those chips cost four hundred and seventy-five million dollars."
+ ],
+ [
+  "e21",
+  "Second, don't divide at all. We have a quick multiplier. Twenty-five by ten is twenty-five times one tenth. So find one tenth."
+ ],
+ [
+  "e22",
+  "Guess. Say, nought point nought eight."
+ ],
+ [
+  "e22b",
+  "Ten times that is nought point eight. It should be one."
+ ],
+ [
+  "e22c",
+  "So take two, less nought point eight, and multiply the guess by that. Nought point nought nine six."
+ ],
+ [
+  "e23",
+  "Again. Nought point nought nine nine eight four."
+ ],
+ [
+  "e23b",
+  "And again. Nought point nought, then five nines, and a seven."
+ ],
+ [
+  "e23c",
+  "Each turn, there are about twice as many right digits."
+ ],
+ [
+  "e24",
+  "It never gets there quite. So at the end, there's one more look. Multiply back, see what's missing, and set the last digit right."
+ ],
+ [
+  "e25",
+  "Few turns, and each of them costs two multiplications. Large chips do one or the other. And still, dividing stays the slowest of the four. On the M one, a whole-number division takes seven or eight ticks, where an add takes one."
+ ],
+ [
+  "e26",
+  "And by zero? Our circuit doesn't know that it's forbidden. Does zero fit? Zero always fits. Take away nothing. Write a one. Every turn."
+ ],
+ [
+  "e27",
+  "All ones, and twenty-five left over. It doesn't hang, and it doesn't break. It gives an answer that means nothing."
+ ],
+ [
+  "e28",
+  "The people who wrote the RISC-V contract looked at that, and wrote it down. Divide by zero, and you get all ones. If a program minds, it can ask first. The chips from Intel and AMD made another promise. There, it raises an alarm."
+ ],
+ [
+  "e29",
+  "Where such an alarm goes, that's film nineteen. And how a machine like ours divides, with no box for it at all, that's film eighteen."
+ ],
+ [
+  "f01",
+  "Everything so far was whole. One, two, three. But a price has cents. A step in a game is half a metre. Where do we put the half?"
+ ],
+ [
+  "f02",
+  "We have wires, and each has a worth. Eight, four, two, one. Every one is worth half of the one before."
+ ],
+ [
+  "f02b",
+  "So go on. A half. A quarter. An eighth. A sixteenth."
+ ],
+ [
+  "f03",
+  "Zero, one, one, zero. Point. One, zero, zero, zero. Six and a half."
+ ],
+ [
+  "f03b",
+  "And where is that point on the wires? Nowhere. It's only in our heads."
+ ],
+ [
+  "f04",
+  "And the adder? It doesn't notice. Half and half make one, and carry. It's the same columns."
+ ],
+ [
+  "f05",
+  "Only after multiplying, you have to move back. Sixteenths times sixteenths are two hundred and fifty-sixths. So shift the answer four places to the right."
+ ],
+ [
+  "f06",
+  "This is called fixed point. And money is the best example. Ten cents and twenty cents. Don't write nought point one, and nought point two. Write ten, and twenty."
+ ],
+ [
+  "f07",
+  "Thirty. Exactly thirty cents. The point only comes back when it's shown to somebody."
+ ],
+ [
+  "f08",
+  "But exact isn't the same as fair. Share ten dollars between three. A thousand cents. Three hundred and thirty-three for each. And one cent is left on the table."
+ ],
+ [
+  "f09",
+  "The wires don't lose it. The division told us, there's one left over. Who gets it? That's not arithmetic any more. But the program has to decide, and with whole cents, at least it can see that there's something to decide."
+ ],
+ [
+  "f10",
+  "So why isn't that enough? Because you must choose the step, once, for everything. Take the width of an atom as one step. About a ten-billionth of a metre. How far do thirty-two wires reach?"
+ ],
+ [
+  "f11",
+  "Forty-three centimetres. That's all. So take a whole metre as the step. Now the Moon fits easily. And an atom is zero."
+ ],
+ [
+  "f12",
+  "The reach and the step hang together. Make one better, and the other gets worse. With a fixed point, wires are all you can pay with."
+ ],
+ [
+  "f13",
+  "Then take sixty-four wires. Now both fit, on one ruler. But the atom has a single step. It's one wide, or two. You can't say one and a half. And for the Moon, you carry nineteen digits, down to an atom that nobody could ever measure."
+ ],
+ [
+  "f14",
+  "That isn't how we use numbers. The Moon is three hundred and eighty-four thousand kilometres away. Three digits, and a size. We don't need the same step everywhere. We need the same care everywhere."
+ ],
+ [
+  "g01",
+  "So write a number the way we'd say it. The digits, and how far to move the point. That's two numbers, in one row of wires. In film nine, we cut the row in three. Now let's see where exactly."
+ ],
+ [
+  "g02",
+  "Here is a pattern. Thirty-two wires. Hex forty-one, C eight, and four zeros. What is it?"
+ ],
+ [
+  "g03",
+  "The first wire is the sign. Low. So it's above zero. The next eight are the size. The other twenty-three are the digits."
+ ],
+ [
+  "g04",
+  "Eight wires for the size. A hundred and thirty-one."
+ ],
+ [
+  "g04b",
+  "Is the number a hundred and thirty-one big? No. From this one, always take away a hundred and twenty-seven. Four. So the point moves four places."
+ ],
+ [
+  "g05",
+  "And the digits. One, zero, zero, one, and then nothing but zeros."
+ ],
+ [
+  "g05b",
+  "They stand behind the point. A half, no quarter, no eighth, a sixteenth."
+ ],
+ [
+  "g06",
+  "And in front of the point? A one. It isn't on any wire. But it's there."
+ ],
+ [
+  "g07",
+  "Who says so? Think about it in tens. Three point eight four times a hundred thousand. You'd never write nought point nought three eight four, times ten million. You move the point until there's a digit in front that isn't zero."
+ ],
+ [
+  "g08",
+  "And on wires, there's only one digit that isn't zero. One. So the first digit is always a one. What is always the same needs no wire. That's called the hidden one, and it's a digit for free."
+ ],
+ [
+  "g09",
+  "One point one zero zero one, and the point four places to the right. One, one, zero, zero, one. Twenty-five."
+ ],
+ [
+  "g10",
+  "Let's go the other way, and write one ourselves. Six and a half. In twos, one, one, zero, point one."
+ ],
+ [
+  "g10b",
+  "Move the point until there's a single one in front. Two places."
+ ],
+ [
+  "g11",
+  "So the size is two, and we write a hundred and twenty-nine."
+ ],
+ [
+  "g11b",
+  "The one in front, we leave out. One, zero, one, and zeros."
+ ],
+ [
+  "g11c",
+  "And above zero, so the sign is low."
+ ],
+ [
+  "g12",
+  "And minus twenty-five? Take the pattern of twenty-five, and turn over the first wire. That's all. Here, minus is a flag again. Film nine threw the flag out for whole numbers. Why is it fine here?"
+ ],
+ [
+  "g13",
+  "Because the reason has gone. We wanted one adder that needn't know about signs. But with a point, the adder has to look at the sizes first anyway, and line things up. It isn't blind any more, so it can look at the signs as well."
+ ],
+ [
+  "g14",
+  "Why take away a hundred and twenty-seven? Sizes can be below zero, too, for small numbers. We have a way to write minus. Why not use that?"
+ ],
+ [
+  "g15",
+  "Look what we'd lose. With this rule, the smallest size is the smallest pattern, and the largest is the largest. And the size stands to the left of the digits. So if one number is larger, its whole row is larger, read as a plain number."
+ ],
+ [
+  "g16",
+  "So for two numbers above zero, film nine's comparer still works. It doesn't even know that there's a point in there."
+ ],
+ [
+  "g17",
+  "Now, how many numbers are there? Between one and two, the size stays the same, and only the twenty-three digits change. Eight million, three hundred and eighty-eight thousand, six hundred and eight."
+ ],
+ [
+  "g18",
+  "And between two and four? The size is one more. And the digits? The same twenty-three wires. So there are as many again. But now they have to fill a stretch that's twice as long."
+ ],
+ [
+  "g19",
+  "From four to eight, the same number, twice as far again. And in the other direction, from a half to one, half as far."
+ ],
+ [
+  "g20",
+  "And what does moving to the next stretch look like, on the wires? The last number below two has all its digits high. Add one more to the row. All of them fall to zero, and the carry walks into the size. It's the next pattern. The two parts fit together without a seam."
+ ],
+ [
+  "g21",
+  "So the marks near zero stand close, and far out, there are wide gaps. That's what we wanted. The same care everywhere. A step is always about one part in ten million of the number itself."
+ ],
+ [
+  "g22",
+  "But run on. At sixteen million, seven hundred and seventy-seven thousand, two hundred and sixteen, the gap is two."
+ ],
+ [
+  "g23",
+  "Add one. There's no mark for the answer. It has to go to a neighbour. And it goes back to where it was."
+ ],
+ [
+  "g24",
+  "Why back, and not up? It's exactly in the middle, and there's a rule for that. We'll get to it."
+ ],
+ [
+  "g25",
+  "A program that counts like that, one at a time, stands still there. It adds one, and one, and one. For ever sixteen million, seven hundred and seventy-seven thousand, two hundred and sixteen."
+ ],
+ [
+  "g26",
+  "And a whole number on the same thirty-two wires could count to four billion. So this row can say much larger numbers, but it can't say all the ones in between. It doesn't have more numbers. It has them in other places."
+ ],
+ [
+  "g27",
+  "With sixty-four wires, it's eleven for the size and fifty-two for the digits. The same idea, a finer line. Then the gap reaches two only at nine million billion."
+ ],
+ [
+  "h01",
+  "Let's use this on something. Somebody measures how warm it is outside. Three days. On each day, add up the readings, and divide by how many there are."
+ ],
+ [
+  "h02",
+  "Monday. Forty-two, by two. Twenty-one. Wednesday, twenty-three."
+ ],
+ [
+  "h02b",
+  "And Tuesday, the thing was broken. No readings. The sum is zero. And there were zero of them."
+ ],
+ [
+  "h03",
+  "Give that to our whole-number divider. All ones. We've seen that. Read with a sign, it's minus one. So Tuesday had one degree of frost."
+ ],
+ [
+  "h04",
+  "And the average of the three days? Twenty-one, less one, and twenty-three. Forty-three, by three. Fourteen."
+ ],
+ [
+  "h04b",
+  "Rather cool. Nothing looks wrong, and it isn't true."
+ ],
+ [
+  "h05",
+  "Now with floating numbers. But first we need a zero to write down. Nothing in front of the point, and nothing behind it. And there's always a one in front."
+ ],
+ [
+  "h06",
+  "So with our rule, there's no zero at all. We have to keep some patterns apart. The smallest size, all eight wires low. And the largest, all eight wires high."
+ ],
+ [
+  "h07",
+  "Everything low, that's zero. A row that has been cleared says zero, here as well."
+ ],
+ [
+  "h08",
+  "And the other end is for what isn't a number. Zero divided by zero. No answer is better than another one. So the box says exactly that. Not a number. NaN, for short."
+ ],
+ [
+  "h09",
+  "Now the average. Twenty-one, plus NaN. NaN."
+ ],
+ [
+  "h09b",
+  "Plus twenty-three. NaN."
+ ],
+ [
+  "h09c",
+  "By three. Still NaN."
+ ],
+ [
+  "h10",
+  "The three days have no average. That's annoying, and it's true. Which day was it? Here's a trick. NaN isn't equal to anything, not even to itself. So ask each day, are you equal to yourself?"
+ ],
+ [
+  "h11",
+  "That sounds silly. But is this unknown thing the same as that unknown thing? Nobody knows. So the answer is no. And now we can leave out Tuesday. Forty-four, by two. Twenty-two."
+ ],
+ [
+  "h12",
+  "Next question. How warm was the warmest reading? That's LARGEST, from film twelve. It begins with a zero, and takes whatever is larger."
+ ],
+ [
+  "h13",
+  "And in winter? Minus three, minus one, minus five."
+ ],
+ [
+  "h13b",
+  "It begins with a zero. Nothing is larger. So it says, zero. That number was never on the list."
+ ],
+ [
+  "h14",
+  "It should begin with something that's smaller than everything. There's a pattern for that, too. All size wires high, and all digits low. That's infinity. And with the sign, minus infinity."
+ ],
+ [
+  "h15",
+  "Begin with that. Minus three is larger."
+ ],
+ [
+  "h15b",
+  "Minus one is larger. Minus five isn't. Minus one."
+ ],
+ [
+  "h16",
+  "You also get it when something is too large to be written, or when you divide one by zero. That isn't mathematics. It's an agreement. It says, this went off the end."
+ ],
+ [
+  "h17",
+  "In film nine, seven plus three went off the end, and came back as minus six. Only a wire at the side could tell. Here, the answer itself carries the news."
+ ],
+ [
+  "h18",
+  "One odd thing is left, right next to zero. The marks come closer and closer. But the last number with a hidden one stands here. And between it and zero, there's nothing."
+ ],
+ [
+  "h19",
+  "Take two numbers there. One is the smallest. The other one is half as large again. Take one from the other. Half of the smallest. It falls into the hole. Zero."
+ ],
+ [
+  "h20",
+  "They're different, and their difference is nothing. A program that asks, are they different, and then divides by the difference, divides by zero."
+ ],
+ [
+  "h21",
+  "So if all size wires are low, there's no hidden one. Then the digits may begin with zeros, and the hole fills up with marks."
+ ],
+ [
+  "h22",
+  "Four odd cases, for two sizes out of two hundred and fifty-six. The agreement was written down in nineteen eighty-five, and nearly every machine you'll meet keeps it."
+ ],
+ [
+  "i01",
+  "Two numbers with twenty-four digits. Multiply them, and there are forty-eight. The row has room for twenty-four. So nearly every answer has to lose something. How?"
+ ],
+ [
+  "i02",
+  "Cut it off. That's the cheapest. It costs nothing at all. Whatever is outside the frame is gone."
+ ],
+ [
+  "i03",
+  "Try it. A half. One and a half. Two and a half. Three and a half. Together, they're eight."
+ ],
+ [
+  "i03b",
+  "And with only whole places, cut off, we have nought, one, two and three. Six."
+ ],
+ [
+  "i04",
+  "A little is missing every time, and always in the same direction. In a million sums, it doesn't even out. It piles up."
+ ],
+ [
+  "i05",
+  "So go to the nearest one. Below the middle, down. Above it, up. Sometimes you win a bit, and sometimes you lose a bit. That's much better."
+ ],
+ [
+  "i06",
+  "And exactly in the middle? In school, we said, up."
+ ],
+ [
+  "i06b",
+  "Do it. One, two, three, four. Ten. Now it's too much."
+ ],
+ [
+  "i07",
+  "We want half of those to go up, and half to go down. But no coin. The same sum must always give the same answer. So look at the neighbours. One of them is even, and the other one is odd. Always go to the even one."
+ ],
+ [
+  "i08",
+  "Nought. Two. Two. Four. Eight."
+ ],
+ [
+  "i09",
+  "On wires, even means, the last bit is a zero. So it's one glance at one wire."
+ ],
+ [
+  "i10",
+  "That's what held our counter fast, at sixteen million. One more was exactly the middle, and the mark it stood on was the even one."
+ ],
+ [
+  "i11",
+  "Can going up go wrong? Take a row of nothing but ones. One more, and they all turn to zeros, and there's a new one in front. Now the row is one digit too long. So move the point one place, and make the size one larger. The circuit has to look twice."
+ ],
+ [
+  "i12",
+  "There are other rules, and a program may ask for them. Always down. Always up. Always towards zero. What are they for? Work the whole sum out twice, once always down, and once always up. The true answer lies between the two. Then you know how much to believe."
+ ],
+ [
+  "i13",
+  "And what we promise is quite strong. The answer is what you'd get if you worked it out exactly, with all the digits there are, and only then took the nearest one that fits. As if there had been endless room."
+ ],
+ [
+  "i14",
+  "But for that, the circuit has to know what fell off. All of it? When we add a very large and a very small number, the small one is moved far to the right. A hundred places, maybe. Must we keep them all?"
+ ],
+ [
+  "i15",
+  "No. What do we need to know? Is it below the middle, above it, or right on it? The first lost bit says, at least half. And then we only need to know whether anything came after it. Whatever it was."
+ ],
+ [
+  "i16",
+  "So keep one bit more. And another one, because when we take away, the front digit can vanish, and everything moves up by one. And a third one that says, there was something behind. Only yes or no."
+ ],
+ [
+  "i17",
+  "Three spare bits, for a tail of any length. Is that really enough?"
+ ],
+ [
+  "i17b",
+  "We tried it, on a small format with five digits. All the pairs, up to nine places apart, adding and taking away. Four thousand, nine hundred and eighty-four sums."
+ ],
+ [
+  "i17c",
+  "Not one is off."
+ ],
+ [
+  "i18",
+  "Keep the third one, but as an ordinary bit, that knows nothing of the tail behind it. Sixty-eight are wrong."
+ ],
+ [
+  "i19",
+  "Leave it out altogether. Two hundred and two."
+ ],
+ [
+  "j01",
+  "Now we know everything we need. Nought point one, plus nought point two. Sixty-four wires. Let's see where that four comes from."
+ ],
+ [
+  "j02",
+  "A tenth in twos. One, one, zero, zero, one, one, zero, zero, and so on, for ever. As a third is in tens."
+ ],
+ [
+  "j02b",
+  "There's room for fifty-three digits, with the hidden one. So it was rounded. Up."
+ ],
+ [
+  "j02c",
+  "It ends in one, zero, one, zero."
+ ],
+ [
+  "j03",
+  "So this isn't a tenth. It's a tiny bit more. The mistake is already there, before anyone has added anything."
+ ],
+ [
+  "j04",
+  "How much more? Write it out in full, and it's a tenth, then sixteen zeros, and then a five, five, five. It's as if you'd measured the way to the Moon, and were wrong by the width of two hundred atoms."
+ ],
+ [
+  "j05",
+  "And two tenths? That's a tenth, doubled. The digits are the same, all of them. Only the size is one more."
+ ],
+ [
+  "j06",
+  "Now add. First, the points have to stand under each other. The smaller number moves one place to the right."
+ ],
+ [
+  "j07",
+  "What are we adding, then? A number, and its double. That's three times the same digits."
+ ],
+ [
+  "j08",
+  "The adder does its work. And the answer is two places too long. One at the back, because we moved it. One at the front, because there was a carry."
+ ],
+ [
+  "j09",
+  "Look at those two bits. One, zero. The first lost bit is a one. So at least half. And behind it, nothing."
+ ],
+ [
+  "j10",
+  "Exactly the middle. Of all the things that could have happened, exactly the middle. So the rule decides. Which neighbour is even?"
+ ],
+ [
+  "j11",
+  "The lower one ends in a one. The upper one ends in a zero. So it goes up."
+ ],
+ [
+  "j12",
+  "And three tenths, if you type it yourself? The nearest number to that is the lower one. It ends in three, in hex. Our sum ends in four."
+ ],
+ [
+  "j13",
+  "One last bit apart. That's all it is. When it's shown in tens, you get nought point three, a lot of zeros, and a four. That it's a four both times is chance."
+ ],
+ [
+  "j14",
+  "Then why does nought point one, plus nought point one, make exactly nought point two? Because that's only a doubling. The digits stay, the size goes up by one. Nothing has to be cut."
+ ],
+ [
+  "j15",
+  "And nought point five and a quarter? Those are sums of halves. They always fitted. So it isn't that floating numbers are vague. Each of them is one exact place on the line. Some of our numbers, like a tenth, have no place there."
+ ],
+ [
+  "j16",
+  "And the same sum on thirty-two wires? Here the two bits outside are one, one. That's more than the middle. It goes up, and lands on the very same pattern that you get for nought point three. The famous mistake isn't there."
+ ],
+ [
+  "j17",
+  "Fewer digits, and a nicer answer? That's luck, not care. It's still a little off, and so is the other one, by the same amount."
+ ],
+ [
+  "j18",
+  "So is the chip wrong? No. It took the two numbers it was given, added them exactly, and gave the nearest one that fits. It kept its promise. Only, nobody ever gave it a tenth."
+ ],
+ [
+  "j19",
+  "And multiplying? Two point five, times ten."
+ ],
+ [
+  "j19b",
+  "The digits are one point two five, both times. Multiply them. One point five six two five."
+ ],
+ [
+  "j19c",
+  "And the sizes? Two, and eight. One place, and three places. Add them. Four."
+ ],
+ [
+  "j20",
+  "One point five six two five, times sixteen. That's our pattern from before. Twenty-five."
+ ],
+ [
+  "j21",
+  "So in the box for multiplying, there's a multiplier for the digits, twenty-four by twenty-four, and a small adder for the sizes. It's easier than adding. Nobody has to line anything up."
+ ],
+ [
+  "j22",
+  "And in the box for adding, there's nearly everything we've built today. A shifter, to line up the points. A quick adder. Another shifter, to bring the first one back to the front. The three bits, and the rule."
+ ],
+ [
+  "j23",
+  "That's why, on the M one, adding two such numbers takes three ticks. For whole numbers, it was one. And multiplying them takes four."
+ ],
+ [
+  "k01",
+  "Now write a program with these. It adds a tenth, ten times. And then it asks, is it one?"
+ ],
+ [
+  "k02",
+  "Nought point nine, and fifteen more nines. It's not equal. So the program goes on, and adds another tenth. If that question was meant to stop it, it never stops."
+ ],
+ [
+  "k03",
+  "Then do it with an eighth. Eight times nought point one two five. One. Exactly. It's equal, and it stops."
+ ],
+ [
+  "k04",
+  "So it isn't true that you must never ask, is it equal? An eighth is a number that fits, and so is every sum on the way. There, the question is fine. A tenth never fitted."
+ ],
+ [
+  "k05",
+  "With tenths, ask instead, is it close enough? How close is enough? No machine can tell you that. For a bridge, a millimetre. For a price, less than a cent. It depends on what the number is for."
+ ],
+ [
+  "k06",
+  "And for a loop that should run ten times? Don't ask the tenths at all. Count to ten. The counter is a whole number, and it's never off."
+ ],
+ [
+  "k07",
+  "That was the first one. The second. Take ten million billion. Add one. And take the ten million billion away again. What's left?"
+ ],
+ [
+  "k08",
+  "Zero. Out there, the gap is two. The one had no mark to stand on. Now in the other order. First take the large one away, then add one. One."
+ ],
+ [
+  "k09",
+  "The same three numbers. On paper, the order doesn't matter. Here, it does. So if you have a long list, with large and small ones, add up the small ones first. Together, they may be large enough to be noticed."
+ ],
+ [
+  "k10",
+  "But can such small things ever matter? Let a game keep its time like that. Thirty-two wires, and it adds a tenth of a second, over and over. A million times. That should be a hundred thousand seconds."
+ ],
+ [
+  "k11",
+  "It says, a hundred thousand, nine hundred and fifty-eight. Sixteen minutes too many, in a day and a bit."
+ ],
+ [
+  "k11b",
+  "Not because a tenth is a little too large. That's a thousandth of a second in all. It's because the sum grew, and the gaps grew with it. Every single tenth is rounded, and for a long stretch always the same way."
+ ],
+ [
+  "k12",
+  "The cure costs nothing. Count the steps, as a whole number. A million. And divide by ten, once, when somebody wants to see it."
+ ],
+ [
+  "k13",
+  "And the third one is the meanest. Two numbers that are nearly the same. One, and behind the point six zeros with a one at the end. Take away one."
+ ],
+ [
+  "k14",
+  "We expect a ten-millionth. We get nought point one one nine, millionths. Nearly a fifth too much. And yet the taking away made no mistake at all."
+ ],
+ [
+  "k15",
+  "The first number was already off, a little, in its last bit. Then all the digits that were right were taken away, because they were the same in both. And what's left over is the bit that was wrong."
+ ],
+ [
+  "k16",
+  "The error didn't grow. Everything else went. So when a program takes nearly equal things from each other, that's the place to look."
+ ],
+ [
+  "l01",
+  "We have three ways now to write a number on wires. Which one, and when?"
+ ],
+ [
+  "l02",
+  "Money, or anything you count. Whole numbers, in the smallest step there is. Cents."
+ ],
+ [
+  "l03",
+  "Every sum is exact, as long as it fits. And if it might not fit, the program has to ask. On our machine, nobody tells it."
+ ],
+ [
+  "l04",
+  "A place in a game. Floating, thirty-two wires. At a hundred kilometres from the middle of the world, the gap is eight millimetres. Go much further out, and things begin to tremble."
+ ],
+ [
+  "l05",
+  "The path of a spacecraft, the weather, a bridge. Sixty-four. It isn't that anyone measures with fifteen digits. It's that a billion sums, each a little off, still leave enough good ones."
+ ],
+ [
+  "l06",
+  "And then there are sixteen wires. Only eleven digits, with the hidden one. It can't even tell two thousand and forty-eight from the number after it."
+ ],
+ [
+  "l07",
+  "Who would want that? Somebody with billions of rough numbers, who'd rather have twice as many than twice as fine. We'll meet them in film forty-five."
+ ],
+ [
+  "l08",
+  "There's a rule in the three widths. Every wire you spend on the size makes the line longer, and every wire you spend on the digits makes it finer. Eight and twenty-three. Eleven and fifty-two. Five and ten."
+ ],
+ [
+  "l09",
+  "And now look at what we've drawn today. This one multiplier. A thousand and twenty-four ANDs. More than nine hundred columns."
+ ],
+ [
+  "l10",
+  "Did we draw it? No. We drew a corner, and said, and so on. Somebody has to place every one of them, and every wire. And this is one box, out of hundreds."
+ ],
+ [
+  "l11",
+  "Nobody draws that. So how is it designed? And how is it made?"
+ ]
+]
